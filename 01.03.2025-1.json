@@ -1,0 +1,25 @@
+{
+    "name": "Thomas Anderson",
+    "age": 115,
+    "address": {
+        "street": "Walter Field",
+        "city": "West Joshua",
+        "state": "Maryland",
+        "zip": "09080"
+    },
+    "contact": {
+        "phone": "001-623-566-4768x46435",
+        "servicePhone": "800796945"
+    },
+    "birthday": "1910-04-02",
+    "ip": "135.210.247.235",
+    "foo": "bar",
+    "profile": {
+        "about": "Network term team produce material us energy. Collection sport entire laugh win of Mrs apply. Produce left policy office.\nBig indeed soldier again sit avoid. Fish apply past however.",
+        "bio": "Store cell no politics between cold between.\nSister list cost step mother the whole. Mention simple both detail win late ahead. Election clear establish show."
+    },
+    "currency": [
+        "BND",
+        "Brunei dollar"
+    ]
+}
