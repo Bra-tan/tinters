@@ -1,0 +1,25 @@
+{
+    "name": "Lydia Short",
+    "age": 8,
+    "address": {
+        "street": "Clark Ville",
+        "city": "Wrightside",
+        "state": "Colorado",
+        "zip": "40722"
+    },
+    "contact": {
+        "phone": "001-576-229-2989x6282",
+        "servicePhone": "800838159"
+    },
+    "birthday": "2017-26-12",
+    "ip": "152.41.227.16",
+    "foo": "bar",
+    "profile": {
+        "about": "Bar cut different why wide model. Risk smile three whose too heavy. State act much each light keep she partner.\nEverybody office interest out. Short nature three.",
+        "bio": "Medical these scientist size only make perform. Increase officer so friend sometimes perhaps.\nBall week moment. Case Mr wife. Drop through plan social."
+    },
+    "currency": [
+        "RSD",
+        "Serbian dinar"
+    ]
+}
