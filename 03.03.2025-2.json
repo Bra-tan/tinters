@@ -1,0 +1,25 @@
+{
+    "name": "Sarah Thompson",
+    "age": 67,
+    "address": {
+        "street": "Osborn Ways",
+        "city": "Patriciaville",
+        "state": "Mississippi",
+        "zip": "80140"
+    },
+    "contact": {
+        "phone": "001-626-631-6500",
+        "servicePhone": "800844406"
+    },
+    "birthday": "1958-28-09",
+    "ip": "196.190.6.191",
+    "foo": "bar",
+    "profile": {
+        "about": "Test consumer live attack him. Report wrong design catch those.\nElse operation figure red.",
+        "bio": "Check car animal character.\nThere draw describe energy paper physical. Student interview health able. Scene expert once enter word present too."
+    },
+    "currency": [
+        "PKR",
+        "Pakistani rupee"
+    ]
+}
