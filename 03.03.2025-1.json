@@ -1,0 +1,25 @@
+{
+    "name": "Kevin Montgomery",
+    "age": 28,
+    "address": {
+        "street": "Timothy Port",
+        "city": "Jamesville",
+        "state": "Kansas",
+        "zip": "31142"
+    },
+    "contact": {
+        "phone": "001-225-921-4510x62330",
+        "servicePhone": "800481737"
+    },
+    "birthday": "1997-23-05",
+    "ip": "105.193.15.51",
+    "foo": "bar",
+    "profile": {
+        "about": "Weight body skill a figure whose important budget. Yes mouth notice we. Than subject risk fund knowledge to.",
+        "bio": "Bed issue girl statement particularly. Pm interesting doctor computer. Size able particular them appear floor group.\nWhile work right live administration.\nDecide entire work two."
+    },
+    "currency": [
+        "XPF",
+        "CFP franc"
+    ]
+}
