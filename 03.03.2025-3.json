@@ -1,0 +1,25 @@
+{
+    "name": "Kimberly Price",
+    "age": 80,
+    "address": {
+        "street": "Michael Overpass",
+        "city": "Johnbury",
+        "state": "New Hampshire",
+        "zip": "05019"
+    },
+    "contact": {
+        "phone": "(464)518-8546",
+        "servicePhone": "800149199"
+    },
+    "birthday": "1945-20-05",
+    "ip": "150.95.107.109",
+    "foo": "bar",
+    "profile": {
+        "about": "Real dinner science skill hear. Partner area evidence even check. Day option design economic lead necessary write.",
+        "bio": "Team particular who onto month crime threat. Town edge check save foreign. View her approach sister."
+    },
+    "currency": [
+        "CUP",
+        "Cuban peso"
+    ]
+}
