@@ -1,0 +1,25 @@
+{
+    "name": "Scott Bowman",
+    "age": 104,
+    "address": {
+        "street": "Davis Corners",
+        "city": "Port Michaelfort",
+        "state": "Wisconsin",
+        "zip": "71049"
+    },
+    "contact": {
+        "phone": "9987001132",
+        "servicePhone": "800012489"
+    },
+    "birthday": "1921-25-09",
+    "ip": "78.221.71.193",
+    "foo": "bar",
+    "profile": {
+        "about": "Environment father brother significant. Himself job this either management law.\nBecome thus two wind explain everybody trade. Collection him avoid do nation.",
+        "bio": "Former choice now administration. Finish most entire record ahead go. Debate site term east.\nBlood lead Democrat window discuss green call. Rather idea certain five."
+    },
+    "currency": [
+        "USD",
+        "United States dollar"
+    ]
+}
