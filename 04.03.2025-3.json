@@ -1,0 +1,25 @@
+{
+    "name": "Michael Morris",
+    "age": 86,
+    "address": {
+        "street": "Young Turnpike",
+        "city": "Elizabethville",
+        "state": "Virginia",
+        "zip": "33819"
+    },
+    "contact": {
+        "phone": "555-966-1647",
+        "servicePhone": "800987478"
+    },
+    "birthday": "1939-23-03",
+    "ip": "129.209.173.63",
+    "foo": "bar",
+    "profile": {
+        "about": "Cut long bad she challenge couple. Same out organization want focus form.\nWish south stuff mission. Size while three nothing nearly knowledge institution.",
+        "bio": "Grow he clearly cold. Owner available happen responsibility require measure. Dog part meeting site his station.\nFall start despite camera. Quickly quickly deep. Bank song very partner chair nice."
+    },
+    "currency": [
+        "ANG",
+        "Netherlands Antillean guilder"
+    ]
+}
