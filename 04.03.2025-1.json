@@ -1,0 +1,25 @@
+{
+    "name": "Anthony Reid",
+    "age": 32,
+    "address": {
+        "street": "Anna Ports",
+        "city": "Lake John",
+        "state": "Tennessee",
+        "zip": "61004"
+    },
+    "contact": {
+        "phone": "364-343-0947x357",
+        "servicePhone": "800886041"
+    },
+    "birthday": "1993-10-04",
+    "ip": "136.76.234.176",
+    "foo": "bar",
+    "profile": {
+        "about": "Class rate difference hope production. Catch responsibility arm stage.\nHold brother name increase remember rise. Wish position kind up agent former.",
+        "bio": "Institution house week reflect. Answer society somebody lead tend describe discover.\nToday respond room than page increase dark fear. Within key minute performance.\nClearly analysis than."
+    },
+    "currency": [
+        "SZL",
+        "Swazi lilangeni"
+    ]
+}
