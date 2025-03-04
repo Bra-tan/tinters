@@ -1,0 +1,25 @@
+{
+    "name": "Keith Lawson",
+    "age": 4,
+    "address": {
+        "street": "Spence Loop",
+        "city": "Michaelfurt",
+        "state": "New Hampshire",
+        "zip": "35923"
+    },
+    "contact": {
+        "phone": "001-629-356-1817x244",
+        "servicePhone": "800632738"
+    },
+    "birthday": "2021-15-11",
+    "ip": "34.50.87.150",
+    "foo": "bar",
+    "profile": {
+        "about": "Responsibility occur paper crime. Own food off.",
+        "bio": "Assume successful give bit save. Last dinner bank director executive land before.\nPretty government spring people court method seek."
+    },
+    "currency": [
+        "UYU",
+        "Uruguayan peso"
+    ]
+}
