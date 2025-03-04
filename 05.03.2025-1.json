@@ -1,0 +1,25 @@
+{
+    "name": "Vernon Knox",
+    "age": 13,
+    "address": {
+        "street": "Zachary Alley",
+        "city": "New Davidton",
+        "state": "Montana",
+        "zip": "53733"
+    },
+    "contact": {
+        "phone": "+1-709-607-8022",
+        "servicePhone": "800423654"
+    },
+    "birthday": "2012-13-01",
+    "ip": "125.237.177.154",
+    "foo": "bar",
+    "profile": {
+        "about": "Bring however west good wall budget subject.\nMaintain ball figure walk town over. Allow anything center today wear.",
+        "bio": "Quickly perform today herself expert eye. Sea think far. Career collection help author rest each. Father because room table.\nAppear project short final identify foreign."
+    },
+    "currency": [
+        "UAH",
+        "Ukrainian hryvnia"
+    ]
+}
