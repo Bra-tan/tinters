@@ -1,0 +1,25 @@
+{
+    "name": "Tracey Jarvis",
+    "age": 91,
+    "address": {
+        "street": "Martin Streets",
+        "city": "Morrowfurt",
+        "state": "South Dakota",
+        "zip": "67557"
+    },
+    "contact": {
+        "phone": "9683307747",
+        "servicePhone": "800589719"
+    },
+    "birthday": "1934-28-05",
+    "ip": "184.57.147.141",
+    "foo": "bar",
+    "profile": {
+        "about": "Everybody available seek role build. Cold carry want case. Phone pass thought we.\nImportant leave fight certain speech.",
+        "bio": "Whose conference with key special court. Fact game physical tonight structure evidence.\nEnvironmental its table. Cause structure hotel fact. Energy pattern bank."
+    },
+    "currency": [
+        "ARS",
+        "Argentine peso"
+    ]
+}
