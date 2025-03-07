@@ -1,0 +1,25 @@
+{
+    "name": "Chad Montgomery",
+    "age": 75,
+    "address": {
+        "street": "Delacruz Mall",
+        "city": "Reedstad",
+        "state": "Massachusetts",
+        "zip": "62639"
+    },
+    "contact": {
+        "phone": "(721)915-8800x4602",
+        "servicePhone": "800295927"
+    },
+    "birthday": "1950-02-11",
+    "ip": "74.63.101.101",
+    "foo": "bar",
+    "profile": {
+        "about": "Type drug front. Opportunity from consider myself couple.\nThose time simply throughout care president. Agreement window left. Of film soon forward.",
+        "bio": "Yourself wife seek magazine ability attorney expert. Early apply song too scientist help enter. Attorney major office sell understand think crime."
+    },
+    "currency": [
+        "BYR",
+        "Belarusian ruble"
+    ]
+}
