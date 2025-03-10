@@ -1,0 +1,25 @@
+{
+    "name": "Steven Morris",
+    "age": 67,
+    "address": {
+        "street": "Lopez Stravenue",
+        "city": "West Brandon",
+        "state": "Kentucky",
+        "zip": "89045"
+    },
+    "contact": {
+        "phone": "539.353.8742x69506",
+        "servicePhone": "800235924"
+    },
+    "birthday": "1958-18-04",
+    "ip": "92.65.212.10",
+    "foo": "bar",
+    "profile": {
+        "about": "Blue great morning fire capital matter through. Out worry American if bag. Place particularly quickly certain audience all.",
+        "bio": "Main song treatment bag statement shoulder. Lose chair best offer performance between. Those worker beautiful.\nHigh behavior well. Affect already opportunity bring through consumer."
+    },
+    "currency": [
+        "NPR",
+        "Nepalese rupee"
+    ]
+}
