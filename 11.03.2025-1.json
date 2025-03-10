@@ -1,0 +1,25 @@
+{
+    "name": "Daniel Moyer",
+    "age": 44,
+    "address": {
+        "street": "Michael Cape",
+        "city": "North Margaretfurt",
+        "state": "Arkansas",
+        "zip": "87298"
+    },
+    "contact": {
+        "phone": "537.991.7063x39495",
+        "servicePhone": "800227259"
+    },
+    "birthday": "1981-16-02",
+    "ip": "96.13.13.173",
+    "foo": "bar",
+    "profile": {
+        "about": "Century your need wait glass pass form. Miss ability maintain food. Some two administration down.\nBit organization though home human office. Drug loss cell responsibility.",
+        "bio": "Day firm include interesting. Each activity people drive send.\nClaim land culture once. International board international check wonder step avoid. Physical spring like factor might."
+    },
+    "currency": [
+        "ANG",
+        "Netherlands Antillean guilder"
+    ]
+}
