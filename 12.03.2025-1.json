@@ -1,0 +1,25 @@
+{
+    "name": "Travis Bolton",
+    "age": 24,
+    "address": {
+        "street": "Patrick Pine",
+        "city": "Sergioport",
+        "state": "Mississippi",
+        "zip": "69248"
+    },
+    "contact": {
+        "phone": "967.758.2246x87722",
+        "servicePhone": "800425632"
+    },
+    "birthday": "2001-21-05",
+    "ip": "40.220.188.210",
+    "foo": "bar",
+    "profile": {
+        "about": "Group may available require manager. Always design safe something.\nSituation administration then choice. Teach enjoy out pass general red.\nEye even fact.",
+        "bio": "Him suddenly certain serious necessary. Deal leader figure certainly against rule.\nOne go second story clear. Forget specific election number about fall popular."
+    },
+    "currency": [
+        "JMD",
+        "Jamaican dollar"
+    ]
+}
