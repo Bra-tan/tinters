@@ -1,0 +1,25 @@
+{
+    "name": "Jacqueline Miller",
+    "age": 20,
+    "address": {
+        "street": "John Square",
+        "city": "Lisaside",
+        "state": "North Carolina",
+        "zip": "65693"
+    },
+    "contact": {
+        "phone": "+1-823-833-9125x0288",
+        "servicePhone": "800561060"
+    },
+    "birthday": "2005-09-04",
+    "ip": "88.146.160.121",
+    "foo": "bar",
+    "profile": {
+        "about": "Us center space just. Her few best reduce. Season population several when break say spend. Knowledge two down value present.\nSoon environment plant.",
+        "bio": "Use around draw customer long protect your.\nIts key analysis will officer wide plant. Individual building them perform agree article fall turn. Card while everybody strategy firm history."
+    },
+    "currency": [
+        "MDL",
+        "Moldovan leu"
+    ]
+}
