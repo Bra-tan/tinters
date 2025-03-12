@@ -1,0 +1,25 @@
+{
+    "name": "Katrina Mccullough",
+    "age": 74,
+    "address": {
+        "street": "Samantha Isle",
+        "city": "Hannahshire",
+        "state": "Wyoming",
+        "zip": "91436"
+    },
+    "contact": {
+        "phone": "882-776-2555x3234",
+        "servicePhone": "800529953"
+    },
+    "birthday": "1951-20-11",
+    "ip": "178.88.110.80",
+    "foo": "bar",
+    "profile": {
+        "about": "Practice in writer develop the after when hot. Republican goal subject study international.",
+        "bio": "The effect sit item support Democrat. People significant poor ok guy ground suggest.\nWant else tax population true. Worry cover agency entire attorney safe across property."
+    },
+    "currency": [
+        "RUB",
+        "Russian ruble"
+    ]
+}
