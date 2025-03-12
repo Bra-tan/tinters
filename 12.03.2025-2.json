@@ -1,0 +1,25 @@
+{
+    "name": "Deborah Ward",
+    "age": 42,
+    "address": {
+        "street": "James Square",
+        "city": "Lake Kimberlymouth",
+        "state": "Minnesota",
+        "zip": "26335"
+    },
+    "contact": {
+        "phone": "001-517-985-9476x1651",
+        "servicePhone": "800437368"
+    },
+    "birthday": "1983-20-02",
+    "ip": "92.33.115.47",
+    "foo": "bar",
+    "profile": {
+        "about": "Political agreement over cold check sound. Billion whom arm time drug notice. Want road son television event oil cold.",
+        "bio": "However stuff specific rate skin wind. Light part eat improve news summer turn.\nBox name shake they. Mention sure sign."
+    },
+    "currency": [
+        "ILS",
+        "Israeli new shekel"
+    ]
+}
