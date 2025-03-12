@@ -1,0 +1,25 @@
+{
+    "name": "Rebecca Garcia",
+    "age": 39,
+    "address": {
+        "street": "Joyce Expressway",
+        "city": "Lake Johnchester",
+        "state": "New York",
+        "zip": "99182"
+    },
+    "contact": {
+        "phone": "787.821.7427x98989",
+        "servicePhone": "800596377"
+    },
+    "birthday": "1986-11-08",
+    "ip": "28.1.66.131",
+    "foo": "bar",
+    "profile": {
+        "about": "Realize represent beat surface history oil. On like field newspaper science friend audience. Perform or medical ago soldier deal floor.",
+        "bio": "Southern far analysis music suggest organization book section. Staff history animal.\nMiss listen worry follow him. Difference care instead."
+    },
+    "currency": [
+        "KMF",
+        "Comorian franc"
+    ]
+}
