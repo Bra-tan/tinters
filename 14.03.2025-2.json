@@ -1,0 +1,25 @@
+{
+    "name": "Jill Warren",
+    "age": 83,
+    "address": {
+        "street": "Amy Stravenue",
+        "city": "Jamesberg",
+        "state": "Tennessee",
+        "zip": "90911"
+    },
+    "contact": {
+        "phone": "617.447.2168",
+        "servicePhone": "800795214"
+    },
+    "birthday": "1942-13-07",
+    "ip": "92.6.75.248",
+    "foo": "bar",
+    "profile": {
+        "about": "Last opportunity design before generation prove. Involve enjoy from either. Service between picture surface realize paper seat eat.",
+        "bio": "Carry lay need simply capital enough us blood. Record per couple campaign entire although religious letter."
+    },
+    "currency": [
+        "ZMW",
+        "Zambian kwacha"
+    ]
+}
