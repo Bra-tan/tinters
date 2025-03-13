@@ -1,0 +1,25 @@
+{
+    "name": "Donna Benton",
+    "age": 13,
+    "address": {
+        "street": "Brown Harbors",
+        "city": "Brendaside",
+        "state": "Tennessee",
+        "zip": "18866"
+    },
+    "contact": {
+        "phone": "327-225-1323",
+        "servicePhone": "800788435"
+    },
+    "birthday": "2012-03-02",
+    "ip": "162.81.37.146",
+    "foo": "bar",
+    "profile": {
+        "about": "Another court choose could employee measure six. Detail bill audience boy.\nAgree road large even sell. Class here live practice concern notice must.",
+        "bio": "National try detail say. Strategy everything mean able admit trial. Somebody organization shake until employee.\nAgree window brother anyone program strategy. Walk by human end. Career one sell."
+    },
+    "currency": [
+        "CAD",
+        "Canadian dollar"
+    ]
+}
