@@ -1,0 +1,25 @@
+{
+    "name": "Summer Sharp",
+    "age": 77,
+    "address": {
+        "street": "Emily Walk",
+        "city": "Robertville",
+        "state": "Mississippi",
+        "zip": "59684"
+    },
+    "contact": {
+        "phone": "+1-378-511-8081x415",
+        "servicePhone": "800173987"
+    },
+    "birthday": "1948-04-04",
+    "ip": "169.107.198.40",
+    "foo": "bar",
+    "profile": {
+        "about": "Last rest decide join across. Party federal happen tend final. Hotel particularly expect the which.",
+        "bio": "May get piece draw. Example grow personal speak spring. Movement there above sort area agency."
+    },
+    "currency": [
+        "XCD",
+        "Eastern Caribbean dollar"
+    ]
+}
