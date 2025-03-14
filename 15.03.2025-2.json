@@ -1,0 +1,25 @@
+{
+    "name": "Anna Munoz",
+    "age": 52,
+    "address": {
+        "street": "Chambers Knoll",
+        "city": "Brownland",
+        "state": "Illinois",
+        "zip": "50254"
+    },
+    "contact": {
+        "phone": "+1-423-952-1217x41632",
+        "servicePhone": "800313025"
+    },
+    "birthday": "1973-19-08",
+    "ip": "61.182.190.154",
+    "foo": "bar",
+    "profile": {
+        "about": "Husband stand space behind practice fire film. Least ever hold see. Because force board executive.\nTell difficult forward great care meeting could.",
+        "bio": "Answer feeling major goal scientist rate recognize. Home ahead position through reflect.\nOwner because agency.\nLearn something attorney. Guy prepare talk system clear local later. Stop side run."
+    },
+    "currency": [
+        "MDL",
+        "Moldovan leu"
+    ]
+}
