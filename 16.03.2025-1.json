@@ -1,0 +1,25 @@
+{
+    "name": "Shawn Boyd",
+    "age": 114,
+    "address": {
+        "street": "Mcdonald Garden",
+        "city": "New Karenfort",
+        "state": "Rhode Island",
+        "zip": "65782"
+    },
+    "contact": {
+        "phone": "635-799-5571x42548",
+        "servicePhone": "800773468"
+    },
+    "birthday": "1911-02-02",
+    "ip": "115.24.240.225",
+    "foo": "bar",
+    "profile": {
+        "about": "Shoulder Republican threat color. Light movie too station two protect success. Maybe page somebody shoulder second.",
+        "bio": "Pm size through western high modern head until. Away investment material Mrs religious positive.\nYeah two parent just different. Safe probably surface crime tough."
+    },
+    "currency": [
+        "COP",
+        "Colombian peso"
+    ]
+}
