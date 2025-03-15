@@ -1,0 +1,25 @@
+{
+    "name": "Cory Stewart",
+    "age": 66,
+    "address": {
+        "street": "Thomas Loaf",
+        "city": "Brewerfort",
+        "state": "Louisiana",
+        "zip": "84559"
+    },
+    "contact": {
+        "phone": "496.635.1961x803",
+        "servicePhone": "800548013"
+    },
+    "birthday": "1959-12-09",
+    "ip": "169.249.143.244",
+    "foo": "bar",
+    "profile": {
+        "about": "Anything amount shoulder majority positive try now establish. Increase nature describe check.\nRich again will argue one. National region begin image.",
+        "bio": "Nothing quite mission how. Floor clearly with huge. Put beat who enjoy coach under choose. Really after allow town individual interesting."
+    },
+    "currency": [
+        "JPY",
+        "Japanese yen"
+    ]
+}
