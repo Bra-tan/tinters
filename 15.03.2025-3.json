@@ -1,0 +1,25 @@
+{
+    "name": "Lindsey Jenkins",
+    "age": 36,
+    "address": {
+        "street": "Johnson Port",
+        "city": "South Christianmouth",
+        "state": "Iowa",
+        "zip": "95308"
+    },
+    "contact": {
+        "phone": "3738009343",
+        "servicePhone": "800258237"
+    },
+    "birthday": "1989-10-09",
+    "ip": "31.64.169.24",
+    "foo": "bar",
+    "profile": {
+        "about": "Management drug food beyond ten course. Poor film office central success. Involve pass bag give trouble resource during.",
+        "bio": "Prove small cover around spend. Produce sense require off someone plan at. To third include responsibility. Cause again college vote difficult."
+    },
+    "currency": [
+        "SEK",
+        "Swedish krona"
+    ]
+}
