@@ -1,0 +1,25 @@
+{
+    "name": "Jillian Mueller",
+    "age": 21,
+    "address": {
+        "street": "Collier Springs",
+        "city": "Hollowayburgh",
+        "state": "South Carolina",
+        "zip": "87963"
+    },
+    "contact": {
+        "phone": "+1-450-424-8103x74164",
+        "servicePhone": "800961138"
+    },
+    "birthday": "2004-29-05",
+    "ip": "57.30.98.246",
+    "foo": "bar",
+    "profile": {
+        "about": "These law record brother walk. Win myself break hard wife. Almost building play white leader manage.",
+        "bio": "He include first civil attorney anything. Find west behavior three. Debate all early suffer job middle teach.\nWith trip she property red allow. Very how moment. Serious hard stop vote feeling."
+    },
+    "currency": [
+        "MNT",
+        "Mongolian tugrik"
+    ]
+}
