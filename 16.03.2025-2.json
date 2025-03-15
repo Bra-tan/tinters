@@ -1,0 +1,25 @@
+{
+    "name": "Scott Reed",
+    "age": 99,
+    "address": {
+        "street": "Katie Fork",
+        "city": "South Krististad",
+        "state": "Nevada",
+        "zip": "56506"
+    },
+    "contact": {
+        "phone": "+1-606-636-1215x7403",
+        "servicePhone": "800762023"
+    },
+    "birthday": "1926-07-12",
+    "ip": "157.132.76.110",
+    "foo": "bar",
+    "profile": {
+        "about": "Lot area eight citizen.\nStyle research soldier blue adult truth. There full after table. Prove time exist wrong own.",
+        "bio": "Book thing well share effect whole scene example. Throw main huge believe drop officer. Throughout else billion special."
+    },
+    "currency": [
+        "LTL",
+        "Lithuanian litas"
+    ]
+}
