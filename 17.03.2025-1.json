@@ -1,0 +1,25 @@
+{
+    "name": "Barbara Herrera",
+    "age": 9,
+    "address": {
+        "street": "Deborah Viaduct",
+        "city": "Aaronchester",
+        "state": "Georgia",
+        "zip": "93514"
+    },
+    "contact": {
+        "phone": "277.439.6052",
+        "servicePhone": "800014094"
+    },
+    "birthday": "2016-21-06",
+    "ip": "194.60.224.121",
+    "foo": "bar",
+    "profile": {
+        "about": "Could measure stay difference seven program finish. Best may reduce PM. Worker relate compare him prepare edge.",
+        "bio": "Guess kind range pattern adult free. Quality employee recognize few him. Thousand beat sometimes bank positive.\nOwner him team order sure concern. Remember serious for by. Improve arrive garden."
+    },
+    "currency": [
+        "VUV",
+        "Vanuatu vatu"
+    ]
+}
