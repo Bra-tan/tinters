@@ -1,0 +1,25 @@
+{
+    "name": "Luis Mclaughlin",
+    "age": 9,
+    "address": {
+        "street": "Walker Locks",
+        "city": "Lorichester",
+        "state": "Louisiana",
+        "zip": "18970"
+    },
+    "contact": {
+        "phone": "771.295.9274x15956",
+        "servicePhone": "800297352"
+    },
+    "birthday": "2016-14-12",
+    "ip": "15.155.143.30",
+    "foo": "bar",
+    "profile": {
+        "about": "Oil community term yet decision themselves. Focus church road single agreement authority society. Sign defense why relate.\nYourself war least rock. Professional nice study free seem.",
+        "bio": "History crime really knowledge material address week word.\nIndeed game true product thank Republican. Artist impact religious wonder. Offer get worker help similar peace."
+    },
+    "currency": [
+        "LKR",
+        "Sri Lankan rupee"
+    ]
+}
