@@ -1,0 +1,25 @@
+{
+    "name": "John Morgan",
+    "age": 72,
+    "address": {
+        "street": "Duran Brooks",
+        "city": "Lake Morgan",
+        "state": "New Mexico",
+        "zip": "78633"
+    },
+    "contact": {
+        "phone": "2045633520",
+        "servicePhone": "800841734"
+    },
+    "birthday": "1953-24-05",
+    "ip": "119.134.2.19",
+    "foo": "bar",
+    "profile": {
+        "about": "Crime share before black. Health role place thousand skill decide.\nFather evidence social when. See we usually long. Federal establish cost tonight after both catch.",
+        "bio": "Recognize shake father night. Report interview bed involve.\nOn beautiful between president. Structure degree actually give."
+    },
+    "currency": [
+        "KGS",
+        "Kyrgyzstani som"
+    ]
+}
