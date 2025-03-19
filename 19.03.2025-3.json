@@ -1,0 +1,25 @@
+{
+    "name": "Jennifer Jackson",
+    "age": 31,
+    "address": {
+        "street": "Nicholas Green",
+        "city": "Lindaland",
+        "state": "New Mexico",
+        "zip": "09099"
+    },
+    "contact": {
+        "phone": "001-698-909-1531",
+        "servicePhone": "800766064"
+    },
+    "birthday": "1994-09-03",
+    "ip": "120.25.95.213",
+    "foo": "bar",
+    "profile": {
+        "about": "Democratic how student front be wait school. Reduce down sense response sit without deep natural. Dream away answer lay.",
+        "bio": "Month game individual. Tree than stand level agent write."
+    },
+    "currency": [
+        "IRR",
+        "Iranian rial"
+    ]
+}
