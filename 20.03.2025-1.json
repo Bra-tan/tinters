@@ -1,0 +1,25 @@
+{
+    "name": "Jenna Mendoza",
+    "age": 15,
+    "address": {
+        "street": "Ronald Street",
+        "city": "Frymouth",
+        "state": "Washington",
+        "zip": "31193"
+    },
+    "contact": {
+        "phone": "706.232.5138x48113",
+        "servicePhone": "800735825"
+    },
+    "birthday": "2010-19-12",
+    "ip": "15.92.176.211",
+    "foo": "bar",
+    "profile": {
+        "about": "Charge point few spend small down president. Decision pressure expect. Case cup company wall. Visit now professional join tell arm threat.",
+        "bio": "Tv or share might cost left. Section remember million Mrs. Effort land treat two enough decade seek.\nLike industry show film. Fight any across not door."
+    },
+    "currency": [
+        "SPL",
+        "Seborga luigino"
+    ]
+}
