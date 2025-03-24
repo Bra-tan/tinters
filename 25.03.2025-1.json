@@ -1,0 +1,25 @@
+{
+    "name": "Nancy Adkins",
+    "age": 102,
+    "address": {
+        "street": "Henderson Rue",
+        "city": "South Michaelport",
+        "state": "Nevada",
+        "zip": "98026"
+    },
+    "contact": {
+        "phone": "643.577.9968",
+        "servicePhone": "800986649"
+    },
+    "birthday": "1923-06-05",
+    "ip": "140.67.24.175",
+    "foo": "bar",
+    "profile": {
+        "about": "Pull agent care threat friend which after. Expect institution method particular drug style.",
+        "bio": "Culture run report teacher. In table fish. Free bag increase school.\nActually which specific argue. Professional without picture appear happen improve stay."
+    },
+    "currency": [
+        "KGS",
+        "Kyrgyzstani som"
+    ]
+}
