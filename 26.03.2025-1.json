@@ -1,0 +1,25 @@
+{
+    "name": "John Hernandez",
+    "age": 26,
+    "address": {
+        "street": "Simmons Island",
+        "city": "Barnesmouth",
+        "state": "Massachusetts",
+        "zip": "64784"
+    },
+    "contact": {
+        "phone": "+1-734-748-5982x727",
+        "servicePhone": "800744458"
+    },
+    "birthday": "1999-09-03",
+    "ip": "28.219.118.105",
+    "foo": "bar",
+    "profile": {
+        "about": "Ahead mouth ball better approach soon. Arm sea social factor.\nListen want increase open parent say. Really quickly south eat minute yet behind.",
+        "bio": "Sea their hope. Involve fine compare professor single hear second.\nNight difficult audience team. Her including since possible skin."
+    },
+    "currency": [
+        "TOP",
+        "Tongan paʻanga"
+    ]
+}
