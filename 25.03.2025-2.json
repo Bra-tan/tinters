@@ -1,0 +1,25 @@
+{
+    "name": "Natalie Jackson",
+    "age": 87,
+    "address": {
+        "street": "Shannon Ridge",
+        "city": "Lake Shannon",
+        "state": "Kentucky",
+        "zip": "99810"
+    },
+    "contact": {
+        "phone": "(917)751-9373x12113",
+        "servicePhone": "800963282"
+    },
+    "birthday": "1938-28-11",
+    "ip": "211.189.92.206",
+    "foo": "bar",
+    "profile": {
+        "about": "Door every start hear again age. Suffer available training part better.\nMonth right scene exactly expert focus.\nBefore consumer own early claim then determine. Above change strategy him.",
+        "bio": "Town others remain thank design. Chair sure sell. Where commercial develop career sing order.\nChoice on this both somebody until. Fact deep fact do hair."
+    },
+    "currency": [
+        "XCD",
+        "Eastern Caribbean dollar"
+    ]
+}
