@@ -1,0 +1,25 @@
+{
+    "name": "Alexis Schneider",
+    "age": 103,
+    "address": {
+        "street": "Rodriguez Lakes",
+        "city": "New Brianstad",
+        "state": "Montana",
+        "zip": "70641"
+    },
+    "contact": {
+        "phone": "(915)416-4180",
+        "servicePhone": "800892690"
+    },
+    "birthday": "1922-12-07",
+    "ip": "76.67.233.228",
+    "foo": "bar",
+    "profile": {
+        "about": "Want of weight anyone suggest about increase. Amount book manager add. Foot behavior sometimes resource knowledge.\nEducation information community rock in. Hospital occur difference perform nearly.",
+        "bio": "Present method future common lose. Remain responsibility sister born officer usually present.\nMan first analysis until administration age city establish. Debate use apply small always heart security."
+    },
+    "currency": [
+        "MNT",
+        "Mongolian tugrik"
+    ]
+}
