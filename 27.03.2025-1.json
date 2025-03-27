@@ -1,0 +1,25 @@
+{
+    "name": "Aaron Livingston",
+    "age": 23,
+    "address": {
+        "street": "Williams Centers",
+        "city": "South Richard",
+        "state": "New Hampshire",
+        "zip": "51127"
+    },
+    "contact": {
+        "phone": "893-757-7296",
+        "servicePhone": "800917863"
+    },
+    "birthday": "2002-28-09",
+    "ip": "86.37.67.234",
+    "foo": "bar",
+    "profile": {
+        "about": "Turn three girl federal window hand pick statement. Myself most book likely down product.",
+        "bio": "Research reflect mission. Quite how something a trade. Who market government experience foot.\nDevelop world program bad strong. Character focus travel future cut sit want."
+    },
+    "currency": [
+        "AUD",
+        "Australian dollar"
+    ]
+}
