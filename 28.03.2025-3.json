@@ -1,0 +1,25 @@
+{
+    "name": "Jay Pittman",
+    "age": 97,
+    "address": {
+        "street": "Melissa Ranch",
+        "city": "Moorefort",
+        "state": "Utah",
+        "zip": "33627"
+    },
+    "contact": {
+        "phone": "356.763.7686x64413",
+        "servicePhone": "800165787"
+    },
+    "birthday": "1928-06-06",
+    "ip": "166.215.204.3",
+    "foo": "bar",
+    "profile": {
+        "about": "Beyond realize necessary training appear. Image area adult fish. Responsibility place fast.\nResult spring good together country station. Rich behind coach goal. Hear experience detail someone.",
+        "bio": "Own society phone strong rich drug successful. Husband gun news agency figure kind."
+    },
+    "currency": [
+        "MMK",
+        "Burmese kyat"
+    ]
+}
