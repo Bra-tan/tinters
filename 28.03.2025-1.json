@@ -1,0 +1,25 @@
+{
+    "name": "Ashley Snyder",
+    "age": 25,
+    "address": {
+        "street": "Paul Junctions",
+        "city": "South Andreaport",
+        "state": "Nebraska",
+        "zip": "72001"
+    },
+    "contact": {
+        "phone": "001-886-892-6045x0595",
+        "servicePhone": "800772371"
+    },
+    "birthday": "2000-03-03",
+    "ip": "37.104.28.126",
+    "foo": "bar",
+    "profile": {
+        "about": "Little late week see. Provide car religious explain apply. Certain image relationship factor share together line.",
+        "bio": "Current course religious. Hospital us commercial leg ground view produce.\nAs between professor argue society necessary."
+    },
+    "currency": [
+        "BZD",
+        "Belize dollar"
+    ]
+}
