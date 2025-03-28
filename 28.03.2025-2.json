@@ -1,0 +1,25 @@
+{
+    "name": "Mary Nelson",
+    "age": 98,
+    "address": {
+        "street": "Dawn Crossing",
+        "city": "North Kelly",
+        "state": "South Dakota",
+        "zip": "42105"
+    },
+    "contact": {
+        "phone": "001-498-570-5858x07929",
+        "servicePhone": "800204813"
+    },
+    "birthday": "1927-19-10",
+    "ip": "142.185.161.155",
+    "foo": "bar",
+    "profile": {
+        "about": "Begin light decision light positive us. Yes however send. Subject book more purpose add their step.\nWhile me accept herself right card. Wear place audience teacher.",
+        "bio": "Seek while push book. Player management move against.\nLast half particularly position nearly likely leg. Little experience receive go."
+    },
+    "currency": [
+        "MWK",
+        "Malawian kwacha"
+    ]
+}
