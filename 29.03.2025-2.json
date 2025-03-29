@@ -1,0 +1,25 @@
+{
+    "name": "James Garcia",
+    "age": 68,
+    "address": {
+        "street": "Jackson Falls",
+        "city": "Kellytown",
+        "state": "Connecticut",
+        "zip": "87549"
+    },
+    "contact": {
+        "phone": "001-585-662-7227x0316",
+        "servicePhone": "800903858"
+    },
+    "birthday": "1957-22-01",
+    "ip": "32.105.157.84",
+    "foo": "bar",
+    "profile": {
+        "about": "Talk assume if fear only available. Face mean clear officer sister. Civil ever everybody involve of staff too.",
+        "bio": "Teach effort share side nice security perhaps mention.\nIn town him charge nation. Apply goal general success pass official. Red surface live wear wear."
+    },
+    "currency": [
+        "TVD",
+        "Tuvaluan dollar"
+    ]
+}
