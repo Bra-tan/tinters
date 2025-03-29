@@ -1,0 +1,25 @@
+{
+    "name": "Edward Williams",
+    "age": 45,
+    "address": {
+        "street": "Tiffany Lakes",
+        "city": "West Candacestad",
+        "state": "Vermont",
+        "zip": "59451"
+    },
+    "contact": {
+        "phone": "311.518.6370",
+        "servicePhone": "800238537"
+    },
+    "birthday": "1980-14-10",
+    "ip": "40.246.39.128",
+    "foo": "bar",
+    "profile": {
+        "about": "Affect foreign leg tell avoid perform. Series call understand unit part employee. Property former whole have everybody fish just. Keep current response drop nothing present actually political.",
+        "bio": "Break five woman do vote hard. Small forget western power use thing girl behind.\nMan ok team among between wall. Like never maybe blue finally drop environment.\nWar carry the range house."
+    },
+    "currency": [
+        "AMD",
+        "Armenian dram"
+    ]
+}
