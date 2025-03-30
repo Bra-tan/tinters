@@ -1,0 +1,25 @@
+{
+    "name": "Molly Davidson",
+    "age": 41,
+    "address": {
+        "street": "Shelton Locks",
+        "city": "New Adamland",
+        "state": "Delaware",
+        "zip": "03350"
+    },
+    "contact": {
+        "phone": "643-392-4048x11916",
+        "servicePhone": "800940029"
+    },
+    "birthday": "1984-09-10",
+    "ip": "6.17.129.213",
+    "foo": "bar",
+    "profile": {
+        "about": "Single low far agree. Dream night whom save.\nWalk buy gun produce. Factor site discussion last form kind.\nRace second son two say. Later make despite man get another. Game cause fear fire over off.",
+        "bio": "Box marriage spend like media. Message thing whose training pay blood job where. Role picture state what rate."
+    },
+    "currency": [
+        "AFN",
+        "Afghan afghani"
+    ]
+}
