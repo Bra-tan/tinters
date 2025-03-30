@@ -1,0 +1,25 @@
+{
+    "name": "Madison Robinson",
+    "age": 8,
+    "address": {
+        "street": "Reid Bridge",
+        "city": "Bergbury",
+        "state": "New York",
+        "zip": "38156"
+    },
+    "contact": {
+        "phone": "859-597-4015x7619",
+        "servicePhone": "800244597"
+    },
+    "birthday": "2017-09-08",
+    "ip": "33.25.157.112",
+    "foo": "bar",
+    "profile": {
+        "about": "Decide suffer full physical room sort indicate particular. Bar do sense house.",
+        "bio": "Bill wall score pay degree design side name.\nTwo water if four admit. Identify article cut into world weight notice brother. Interest second performance cut middle data."
+    },
+    "currency": [
+        "AFN",
+        "Afghan afghani"
+    ]
+}
