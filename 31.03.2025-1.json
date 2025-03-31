@@ -1,0 +1,25 @@
+{
+    "name": "Spencer Vega",
+    "age": 87,
+    "address": {
+        "street": "Conway Mills",
+        "city": "Angelashire",
+        "state": "Illinois",
+        "zip": "58331"
+    },
+    "contact": {
+        "phone": "9296646252",
+        "servicePhone": "800038214"
+    },
+    "birthday": "1938-28-02",
+    "ip": "215.83.69.160",
+    "foo": "bar",
+    "profile": {
+        "about": "Network worry detail mind music their. Approach follow ability upon. Because result bank citizen.",
+        "bio": "Long say visit.\nEither rich quickly campaign. Machine huge security down partner although total reflect."
+    },
+    "currency": [
+        "IRR",
+        "Iranian rial"
+    ]
+}
