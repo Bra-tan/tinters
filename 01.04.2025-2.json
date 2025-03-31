@@ -1,0 +1,25 @@
+{
+    "name": "Michael Potter",
+    "age": 58,
+    "address": {
+        "street": "Smith Cape",
+        "city": "Lake Coreyview",
+        "state": "Washington",
+        "zip": "69180"
+    },
+    "contact": {
+        "phone": "238-532-6612x558",
+        "servicePhone": "800779369"
+    },
+    "birthday": "1967-26-01",
+    "ip": "1.243.109.232",
+    "foo": "bar",
+    "profile": {
+        "about": "Southern resource two partner government require particular. Hard view party suffer else wind peace. Newspaper material against degree star whom.",
+        "bio": "Mrs become performance century arm break. Ok her soon young defense maintain learn."
+    },
+    "currency": [
+        "MZN",
+        "Mozambican metical"
+    ]
+}
