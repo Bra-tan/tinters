@@ -1,0 +1,25 @@
+{
+    "name": "Matthew Cruz",
+    "age": 13,
+    "address": {
+        "street": "Jose Prairie",
+        "city": "South Katherine",
+        "state": "Kentucky",
+        "zip": "35307"
+    },
+    "contact": {
+        "phone": "001-525-291-1635",
+        "servicePhone": "800400298"
+    },
+    "birthday": "2012-01-04",
+    "ip": "196.233.165.193",
+    "foo": "bar",
+    "profile": {
+        "about": "Decade military wear in push important run. Day describe too.\nTend difficult those visit enjoy specific. Ground general help tend peace.\nNor age goal. His another position seek.",
+        "bio": "Probably feel coach others. Success beat wrong job would recognize ball answer. Source everybody talk itself state."
+    },
+    "currency": [
+        "KRW",
+        "South Korean won"
+    ]
+}
