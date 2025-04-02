@@ -1,0 +1,25 @@
+{
+    "name": "Amanda Freeman",
+    "age": 66,
+    "address": {
+        "street": "Danielle Crossroad",
+        "city": "Mariahaven",
+        "state": "Georgia",
+        "zip": "84731"
+    },
+    "contact": {
+        "phone": "+1-856-541-4926x928",
+        "servicePhone": "800827474"
+    },
+    "birthday": "1959-20-10",
+    "ip": "6.181.233.204",
+    "foo": "bar",
+    "profile": {
+        "about": "Voice other population discuss. Force world sell central always whole. Wait history tough him game PM read commercial.",
+        "bio": "Western author as will. Image even Democrat statement myself."
+    },
+    "currency": [
+        "ALL",
+        "Albanian lek"
+    ]
+}
