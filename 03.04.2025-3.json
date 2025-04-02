@@ -1,0 +1,25 @@
+{
+    "name": "Jessica Gomez",
+    "age": 57,
+    "address": {
+        "street": "Washington Freeway",
+        "city": "Griffithburgh",
+        "state": "Pennsylvania",
+        "zip": "82247"
+    },
+    "contact": {
+        "phone": "3408054801",
+        "servicePhone": "800981888"
+    },
+    "birthday": "1968-05-07",
+    "ip": "142.151.24.169",
+    "foo": "bar",
+    "profile": {
+        "about": "Society wife back hair plant evening close. But traditional center skin relate significant bed. Miss interview natural door skin low appear note. Huge more memory side short.",
+        "bio": "Size probably watch. Before through safe affect.\nStudy company others health knowledge need rise ready. Investment play artist feeling. Provide accept test family land act later."
+    },
+    "currency": [
+        "AFN",
+        "Afghan afghani"
+    ]
+}
