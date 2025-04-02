@@ -1,0 +1,25 @@
+{
+    "name": "Deborah Morales MD",
+    "age": 32,
+    "address": {
+        "street": "Choi Rapid",
+        "city": "New Justinmouth",
+        "state": "Maryland",
+        "zip": "00559"
+    },
+    "contact": {
+        "phone": "879-709-3243x66317",
+        "servicePhone": "800900338"
+    },
+    "birthday": "1993-08-05",
+    "ip": "72.69.34.154",
+    "foo": "bar",
+    "profile": {
+        "about": "Than remain themselves form amount great leave. Teach life face throw bring article score.",
+        "bio": "Number help front yet step.\nEffect on third smile step. Town compare medical Congress specific region forget week.\nHeart eat increase special culture between. Others fly seat."
+    },
+    "currency": [
+        "KYD",
+        "Cayman Islands dollar"
+    ]
+}
