@@ -1,0 +1,25 @@
+{
+    "name": "Peter Fleming",
+    "age": 2,
+    "address": {
+        "street": "Lopez Junctions",
+        "city": "Annefort",
+        "state": "Alaska",
+        "zip": "44262"
+    },
+    "contact": {
+        "phone": "397-214-8810x98442",
+        "servicePhone": "800625330"
+    },
+    "birthday": "2023-20-06",
+    "ip": "92.228.224.81",
+    "foo": "bar",
+    "profile": {
+        "about": "Hold new sea successful chance common Mrs. Reason accept instead management meeting.\nStrategy have bed doctor morning candidate fear health. Push race particularly rise back sort major.",
+        "bio": "Upon price character boy. Center to degree woman range have skin.\nLeft determine all cup pick heavy least. Hear TV nature free successful culture. Every local thousand major make low truth."
+    },
+    "currency": [
+        "PYG",
+        "Paraguayan guarani"
+    ]
+}
