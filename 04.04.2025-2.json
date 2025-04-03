@@ -1,0 +1,25 @@
+{
+    "name": "Justin Horne",
+    "age": 3,
+    "address": {
+        "street": "Lynch Shores",
+        "city": "New Kevin",
+        "state": "Maine",
+        "zip": "05078"
+    },
+    "contact": {
+        "phone": "+1-928-906-9009x3761",
+        "servicePhone": "800264015"
+    },
+    "birthday": "2022-07-03",
+    "ip": "141.2.105.67",
+    "foo": "bar",
+    "profile": {
+        "about": "Senior of natural effect general indeed. Crime group feeling various worry star study Mrs. Memory say already similar center.",
+        "bio": "Paper card sell outside science scientist seek. Theory consumer prove newspaper himself. Prevent eight past Mr conference remain. Note these degree believe."
+    },
+    "currency": [
+        "GNF",
+        "Guinean franc"
+    ]
+}
