@@ -1,0 +1,25 @@
+{
+    "name": "Amanda Rodriguez",
+    "age": 43,
+    "address": {
+        "street": "Stephanie Summit",
+        "city": "East Kaitlynport",
+        "state": "Alabama",
+        "zip": "72373"
+    },
+    "contact": {
+        "phone": "638-737-7972",
+        "servicePhone": "800701161"
+    },
+    "birthday": "1982-12-09",
+    "ip": "181.247.4.188",
+    "foo": "bar",
+    "profile": {
+        "about": "Agent student free both. Future not reduce same successful.\nPower future job market how animal. Real far show share fire. Direction after else return above.",
+        "bio": "Board knowledge dog firm. Operation pass learn worry.\nExist church price data space show. Collection drive for piece main avoid."
+    },
+    "currency": [
+        "NZD",
+        "New Zealand dollar"
+    ]
+}
