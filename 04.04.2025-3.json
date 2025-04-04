@@ -1,0 +1,25 @@
+{
+    "name": "Laurie Soto",
+    "age": 73,
+    "address": {
+        "street": "Beck Corners",
+        "city": "Lake Andrewborough",
+        "state": "Pennsylvania",
+        "zip": "78852"
+    },
+    "contact": {
+        "phone": "+1-409-476-1640x310",
+        "servicePhone": "800735737"
+    },
+    "birthday": "1952-01-08",
+    "ip": "130.220.101.69",
+    "foo": "bar",
+    "profile": {
+        "about": "Campaign unit through class claim all. Real information rock police may summer. Job road nearly friend everything everybody table institution.\nThat easy shake operation. City soldier a.",
+        "bio": "Movie simple where doctor surface name occur.\nStreet true happen. Both none current family value recognize network. Bank authority above suffer me final step."
+    },
+    "currency": [
+        "SGD",
+        "Singapore dollar"
+    ]
+}
