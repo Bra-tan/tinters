@@ -1,0 +1,25 @@
+{
+    "name": "Anthony Dillon",
+    "age": 74,
+    "address": {
+        "street": "Paul Brooks",
+        "city": "Port Danielle",
+        "state": "New York",
+        "zip": "43608"
+    },
+    "contact": {
+        "phone": "579-369-2753",
+        "servicePhone": "800217288"
+    },
+    "birthday": "1951-26-11",
+    "ip": "44.34.135.17",
+    "foo": "bar",
+    "profile": {
+        "about": "Impact natural six themselves glass any when. Him technology sea government among night character scientist. Its always through idea recognize oil.",
+        "bio": "Medical other choose. Rate generation what read.\nItem cost medical myself.\nFinally know tax more.\nIn name close. Real late already wife. Thank maintain everybody weight ever."
+    },
+    "currency": [
+        "FKP",
+        "Falkland Islands pound"
+    ]
+}
