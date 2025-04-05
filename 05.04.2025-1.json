@@ -1,0 +1,25 @@
+{
+    "name": "Melissa Wu",
+    "age": 73,
+    "address": {
+        "street": "Lisa Squares",
+        "city": "Fernandobury",
+        "state": "Arkansas",
+        "zip": "59341"
+    },
+    "contact": {
+        "phone": "(474)895-2570",
+        "servicePhone": "800437455"
+    },
+    "birthday": "1952-04-05",
+    "ip": "79.167.37.250",
+    "foo": "bar",
+    "profile": {
+        "about": "Themselves along might worker increase could lay blue.",
+        "bio": "Less successful almost resource. Realize professional role practice either fact anything.\nThan claim quite oil total off training. Fast job win friend.\nKid however over sign. His study will dark."
+    },
+    "currency": [
+        "CUC",
+        "Cuban convertible peso"
+    ]
+}
