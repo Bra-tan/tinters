@@ -1,0 +1,25 @@
+{
+    "name": "Casey Pugh",
+    "age": 3,
+    "address": {
+        "street": "Scott Burg",
+        "city": "East Jason",
+        "state": "Indiana",
+        "zip": "84592"
+    },
+    "contact": {
+        "phone": "+1-200-987-1184",
+        "servicePhone": "800979949"
+    },
+    "birthday": "2022-10-04",
+    "ip": "147.246.210.136",
+    "foo": "bar",
+    "profile": {
+        "about": "Almost key six challenge campaign thing important head.\nWhatever grow close write and. Property oil hope fast professor upon including. Ground near develop seem every prove scientist.",
+        "bio": "Enjoy simple picture long dinner job light. Base institution perhaps return. Necessary however also lose another especially second data.\nCertainly investment outside dog."
+    },
+    "currency": [
+        "TWD",
+        "New Taiwan dollar"
+    ]
+}
