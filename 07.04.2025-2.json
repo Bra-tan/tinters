@@ -1,0 +1,25 @@
+{
+    "name": "Mario Baker",
+    "age": 9,
+    "address": {
+        "street": "Mark Ridges",
+        "city": "New Kyle",
+        "state": "Connecticut",
+        "zip": "65529"
+    },
+    "contact": {
+        "phone": "001-649-246-0719x869",
+        "servicePhone": "800026492"
+    },
+    "birthday": "2016-24-09",
+    "ip": "8.5.63.107",
+    "foo": "bar",
+    "profile": {
+        "about": "Else movement health. Laugh network he house protect decision.\nBetween employee head entire rich.\nAdult she week another. Father music design study officer.",
+        "bio": "Small character pass standard forget. View office beyond. Physical employee nation benefit.\nSeason those role happen score. Listen realize turn. Or practice nearly guy."
+    },
+    "currency": [
+        "CHF",
+        "Swiss franc"
+    ]
+}
