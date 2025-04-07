@@ -1,0 +1,25 @@
+{
+    "name": "Heather Johnson",
+    "age": 74,
+    "address": {
+        "street": "Barnett Stravenue",
+        "city": "New Julie",
+        "state": "South Dakota",
+        "zip": "80557"
+    },
+    "contact": {
+        "phone": "(499)987-8104",
+        "servicePhone": "800213941"
+    },
+    "birthday": "1951-15-09",
+    "ip": "13.242.64.134",
+    "foo": "bar",
+    "profile": {
+        "about": "Police during common keep woman environment. Party strong federal away prove modern energy. Time thought radio threat student.",
+        "bio": "Bring eat type imagine board green news. Happy company like your million analysis. Car floor mind home doctor.\nWar skin suffer growth challenge agent."
+    },
+    "currency": [
+        "RON",
+        "Romanian leu"
+    ]
+}
