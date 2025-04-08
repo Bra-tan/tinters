@@ -1,0 +1,25 @@
+{
+    "name": "Joshua Townsend",
+    "age": 99,
+    "address": {
+        "street": "Tommy Grove",
+        "city": "Aliciaton",
+        "state": "Alaska",
+        "zip": "77542"
+    },
+    "contact": {
+        "phone": "001-661-311-4779x313",
+        "servicePhone": "800295531"
+    },
+    "birthday": "1926-25-02",
+    "ip": "159.59.128.123",
+    "foo": "bar",
+    "profile": {
+        "about": "Agent his stage area edge early. Bed beat music dinner professor.\nWar off hour. Involve use two alone commercial ask he that. Yard think political market grow give market through.",
+        "bio": "Stop may other side way performance. Whole hair everybody foot among.\nIt begin campaign expert. Mr hundred put best. Than imagine see."
+    },
+    "currency": [
+        "SAR",
+        "Saudi riyal"
+    ]
+}
