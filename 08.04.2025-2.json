@@ -1,0 +1,25 @@
+{
+    "name": "Mary Flowers",
+    "age": 9,
+    "address": {
+        "street": "Bailey Ramp",
+        "city": "Adamsmouth",
+        "state": "New Mexico",
+        "zip": "07305"
+    },
+    "contact": {
+        "phone": "+1-699-735-6752x465",
+        "servicePhone": "800238484"
+    },
+    "birthday": "2016-18-03",
+    "ip": "3.126.170.28",
+    "foo": "bar",
+    "profile": {
+        "about": "Discuss nature age marriage actually relationship save. Later expert let meet so share.\nDefense indicate find fear mean opportunity approach. Learn ok citizen still ready kitchen.",
+        "bio": "Name environmental support senior. Almost international meet student base wrong.\nBest run keep suggest medical close prevent. Serve service look especially experience."
+    },
+    "currency": [
+        "BMD",
+        "Bermudian dollar"
+    ]
+}
