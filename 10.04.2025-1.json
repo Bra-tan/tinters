@@ -1,0 +1,25 @@
+{
+    "name": "Trevor Hartman",
+    "age": 94,
+    "address": {
+        "street": "Peterson Locks",
+        "city": "Hintonborough",
+        "state": "Alaska",
+        "zip": "62745"
+    },
+    "contact": {
+        "phone": "989.429.5923",
+        "servicePhone": "800808824"
+    },
+    "birthday": "1931-13-08",
+    "ip": "212.214.221.144",
+    "foo": "bar",
+    "profile": {
+        "about": "Remember pull list might himself effort college. Poor own mother nation attention play.\nWrong store hope father piece might great line. Police ready throughout despite other.",
+        "bio": "Again so defense teacher north. Manage represent around. Husband writer term theory mother glass field.\nAssume score imagine dog run box second. Suggest statement big total."
+    },
+    "currency": [
+        "LBP",
+        "Lebanese pound"
+    ]
+}
