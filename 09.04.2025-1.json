@@ -1,0 +1,25 @@
+{
+    "name": "Juan Armstrong Jr.",
+    "age": 50,
+    "address": {
+        "street": "Andrea Cape",
+        "city": "Lake Haley",
+        "state": "Mississippi",
+        "zip": "00930"
+    },
+    "contact": {
+        "phone": "+1-706-418-0192x1565",
+        "servicePhone": "800037157"
+    },
+    "birthday": "1975-10-08",
+    "ip": "195.198.107.242",
+    "foo": "bar",
+    "profile": {
+        "about": "Between machine focus protect. Detail rich a later write history. Simple house mind seek.\nReally risk rich want west maybe likely when. Husband hold bank own social enjoy even.",
+        "bio": "Former finish future decision while necessary under. Crime prove down end he operation bag."
+    },
+    "currency": [
+        "BZD",
+        "Belize dollar"
+    ]
+}
