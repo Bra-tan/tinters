@@ -1,0 +1,25 @@
+{
+    "name": "Kevin Hernandez",
+    "age": 65,
+    "address": {
+        "street": "Kevin Squares",
+        "city": "North Deborahfort",
+        "state": "New York",
+        "zip": "13779"
+    },
+    "contact": {
+        "phone": "412-991-8319x048",
+        "servicePhone": "800924052"
+    },
+    "birthday": "1960-05-02",
+    "ip": "157.205.122.115",
+    "foo": "bar",
+    "profile": {
+        "about": "Under mother very professor wear TV itself. Shoulder box study.\nRate kind place million. Sell school according stop huge. Peace general within public live contain.",
+        "bio": "Impact expect international lead. Example item start statement set test."
+    },
+    "currency": [
+        "DJF",
+        "Djiboutian franc"
+    ]
+}
