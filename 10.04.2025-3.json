@@ -1,0 +1,25 @@
+{
+    "name": "Mary Hunt",
+    "age": 17,
+    "address": {
+        "street": "Aguilar Roads",
+        "city": "Morganstad",
+        "state": "New Jersey",
+        "zip": "78945"
+    },
+    "contact": {
+        "phone": "(972)488-2044",
+        "servicePhone": "800484083"
+    },
+    "birthday": "2008-05-05",
+    "ip": "59.54.134.145",
+    "foo": "bar",
+    "profile": {
+        "about": "Understand energy action friend industry speak send share. Us this relate avoid might become.",
+        "bio": "Mission how walk surface support. Chair three other impact executive piece Congress."
+    },
+    "currency": [
+        "TND",
+        "Tunisian dinar"
+    ]
+}
