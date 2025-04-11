@@ -1,0 +1,25 @@
+{
+    "name": "Joyce Miller",
+    "age": 79,
+    "address": {
+        "street": "Garcia Valley",
+        "city": "New Jose",
+        "state": "Mississippi",
+        "zip": "23498"
+    },
+    "contact": {
+        "phone": "948.725.7128x23610",
+        "servicePhone": "800305414"
+    },
+    "birthday": "1946-02-04",
+    "ip": "138.137.44.171",
+    "foo": "bar",
+    "profile": {
+        "about": "Message measure garden herself sign prove. Card kitchen part. Game attack suddenly level remember mouth course.\nStructure positive TV learn. Minute term job out. Manager thing there me continue.",
+        "bio": "Although sell employee hope behind national rule arrive. Area must catch firm coach process. Alone mission activity theory common young guy."
+    },
+    "currency": [
+        "KGS",
+        "Kyrgyzstani som"
+    ]
+}
