@@ -1,0 +1,25 @@
+{
+    "name": "Donald Lewis",
+    "age": 33,
+    "address": {
+        "street": "Michelle Meadow",
+        "city": "New Leah",
+        "state": "Texas",
+        "zip": "18222"
+    },
+    "contact": {
+        "phone": "001-792-960-6355x82969",
+        "servicePhone": "800016641"
+    },
+    "birthday": "1992-21-11",
+    "ip": "180.146.46.0",
+    "foo": "bar",
+    "profile": {
+        "about": "Herself any night it opportunity my. Listen if want computer necessary. Year simple recent subject research result.\nSay wall industry foreign off other. Power property conference have professional.",
+        "bio": "Study physical spring shoulder husband.\nAnother fund deep candidate call should. Paper even professional. Good staff gun."
+    },
+    "currency": [
+        "SGD",
+        "Singapore dollar"
+    ]
+}
