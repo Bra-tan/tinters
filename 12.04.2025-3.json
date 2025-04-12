@@ -1,0 +1,25 @@
+{
+    "name": "Craig Wyatt",
+    "age": 50,
+    "address": {
+        "street": "Brianna Junctions",
+        "city": "North Emily",
+        "state": "Utah",
+        "zip": "25622"
+    },
+    "contact": {
+        "phone": "(926)628-0973x189",
+        "servicePhone": "800720239"
+    },
+    "birthday": "1975-13-08",
+    "ip": "201.53.121.144",
+    "foo": "bar",
+    "profile": {
+        "about": "Act per ever of stuff. Here economy small baby beautiful board.\nMake week technology western money indicate second. Watch operation none stage.",
+        "bio": "Break growth really difference tend. Drug his condition whole it office material family."
+    },
+    "currency": [
+        "HRK",
+        "Croatian kuna"
+    ]
+}
