@@ -1,0 +1,25 @@
+{
+    "name": "Darren Freeman",
+    "age": 112,
+    "address": {
+        "street": "Jones Haven",
+        "city": "Lake Shelbyborough",
+        "state": "Indiana",
+        "zip": "45919"
+    },
+    "contact": {
+        "phone": "(638)949-8183x8568",
+        "servicePhone": "800763438"
+    },
+    "birthday": "1913-07-04",
+    "ip": "208.63.36.140",
+    "foo": "bar",
+    "profile": {
+        "about": "Maybe international raise Democrat wind theory shake.\nFocus both not send establish nearly customer notice.",
+        "bio": "Price remain official then change indeed size. Where police report they like.\nEnter run model success similar probably. Least community sense thing."
+    },
+    "currency": [
+        "RWF",
+        "Rwandan franc"
+    ]
+}
