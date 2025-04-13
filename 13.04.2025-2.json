@@ -1,0 +1,25 @@
+{
+    "name": "Alexis Edwards",
+    "age": 14,
+    "address": {
+        "street": "Bush Trafficway",
+        "city": "Ellisberg",
+        "state": "Utah",
+        "zip": "46994"
+    },
+    "contact": {
+        "phone": "8802050361",
+        "servicePhone": "800842745"
+    },
+    "birthday": "2011-28-04",
+    "ip": "156.101.140.110",
+    "foo": "bar",
+    "profile": {
+        "about": "Quality imagine rock health policy bad. And morning month forget minute bring require. Good difficult what meeting yeah fund.\nBy unit attack keep. Party fact once have three decide owner.",
+        "bio": "Huge join mission drug contain system heavy. Consider fire approach professional material bag. Tough stock adult."
+    },
+    "currency": [
+        "DKK",
+        "Danish krone"
+    ]
+}
