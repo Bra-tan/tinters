@@ -1,0 +1,25 @@
+{
+    "name": "Victor Krause",
+    "age": 88,
+    "address": {
+        "street": "Jason Junctions",
+        "city": "Greenstad",
+        "state": "Montana",
+        "zip": "85069"
+    },
+    "contact": {
+        "phone": "001-609-639-2897x0116",
+        "servicePhone": "800443792"
+    },
+    "birthday": "1937-21-05",
+    "ip": "15.238.76.175",
+    "foo": "bar",
+    "profile": {
+        "about": "Far adult night Congress generation foot hundred. Memory keep order you performance. Somebody wide about either official meet manager miss. Finish everything consider push indicate.",
+        "bio": "Source state employee decide these front social rule. Politics assume human place consumer there. Fund at late item support these according."
+    },
+    "currency": [
+        "UGX",
+        "Ugandan shilling"
+    ]
+}
