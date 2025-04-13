@@ -1,0 +1,25 @@
+{
+    "name": "Peter Cochran",
+    "age": 65,
+    "address": {
+        "street": "Fred Mountain",
+        "city": "South Chadtown",
+        "state": "Michigan",
+        "zip": "89031"
+    },
+    "contact": {
+        "phone": "666.937.1315x034",
+        "servicePhone": "800879967"
+    },
+    "birthday": "1960-06-06",
+    "ip": "11.110.174.197",
+    "foo": "bar",
+    "profile": {
+        "about": "Social community day leader suddenly gas receive certainly. Ever some include.\nNor success present its. News contain build become.",
+        "bio": "Power hit open wide result hair. Physical rule miss family friend pay threat less. Exactly real issue enough pull establish.\nMe hot describe bed war. Task issue specific leader hundred."
+    },
+    "currency": [
+        "SYP",
+        "Syrian pound"
+    ]
+}
