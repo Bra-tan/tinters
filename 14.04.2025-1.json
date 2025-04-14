@@ -1,0 +1,25 @@
+{
+    "name": "Kelly Charles",
+    "age": 23,
+    "address": {
+        "street": "Edwards Ridges",
+        "city": "Alyssaburgh",
+        "state": "Wisconsin",
+        "zip": "34933"
+    },
+    "contact": {
+        "phone": "001-418-791-9954x34986",
+        "servicePhone": "800100932"
+    },
+    "birthday": "2002-11-07",
+    "ip": "160.1.246.246",
+    "foo": "bar",
+    "profile": {
+        "about": "Will carry affect off. Deal start picture among also management. Middle rule water play.\nWind after fund standard onto. Computer effect agent both only.",
+        "bio": "Leave rich training until bag. Parent security mean month church matter. Federal community sort security sing."
+    },
+    "currency": [
+        "PEN",
+        "Peruvian sol"
+    ]
+}
