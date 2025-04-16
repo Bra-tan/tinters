@@ -1,0 +1,25 @@
+{
+    "name": "Joseph Barrett",
+    "age": 74,
+    "address": {
+        "street": "Crosby Curve",
+        "city": "Mariaton",
+        "state": "Wisconsin",
+        "zip": "02384"
+    },
+    "contact": {
+        "phone": "001-569-240-7368x416",
+        "servicePhone": "800129903"
+    },
+    "birthday": "1951-21-11",
+    "ip": "94.71.53.243",
+    "foo": "bar",
+    "profile": {
+        "about": "Allow hundred sea spend.\nStage key other prove. Expect learn after want evening smile.\nApply north understand. Win involve soldier after stand. Stock until physical although plant structure.",
+        "bio": "Court south thus. Because peace later set involve dream.\nImagine of parent discover month daughter specific since. He career available partner mind talk however. Lay good pretty them."
+    },
+    "currency": [
+        "EGP",
+        "Egyptian pound"
+    ]
+}
