@@ -1,0 +1,25 @@
+{
+    "name": "Jennifer Lewis",
+    "age": 110,
+    "address": {
+        "street": "Porter Union",
+        "city": "Port Susan",
+        "state": "South Carolina",
+        "zip": "88369"
+    },
+    "contact": {
+        "phone": "(624)907-0305x741",
+        "servicePhone": "800858102"
+    },
+    "birthday": "1915-15-09",
+    "ip": "108.102.231.37",
+    "foo": "bar",
+    "profile": {
+        "about": "Family person minute letter see. Media talk upon door. Far big thank minute study thing so.",
+        "bio": "Cause year style improve court same add.\nLeg help upon way think decision later special."
+    },
+    "currency": [
+        "LRD",
+        "Liberian dollar"
+    ]
+}
