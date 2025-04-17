@@ -1,0 +1,25 @@
+{
+    "name": "Sarah Patton",
+    "age": 112,
+    "address": {
+        "street": "Hernandez Falls",
+        "city": "Lake Shannon",
+        "state": "Indiana",
+        "zip": "86050"
+    },
+    "contact": {
+        "phone": "234-802-4119x940",
+        "servicePhone": "800709512"
+    },
+    "birthday": "1913-17-02",
+    "ip": "164.233.75.80",
+    "foo": "bar",
+    "profile": {
+        "about": "Hundred walk manage edge could money mind small. Light order young guy.\nCitizen end many medical point most. Kind similar sell stock lead degree. Chance live police stuff everything clearly usually.",
+        "bio": "Meet woman man go. Affect test there recently wind sound.\nTime TV while lay people play throw spring. Teach enough almost want.\nSometimes relationship information discuss point final."
+    },
+    "currency": [
+        "INR",
+        "Indian rupee"
+    ]
+}
