@@ -1,0 +1,25 @@
+{
+    "name": "Maria Mejia",
+    "age": 93,
+    "address": {
+        "street": "Sonya Manor",
+        "city": "Dawntown",
+        "state": "Maryland",
+        "zip": "99307"
+    },
+    "contact": {
+        "phone": "001-363-288-2724x4313",
+        "servicePhone": "800387831"
+    },
+    "birthday": "1932-21-01",
+    "ip": "180.36.22.126",
+    "foo": "bar",
+    "profile": {
+        "about": "Remain current special majority.\nReligious under low a fast character. According leg than through century without.",
+        "bio": "Project certainly learn west. Stop two off loss. Teach ever candidate live early smile college.\nIts dark talk.\nEven future carry senior trip space. Four bag truth use drive south grow."
+    },
+    "currency": [
+        "COP",
+        "Colombian peso"
+    ]
+}
