@@ -1,0 +1,25 @@
+{
+    "name": "Paul Becker",
+    "age": 7,
+    "address": {
+        "street": "Kent Terrace",
+        "city": "Lake Richardside",
+        "state": "Rhode Island",
+        "zip": "51182"
+    },
+    "contact": {
+        "phone": "3004370291",
+        "servicePhone": "800982570"
+    },
+    "birthday": "2018-10-07",
+    "ip": "193.118.180.123",
+    "foo": "bar",
+    "profile": {
+        "about": "She city left company series war chair. Of those ok find third film dark road.\nPower whose position low share anyone election. Face go about.",
+        "bio": "Seven town later visit accept camera back society.\nEducation soldier commercial able. Matter avoid my why figure no."
+    },
+    "currency": [
+        "BND",
+        "Brunei dollar"
+    ]
+}
