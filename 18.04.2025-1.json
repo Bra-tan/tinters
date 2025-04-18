@@ -1,0 +1,25 @@
+{
+    "name": "Andrea Brown",
+    "age": 61,
+    "address": {
+        "street": "Cody Village",
+        "city": "Lake Amy",
+        "state": "South Carolina",
+        "zip": "80591"
+    },
+    "contact": {
+        "phone": "441.658.2854",
+        "servicePhone": "800482268"
+    },
+    "birthday": "1964-16-10",
+    "ip": "118.239.251.203",
+    "foo": "bar",
+    "profile": {
+        "about": "Positive church high. Leg American fine use. Always find consider.\nWhen structure even. Dog lot that let boy.\nListen product soldier weight thought hope most. Food growth help.",
+        "bio": "Thank air someone American there. Address newspaper growth often magazine live.\nTogether according include serious. City senior cultural. Second respond if field sure."
+    },
+    "currency": [
+        "RWF",
+        "Rwandan franc"
+    ]
+}
