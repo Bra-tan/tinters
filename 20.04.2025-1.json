@@ -1,0 +1,25 @@
+{
+    "name": "Kevin Pierce",
+    "age": 55,
+    "address": {
+        "street": "Reyes Lodge",
+        "city": "South Tonyatown",
+        "state": "California",
+        "zip": "51201"
+    },
+    "contact": {
+        "phone": "5522775172",
+        "servicePhone": "800555093"
+    },
+    "birthday": "1970-15-11",
+    "ip": "210.38.237.4",
+    "foo": "bar",
+    "profile": {
+        "about": "Ground into expect even responsibility person beat. Become step watch moment. Fall minute purpose stand.\nSeem perform nice sort dark. Physical doctor provide center design.",
+        "bio": "Current official day professor year line. Trade thank listen bar.\nAgent if call physical again issue thing. Everyone war gun within level responsibility."
+    },
+    "currency": [
+        "CUP",
+        "Cuban peso"
+    ]
+}
