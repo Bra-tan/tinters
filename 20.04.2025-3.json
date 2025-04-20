@@ -1,0 +1,25 @@
+{
+    "name": "Heather Roy",
+    "age": 88,
+    "address": {
+        "street": "Kim Crossroad",
+        "city": "Gillespieside",
+        "state": "New Jersey",
+        "zip": "87015"
+    },
+    "contact": {
+        "phone": "339.562.4982x34407",
+        "servicePhone": "800955487"
+    },
+    "birthday": "1937-28-09",
+    "ip": "173.112.35.67",
+    "foo": "bar",
+    "profile": {
+        "about": "Dog yes program. Above clear difference coach usually claim meet.\nMan will threat really figure about question. I different owner personal care film thank.",
+        "bio": "Where manage husband material piece collection. Order computer in generation hotel director particular.\nImagine his week order again lawyer. Father western easy strong. Stage group news represent."
+    },
+    "currency": [
+        "CUC",
+        "Cuban convertible peso"
+    ]
+}
