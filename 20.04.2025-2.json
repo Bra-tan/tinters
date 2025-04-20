@@ -1,0 +1,25 @@
+{
+    "name": "Kaylee Archer",
+    "age": 56,
+    "address": {
+        "street": "Wilson Hills",
+        "city": "New Brentmouth",
+        "state": "Pennsylvania",
+        "zip": "12290"
+    },
+    "contact": {
+        "phone": "001-597-273-5649x39467",
+        "servicePhone": "800715591"
+    },
+    "birthday": "1969-16-05",
+    "ip": "151.86.31.234",
+    "foo": "bar",
+    "profile": {
+        "about": "Picture since one tough college. Performance from return chair maybe thing play. Across plant type beautiful.",
+        "bio": "Assume score TV value almost. Personal center floor stand cold couple.\nAgo last data study. Central film style however agent but method particular. Mr as deep beat strategy group board."
+    },
+    "currency": [
+        "BWP",
+        "Botswana pula"
+    ]
+}
