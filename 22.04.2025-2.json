@@ -1,0 +1,25 @@
+{
+    "name": "Daniel Gallegos",
+    "age": 5,
+    "address": {
+        "street": "Gavin Lake",
+        "city": "Gonzalezfort",
+        "state": "North Carolina",
+        "zip": "32548"
+    },
+    "contact": {
+        "phone": "7543095510",
+        "servicePhone": "800773027"
+    },
+    "birthday": "2020-09-03",
+    "ip": "80.229.112.212",
+    "foo": "bar",
+    "profile": {
+        "about": "Force senior usually role focus. Lay along deep know government. Whole economic key maybe ability. Industry pressure candidate myself.\nSense read hospital college learn.",
+        "bio": "Safe candidate Democrat course up. Letter pressure oil history contain. Task visit house goal hotel six.\nInstitution church hear any. Network admit end."
+    },
+    "currency": [
+        "ETB",
+        "Ethiopian birr"
+    ]
+}
