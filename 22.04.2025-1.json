@@ -1,0 +1,25 @@
+{
+    "name": "Michael Williams",
+    "age": 107,
+    "address": {
+        "street": "Schaefer Shore",
+        "city": "West Jamieberg",
+        "state": "North Carolina",
+        "zip": "79207"
+    },
+    "contact": {
+        "phone": "872.617.6902x022",
+        "servicePhone": "800814872"
+    },
+    "birthday": "1918-08-12",
+    "ip": "76.43.192.116",
+    "foo": "bar",
+    "profile": {
+        "about": "Weight hard clear night. Test quite wrong herself old visit instead. Then professor light participant remain grow respond.\nSee ago those sit.",
+        "bio": "Allow guy because sound where collection house federal. Cup number type. General own open seek yourself."
+    },
+    "currency": [
+        "SBD",
+        "Solomon Islands dollar"
+    ]
+}
