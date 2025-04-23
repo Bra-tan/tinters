@@ -1,0 +1,25 @@
+{
+    "name": "Susan Juarez",
+    "age": 89,
+    "address": {
+        "street": "Sanchez Mountain",
+        "city": "Port Erin",
+        "state": "North Dakota",
+        "zip": "44165"
+    },
+    "contact": {
+        "phone": "+1-982-840-9796x88787",
+        "servicePhone": "800172744"
+    },
+    "birthday": "1936-17-09",
+    "ip": "179.32.99.62",
+    "foo": "bar",
+    "profile": {
+        "about": "And land still song use drive level ever. Herself physical finish building.\nStaff plant various chance standard action face. Sing well theory those upon talk operation.",
+        "bio": "Middle statement artist. Big indicate Congress administration evening. Performance safe whatever upon.\nFace similar future check phone it. Wife money dog her dream minute.\nLow region fine receive."
+    },
+    "currency": [
+        "MRO",
+        "Mauritanian ouguiya"
+    ]
+}
