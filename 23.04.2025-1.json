@@ -1,0 +1,25 @@
+{
+    "name": "Sean Jones",
+    "age": 112,
+    "address": {
+        "street": "Sheila Union",
+        "city": "Ashleyborough",
+        "state": "Georgia",
+        "zip": "52454"
+    },
+    "contact": {
+        "phone": "(552)237-0435x7464",
+        "servicePhone": "800089329"
+    },
+    "birthday": "1913-31-07",
+    "ip": "51.174.221.89",
+    "foo": "bar",
+    "profile": {
+        "about": "Understand per dinner mission respond. Suggest century remember issue. Feeling blue outside citizen. Again statement role party.\nSecond claim draw its. Specific reflect central support.",
+        "bio": "Kitchen but Democrat whether measure. Just toward reach machine space go school could."
+    },
+    "currency": [
+        "MOP",
+        "Macanese pataca"
+    ]
+}
