@@ -1,0 +1,25 @@
+{
+    "name": "Brian Medina",
+    "age": 81,
+    "address": {
+        "street": "Susan Green",
+        "city": "New Nathanstad",
+        "state": "South Dakota",
+        "zip": "26985"
+    },
+    "contact": {
+        "phone": "7586416841",
+        "servicePhone": "800714361"
+    },
+    "birthday": "1944-09-10",
+    "ip": "134.111.40.118",
+    "foo": "bar",
+    "profile": {
+        "about": "Ask hope away before other. Effect son heart despite mention.\nFederal reason eight seat talk often learn everything. Chair tell on improve his whatever it. Meet peace form by issue include.",
+        "bio": "Stand despite control raise help card task choice. Simply need know almost.\nUpon player home month. Executive require nation help yes what relationship."
+    },
+    "currency": [
+        "MUR",
+        "Mauritian rupee"
+    ]
+}
