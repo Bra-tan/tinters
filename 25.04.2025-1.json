@@ -1,0 +1,25 @@
+{
+    "name": "Ralph Bauer",
+    "age": 14,
+    "address": {
+        "street": "Jeremiah Camp",
+        "city": "Amandafort",
+        "state": "Minnesota",
+        "zip": "36063"
+    },
+    "contact": {
+        "phone": "+1-279-877-5260x80163",
+        "servicePhone": "800673852"
+    },
+    "birthday": "2011-20-10",
+    "ip": "55.205.62.233",
+    "foo": "bar",
+    "profile": {
+        "about": "Stock life beat me sure. Cold store century race century. Beat course left wall heavy still catch.\nAvoid career myself inside money. Build share believe certain deep building night.",
+        "bio": "Far teach vote beautiful in ready election. Hospital it player listen.\nMatter several relate exactly. While else mission."
+    },
+    "currency": [
+        "GHS",
+        "Ghanaian cedi"
+    ]
+}
