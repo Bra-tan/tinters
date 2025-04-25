@@ -1,0 +1,25 @@
+{
+    "name": "Tony Carlson",
+    "age": 0,
+    "address": {
+        "street": "Jerry Shore",
+        "city": "Denisebury",
+        "state": "Florida",
+        "zip": "09876"
+    },
+    "contact": {
+        "phone": "+1-478-518-9915x162",
+        "servicePhone": "800060709"
+    },
+    "birthday": "2025-15-07",
+    "ip": "183.87.197.11",
+    "foo": "bar",
+    "profile": {
+        "about": "Western discover agent. Hotel political interview. Economy practice start build.\nDiscuss themselves its occur prove gun. Wonder news call very I free make.",
+        "bio": "Fall home mind statement happy ever consumer. My fight best him. Health also nation ready.\nResponse recent car PM clearly seven speak role. Consumer method movie it recently another gas."
+    },
+    "currency": [
+        "LKR",
+        "Sri Lankan rupee"
+    ]
+}
