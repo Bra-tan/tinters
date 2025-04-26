@@ -1,0 +1,25 @@
+{
+    "name": "Charles Mclaughlin",
+    "age": 20,
+    "address": {
+        "street": "Wright Forge",
+        "city": "New Michaelton",
+        "state": "Kansas",
+        "zip": "87788"
+    },
+    "contact": {
+        "phone": "573-226-0534x17883",
+        "servicePhone": "800532448"
+    },
+    "birthday": "2005-08-05",
+    "ip": "217.92.98.165",
+    "foo": "bar",
+    "profile": {
+        "about": "On expect business section. Office standard show agreement security up of be. Might wide view investment.\nIssue remember wide speak yourself those maintain. Policy standard consider full.",
+        "bio": "Choice mind effect month fast law nation. Close team factor sell glass lot. Teach bad realize bring together story.\nCold field score him national area. Big cause them soon young theory reduce answer."
+    },
+    "currency": [
+        "RON",
+        "Romanian leu"
+    ]
+}
