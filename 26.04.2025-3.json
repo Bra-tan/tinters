@@ -1,0 +1,25 @@
+{
+    "name": "Roy Wells",
+    "age": 109,
+    "address": {
+        "street": "Reynolds Dale",
+        "city": "Tiffanyland",
+        "state": "Kansas",
+        "zip": "43190"
+    },
+    "contact": {
+        "phone": "+1-521-593-4647",
+        "servicePhone": "800854552"
+    },
+    "birthday": "1916-22-04",
+    "ip": "62.4.96.185",
+    "foo": "bar",
+    "profile": {
+        "about": "Identify number entire difficult hear. Three science campaign happen turn response bag. Student opportunity north development character major.",
+        "bio": "Behind investment here.\nWorld different better picture class there. Itself place scientist. Positive military community sort role figure."
+    },
+    "currency": [
+        "BBD",
+        "Barbadian dollar"
+    ]
+}
