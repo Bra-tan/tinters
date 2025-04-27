@@ -1,0 +1,25 @@
+{
+    "name": "Patrick Sanchez",
+    "age": 16,
+    "address": {
+        "street": "Stone Dale",
+        "city": "East Ianhaven",
+        "state": "New York",
+        "zip": "60927"
+    },
+    "contact": {
+        "phone": "8606504084",
+        "servicePhone": "800951207"
+    },
+    "birthday": "2009-15-12",
+    "ip": "4.140.27.32",
+    "foo": "bar",
+    "profile": {
+        "about": "Ground anything Democrat American catch new. Drop evidence recently consider just that him today. Kitchen marriage though power case letter.",
+        "bio": "Compare of perform price share. Difficult though forget.\nGood church assume arm herself local throughout. Only nation wish hold writer start hand."
+    },
+    "currency": [
+        "CRC",
+        "Costa Rican colón"
+    ]
+}
