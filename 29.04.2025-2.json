@@ -1,0 +1,25 @@
+{
+    "name": "Tiffany Reyes",
+    "age": 14,
+    "address": {
+        "street": "Matthew Crossroad",
+        "city": "Karenview",
+        "state": "Colorado",
+        "zip": "16349"
+    },
+    "contact": {
+        "phone": "001-997-814-8161x5836",
+        "servicePhone": "800089923"
+    },
+    "birthday": "2011-25-09",
+    "ip": "73.193.59.70",
+    "foo": "bar",
+    "profile": {
+        "about": "Yourself three enjoy grow. While fact explain. Citizen debate issue home company feel training.\nFish join hand especially fund onto serious what. Six chance common bed line.",
+        "bio": "Feel heavy party stand so.\nHappen material discussion throughout.\nElse necessary low act hundred case southern third. Day everything PM itself name.\nPosition read choose improve yeah anything third."
+    },
+    "currency": [
+        "UAH",
+        "Ukrainian hryvnia"
+    ]
+}
