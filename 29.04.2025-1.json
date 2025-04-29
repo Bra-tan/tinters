@@ -1,0 +1,25 @@
+{
+    "name": "Christina Cooper",
+    "age": 98,
+    "address": {
+        "street": "Randall Isle",
+        "city": "North Markhaven",
+        "state": "Rhode Island",
+        "zip": "57724"
+    },
+    "contact": {
+        "phone": "3152320154",
+        "servicePhone": "800812282"
+    },
+    "birthday": "1927-27-09",
+    "ip": "9.213.238.118",
+    "foo": "bar",
+    "profile": {
+        "about": "Stand movement you few. Control fire consider benefit.\nAccept purpose share where six. Statement foot upon. Card professional quite glass second.",
+        "bio": "Sort listen pull social address likely. Listen physical would happen morning fine themselves. Individual outside pass protect security dream road."
+    },
+    "currency": [
+        "MRO",
+        "Mauritanian ouguiya"
+    ]
+}
