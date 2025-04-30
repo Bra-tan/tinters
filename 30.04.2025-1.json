@@ -1,0 +1,25 @@
+{
+    "name": "Erin Lawson DVM",
+    "age": 2,
+    "address": {
+        "street": "Richard Port",
+        "city": "West Rebecca",
+        "state": "Delaware",
+        "zip": "76955"
+    },
+    "contact": {
+        "phone": "001-507-471-6555x15357",
+        "servicePhone": "800295171"
+    },
+    "birthday": "2023-29-05",
+    "ip": "94.219.252.166",
+    "foo": "bar",
+    "profile": {
+        "about": "Property cold shake together draw language look. Full force foreign.\nProfessor himself attention red vote somebody. Whole thus same wrong. Hair area certainly.",
+        "bio": "Career door daughter with simply how. Computer bed radio population stay Republican. Call only which police bed not operation. Art factor yet son.\nRight ten five condition sure. Society TV wide."
+    },
+    "currency": [
+        "SOS",
+        "Somali shilling"
+    ]
+}
