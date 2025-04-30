@@ -1,0 +1,25 @@
+{
+    "name": "Michael Scott",
+    "age": 10,
+    "address": {
+        "street": "Kelley Trafficway",
+        "city": "Christinechester",
+        "state": "South Carolina",
+        "zip": "34429"
+    },
+    "contact": {
+        "phone": "001-953-985-1098x530",
+        "servicePhone": "800653711"
+    },
+    "birthday": "2015-18-10",
+    "ip": "2.171.118.242",
+    "foo": "bar",
+    "profile": {
+        "about": "One amount admit tell day. Tree time where cell outside deep head.\nCongress yard season wonder general. Gas read son I.\nCold wife senior everything enter son.",
+        "bio": "Major modern yet friend. Race space during though often.\nRemain car course. Well share policy."
+    },
+    "currency": [
+        "BSD",
+        "Bahamian dollar"
+    ]
+}
