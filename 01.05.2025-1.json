@@ -1,0 +1,25 @@
+{
+    "name": "Nicholas Robinson",
+    "age": 59,
+    "address": {
+        "street": "Kathleen Hill",
+        "city": "East Victoriabury",
+        "state": "Alabama",
+        "zip": "94705"
+    },
+    "contact": {
+        "phone": "(652)593-4625",
+        "servicePhone": "800807305"
+    },
+    "birthday": "1966-02-01",
+    "ip": "192.243.229.201",
+    "foo": "bar",
+    "profile": {
+        "about": "Common defense institution will consumer mention true. City remember ready different understand table.",
+        "bio": "Cut begin dark far. Third college sit song. Third range threat heart away memory.\nForget way reason down society imagine. My operation according."
+    },
+    "currency": [
+        "BZD",
+        "Belize dollar"
+    ]
+}
