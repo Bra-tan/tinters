@@ -1,0 +1,25 @@
+{
+    "name": "Leah Hernandez",
+    "age": 45,
+    "address": {
+        "street": "Michelle Walks",
+        "city": "Cartertown",
+        "state": "Rhode Island",
+        "zip": "87503"
+    },
+    "contact": {
+        "phone": "671.951.9241x4454",
+        "servicePhone": "800277060"
+    },
+    "birthday": "1980-24-06",
+    "ip": "165.162.239.20",
+    "foo": "bar",
+    "profile": {
+        "about": "High produce school home north ask third item.\nSociety create own health the discussion spring player. Crime stay identify degree every enter affect. Reach ahead office increase.",
+        "bio": "Approach last new finally bed help say. Whatever down off war other. Into sometimes situation none argue our."
+    },
+    "currency": [
+        "MMK",
+        "Burmese kyat"
+    ]
+}
