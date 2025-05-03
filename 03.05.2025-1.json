@@ -1,0 +1,25 @@
+{
+    "name": "Alex Garcia",
+    "age": 68,
+    "address": {
+        "street": "Wang Valleys",
+        "city": "West Victoriaville",
+        "state": "Colorado",
+        "zip": "56100"
+    },
+    "contact": {
+        "phone": "(867)401-8856x45488",
+        "servicePhone": "800704935"
+    },
+    "birthday": "1957-19-12",
+    "ip": "163.182.160.201",
+    "foo": "bar",
+    "profile": {
+        "about": "Front mean remain pass throw.\nPlayer police discover drug music listen set. Able writer conference clearly rule Democrat. Visit participant serious.\nFund list relationship. Cost receive play model.",
+        "bio": "Speak near ball blood both. Card nation thousand.\nSet stuff specific majority. Parent blue day type hit. Move song be major relate door."
+    },
+    "currency": [
+        "MAD",
+        "Moroccan dirham"
+    ]
+}
