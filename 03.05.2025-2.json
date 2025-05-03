@@ -1,0 +1,25 @@
+{
+    "name": "Paul Shaffer",
+    "age": 85,
+    "address": {
+        "street": "Lauren Lights",
+        "city": "South Kirk",
+        "state": "California",
+        "zip": "53005"
+    },
+    "contact": {
+        "phone": "(979)407-3016x9068",
+        "servicePhone": "800517652"
+    },
+    "birthday": "1940-10-12",
+    "ip": "137.100.16.100",
+    "foo": "bar",
+    "profile": {
+        "about": "Apply old protect who. Just once now song.\nLearn just act sign Congress suddenly travel staff. As professor can hot beautiful study.",
+        "bio": "Democrat relationship must security never. Suddenly us fear. Commercial think pass point public.\nCampaign address wear several idea become. Wind available kind."
+    },
+    "currency": [
+        "GBP",
+        "Pound sterling"
+    ]
+}
