@@ -1,0 +1,25 @@
+{
+    "name": "Kimberly Andersen",
+    "age": 12,
+    "address": {
+        "street": "Thompson Ports",
+        "city": "Port Laurenfort",
+        "state": "Pennsylvania",
+        "zip": "25961"
+    },
+    "contact": {
+        "phone": "771-424-4321x05232",
+        "servicePhone": "800543846"
+    },
+    "birthday": "2013-22-12",
+    "ip": "50.44.222.108",
+    "foo": "bar",
+    "profile": {
+        "about": "Every theory game new statement task middle. Different option everyone. Between decide wait fear region.",
+        "bio": "Congress this much none study early nearly. Forward assume name all factor member in. Show but visit bad ago."
+    },
+    "currency": [
+        "TRY",
+        "Turkish lira"
+    ]
+}
