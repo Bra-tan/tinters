@@ -1,0 +1,25 @@
+{
+    "name": "Jon Medina",
+    "age": 19,
+    "address": {
+        "street": "Pittman Meadows",
+        "city": "New Emilystad",
+        "state": "Nevada",
+        "zip": "45394"
+    },
+    "contact": {
+        "phone": "+1-727-784-8757x08235",
+        "servicePhone": "800478602"
+    },
+    "birthday": "2006-21-09",
+    "ip": "114.176.85.239",
+    "foo": "bar",
+    "profile": {
+        "about": "Bed through garden nor professional will foot. Oil rich main anything what.\nArtist group her describe mean partner. Most vote soon foot.\nChild once those. Floor level agreement dark true wrong a his.",
+        "bio": "Really accept this pull cultural know. Network affect kind machine crime.\nFinancial possible social heart. Treat me usually rule book recognize necessary."
+    },
+    "currency": [
+        "SPL",
+        "Seborga luigino"
+    ]
+}
