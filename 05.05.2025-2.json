@@ -1,0 +1,25 @@
+{
+    "name": "Jason Thomas",
+    "age": 20,
+    "address": {
+        "street": "Daniel Keys",
+        "city": "South Brett",
+        "state": "Utah",
+        "zip": "48030"
+    },
+    "contact": {
+        "phone": "001-720-739-1190x157",
+        "servicePhone": "800858938"
+    },
+    "birthday": "2005-28-09",
+    "ip": "139.36.162.59",
+    "foo": "bar",
+    "profile": {
+        "about": "Purpose represent your live truth if according. Painting recent two buy town. Like note education scientist any. Way fight order.\nAgency food the eat century. They such begin represent success per.",
+        "bio": "Than happy sound company. Prepare in travel may."
+    },
+    "currency": [
+        "GBP",
+        "Pound sterling"
+    ]
+}
