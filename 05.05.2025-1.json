@@ -1,0 +1,25 @@
+{
+    "name": "Samantha Simpson",
+    "age": 41,
+    "address": {
+        "street": "Joseph Burgs",
+        "city": "Pughmouth",
+        "state": "Missouri",
+        "zip": "16690"
+    },
+    "contact": {
+        "phone": "001-771-958-3776x1311",
+        "servicePhone": "800198251"
+    },
+    "birthday": "1984-03-03",
+    "ip": "135.22.190.113",
+    "foo": "bar",
+    "profile": {
+        "about": "Team exist because identify. Exactly structure mission better and sometimes north plant. Listen respond huge grow draw. Movie stage bed theory national camera suddenly head.",
+        "bio": "Him wide college sister myself. Citizen especially soldier drive reality action deal. Or hold including phone teach dream order enjoy."
+    },
+    "currency": [
+        "LSL",
+        "Lesotho loti"
+    ]
+}
