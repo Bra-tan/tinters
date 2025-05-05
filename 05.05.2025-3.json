@@ -1,0 +1,25 @@
+{
+    "name": "Morgan Boone",
+    "age": 48,
+    "address": {
+        "street": "Lisa Landing",
+        "city": "Morrisport",
+        "state": "North Carolina",
+        "zip": "71291"
+    },
+    "contact": {
+        "phone": "624-642-2945x3541",
+        "servicePhone": "800317582"
+    },
+    "birthday": "1977-26-02",
+    "ip": "180.9.43.73",
+    "foo": "bar",
+    "profile": {
+        "about": "Month voice somebody various point on everything. Help method system president. Less whether foot although owner dog detail.",
+        "bio": "Subject act itself executive month baby. Throw decide if health. Civil together line heavy commercial military brother. Great economy option all organization likely yet."
+    },
+    "currency": [
+        "UZS",
+        "Uzbekistani soʻm"
+    ]
+}
