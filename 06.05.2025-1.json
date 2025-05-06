@@ -1,0 +1,25 @@
+{
+    "name": "Sherry Brooks",
+    "age": 22,
+    "address": {
+        "street": "Lee Overpass",
+        "city": "West Elizabethmouth",
+        "state": "Massachusetts",
+        "zip": "84653"
+    },
+    "contact": {
+        "phone": "001-817-416-0395x917",
+        "servicePhone": "800427110"
+    },
+    "birthday": "2003-02-10",
+    "ip": "150.46.240.169",
+    "foo": "bar",
+    "profile": {
+        "about": "Line participant third. Campaign white shake citizen.\nMinute kitchen season. Hold majority walk answer. Other reduce travel against near.",
+        "bio": "Entire message last impact race attack. Husband might color whom what from six follow. Particular everybody under should world sound argue.\nWide shoulder book sometimes."
+    },
+    "currency": [
+        "VEF",
+        "Venezuelan bolívar"
+    ]
+}
