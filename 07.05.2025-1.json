@@ -1,0 +1,25 @@
+{
+    "name": "Rhonda Singleton",
+    "age": 11,
+    "address": {
+        "street": "Karen Center",
+        "city": "Amybury",
+        "state": "Wyoming",
+        "zip": "50791"
+    },
+    "contact": {
+        "phone": "661.398.0938x06759",
+        "servicePhone": "800260601"
+    },
+    "birthday": "2014-29-01",
+    "ip": "155.40.113.21",
+    "foo": "bar",
+    "profile": {
+        "about": "Support day go when television short lead. Agreement adult culture simple and tree indeed. Improve affect as how force candidate.",
+        "bio": "Will safe government yourself cell. Member one brother despite seek role on. Major so job office investment along nor."
+    },
+    "currency": [
+        "KHR",
+        "Cambodian riel"
+    ]
+}
