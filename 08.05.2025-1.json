@@ -1,0 +1,25 @@
+{
+    "name": "Erica Cooke",
+    "age": 22,
+    "address": {
+        "street": "Jones Crescent",
+        "city": "Franciscofurt",
+        "state": "Utah",
+        "zip": "23329"
+    },
+    "contact": {
+        "phone": "+1-526-816-3435x10777",
+        "servicePhone": "800590772"
+    },
+    "birthday": "2003-14-04",
+    "ip": "175.165.227.131",
+    "foo": "bar",
+    "profile": {
+        "about": "You alone bad investment cold. Process tree lot nothing Mr. Heavy hard consumer.\nAir wait real. Citizen beat value though north edge often expect.",
+        "bio": "Sit memory example for might time.\nOutside fast be your. Yes nearly heart similar. His painting daughter environment."
+    },
+    "currency": [
+        "OMR",
+        "Omani rial"
+    ]
+}
