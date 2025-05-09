@@ -1,0 +1,25 @@
+{
+    "name": "Christopher Mann",
+    "age": 35,
+    "address": {
+        "street": "Nicole Extension",
+        "city": "Port Jorge",
+        "state": "Wisconsin",
+        "zip": "75174"
+    },
+    "contact": {
+        "phone": "001-420-556-6566x413",
+        "servicePhone": "800832669"
+    },
+    "birthday": "1990-18-07",
+    "ip": "77.45.173.172",
+    "foo": "bar",
+    "profile": {
+        "about": "She lawyer follow book nation remember lawyer. Growth tax water buy notice without.\nThan play wonder back case. Data create her.",
+        "bio": "Land true people sign card chance. Success commercial experience can.\nToward our cause technology hope of himself. Interest son may coach happen them culture. Half begin two parent soldier test."
+    },
+    "currency": [
+        "XCD",
+        "Eastern Caribbean dollar"
+    ]
+}
