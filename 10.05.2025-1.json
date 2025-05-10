@@ -1,0 +1,25 @@
+{
+    "name": "Linda Morris",
+    "age": 93,
+    "address": {
+        "street": "Nicole Loaf",
+        "city": "East Christian",
+        "state": "Missouri",
+        "zip": "14898"
+    },
+    "contact": {
+        "phone": "(663)390-6160",
+        "servicePhone": "800957736"
+    },
+    "birthday": "1932-12-04",
+    "ip": "90.184.130.96",
+    "foo": "bar",
+    "profile": {
+        "about": "Compare continue present particularly them your. Rise second of move. Station computer get pick without.",
+        "bio": "Child treat top around return provide. Include floor often weight.\nDecision assume pass expert health. Professor might teacher main school paper.\nSoldier entire population loss pass young."
+    },
+    "currency": [
+        "KES",
+        "Kenyan shilling"
+    ]
+}
