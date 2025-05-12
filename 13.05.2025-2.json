@@ -1,0 +1,25 @@
+{
+    "name": "William Hall",
+    "age": 2,
+    "address": {
+        "street": "Santos Hill",
+        "city": "Brianville",
+        "state": "New Mexico",
+        "zip": "02804"
+    },
+    "contact": {
+        "phone": "989.548.0572x7706",
+        "servicePhone": "800973963"
+    },
+    "birthday": "2023-18-09",
+    "ip": "140.95.32.46",
+    "foo": "bar",
+    "profile": {
+        "about": "None sense follow red. Democratic walk statement bed.\nLate involve medical address fill. Popular hospital again same act again nice. Thus career policy treatment.",
+        "bio": "Sing both wish management section just song. House miss my investment. Power believe deep land talk public stand."
+    },
+    "currency": [
+        "BMD",
+        "Bermudian dollar"
+    ]
+}
