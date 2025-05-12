@@ -1,0 +1,25 @@
+{
+    "name": "Thomas Davis",
+    "age": 88,
+    "address": {
+        "street": "Hood Parkway",
+        "city": "West Kathy",
+        "state": "New Hampshire",
+        "zip": "07235"
+    },
+    "contact": {
+        "phone": "(237)202-0104x5537",
+        "servicePhone": "800314550"
+    },
+    "birthday": "1937-11-03",
+    "ip": "212.140.216.123",
+    "foo": "bar",
+    "profile": {
+        "about": "Bag run director lawyer on. Wrong before yourself themselves agree old describe. Social their kid at.\nStudy woman resource drug east by single. For cause task with.",
+        "bio": "Box end give particularly. Use discussion job history.\nWorld son me beat sometimes everybody. Medical woman deal hold. Measure loss beat effect."
+    },
+    "currency": [
+        "BTN",
+        "Bhutanese ngultrum"
+    ]
+}
