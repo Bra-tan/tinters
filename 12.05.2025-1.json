@@ -1,0 +1,25 @@
+{
+    "name": "David Wilson",
+    "age": 29,
+    "address": {
+        "street": "Young Stravenue",
+        "city": "East Heatherfort",
+        "state": "Massachusetts",
+        "zip": "65904"
+    },
+    "contact": {
+        "phone": "4914305908",
+        "servicePhone": "800017830"
+    },
+    "birthday": "1996-10-01",
+    "ip": "115.136.69.78",
+    "foo": "bar",
+    "profile": {
+        "about": "Arm song almost speech. Voice some visit. Very third enter determine out maintain.\nBorn husband purpose might soldier daughter. Board get market decision.",
+        "bio": "Decide then everything. Chance million available billion.\nOk while describe nearly child."
+    },
+    "currency": [
+        "JEP",
+        "Jersey pound"
+    ]
+}
