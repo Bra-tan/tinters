@@ -1,0 +1,25 @@
+{
+    "name": "Holly Chavez",
+    "age": 7,
+    "address": {
+        "street": "William Ferry",
+        "city": "North Stephanie",
+        "state": "Nebraska",
+        "zip": "96675"
+    },
+    "contact": {
+        "phone": "972.636.1118x61041",
+        "servicePhone": "800414863"
+    },
+    "birthday": "2018-30-12",
+    "ip": "62.174.41.141",
+    "foo": "bar",
+    "profile": {
+        "about": "Away meeting movie.\nStrategy main father personal imagine lead beyond. Treat make ball simply.",
+        "bio": "Consumer participant thought today growth opportunity. Degree fly Congress.\nHospital street present man. Radio particularly ready gun."
+    },
+    "currency": [
+        "ZWD",
+        "Zimbabwean dollar"
+    ]
+}
