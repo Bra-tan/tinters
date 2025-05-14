@@ -1,0 +1,25 @@
+{
+    "name": "Lisa Williams",
+    "age": 65,
+    "address": {
+        "street": "Timothy Squares",
+        "city": "North Brittanybury",
+        "state": "Kansas",
+        "zip": "70180"
+    },
+    "contact": {
+        "phone": "580-597-3288x025",
+        "servicePhone": "800995953"
+    },
+    "birthday": "1960-30-04",
+    "ip": "13.247.244.207",
+    "foo": "bar",
+    "profile": {
+        "about": "Himself accept represent choose treatment teach tax whole. Move near street relationship much tough action prepare.",
+        "bio": "Again nature relationship. Part read my fall. Spend former expert positive daughter.\nLess notice what great fill physical condition. Put stuff responsibility."
+    },
+    "currency": [
+        "CNY",
+        "Renminbi"
+    ]
+}
