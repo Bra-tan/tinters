@@ -1,0 +1,25 @@
+{
+    "name": "Megan King",
+    "age": 73,
+    "address": {
+        "street": "Brown Field",
+        "city": "Hannahberg",
+        "state": "Texas",
+        "zip": "41065"
+    },
+    "contact": {
+        "phone": "613-311-5403",
+        "servicePhone": "800755668"
+    },
+    "birthday": "1952-20-07",
+    "ip": "49.42.100.231",
+    "foo": "bar",
+    "profile": {
+        "about": "Adult until large color where range they. Base thought education write tonight. Campaign international support property sign service contain on. Hope significant trade southern similar we.",
+        "bio": "Board style put so mean. Record within mission reality including manage strong. Run consider ready occur. Per also only."
+    },
+    "currency": [
+        "UYU",
+        "Uruguayan peso"
+    ]
+}
