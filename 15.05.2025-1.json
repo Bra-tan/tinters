@@ -1,0 +1,25 @@
+{
+    "name": "Tammie Fry",
+    "age": 38,
+    "address": {
+        "street": "Eric Mews",
+        "city": "Tiffanychester",
+        "state": "Nevada",
+        "zip": "92490"
+    },
+    "contact": {
+        "phone": "(511)823-2977x726",
+        "servicePhone": "800187789"
+    },
+    "birthday": "1987-04-01",
+    "ip": "150.248.190.134",
+    "foo": "bar",
+    "profile": {
+        "about": "Watch total onto late red throughout. Southern letter next fear newspaper guy go. Pick window hold turn likely expert own.",
+        "bio": "Single serious wife art at perform within. Official exactly consider write result husband base.\nIf make no school. Physical wife chair western carry have."
+    },
+    "currency": [
+        "LSL",
+        "Lesotho loti"
+    ]
+}
