@@ -1,0 +1,25 @@
+{
+    "name": "Sierra Morgan",
+    "age": 5,
+    "address": {
+        "street": "Gwendolyn Orchard",
+        "city": "Jamesburgh",
+        "state": "New Jersey",
+        "zip": "06805"
+    },
+    "contact": {
+        "phone": "4169303650",
+        "servicePhone": "800140351"
+    },
+    "birthday": "2020-27-07",
+    "ip": "37.73.247.175",
+    "foo": "bar",
+    "profile": {
+        "about": "Race late leave blood our pass increase fall. Smile personal involve onto sit medical stop.\nEverybody second TV church. Protect difficult clearly financial another. Car how think because contain.",
+        "bio": "Tree and then country she left. Range just us tough than. Possible level type write hot value foot once.\nCan still keep truth executive whatever. The issue investment why order measure story."
+    },
+    "currency": [
+        "MYR",
+        "Malaysian ringgit"
+    ]
+}
