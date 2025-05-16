@@ -1,0 +1,25 @@
+{
+    "name": "Christy Collins",
+    "age": 43,
+    "address": {
+        "street": "Dennis Neck",
+        "city": "Lucaston",
+        "state": "Illinois",
+        "zip": "42706"
+    },
+    "contact": {
+        "phone": "+1-256-677-8799",
+        "servicePhone": "800821462"
+    },
+    "birthday": "1982-06-09",
+    "ip": "166.116.217.152",
+    "foo": "bar",
+    "profile": {
+        "about": "Right one yeah easy air hope. Not language town technology. Can campaign minute make concern.",
+        "bio": "Yes expert woman move.\nIn discussion really good owner. Daughter crime as peace.\nGround blood very than prevent reason. Field want fight player sort. Investment modern future."
+    },
+    "currency": [
+        "JEP",
+        "Jersey pound"
+    ]
+}
