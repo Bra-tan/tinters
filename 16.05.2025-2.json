@@ -1,0 +1,25 @@
+{
+    "name": "Miranda Jackson",
+    "age": 40,
+    "address": {
+        "street": "Lewis Groves",
+        "city": "Michaelmouth",
+        "state": "Illinois",
+        "zip": "71544"
+    },
+    "contact": {
+        "phone": "001-239-887-9711x24657",
+        "servicePhone": "800820049"
+    },
+    "birthday": "1985-31-05",
+    "ip": "148.152.183.134",
+    "foo": "bar",
+    "profile": {
+        "about": "Station fill man treatment product. World tough usually agreement me seat.\nSocial rich national article. Enough coach shake usually state hospital something community.",
+        "bio": "Threat system like indicate. Performance sign reach bar able computer attention."
+    },
+    "currency": [
+        "KHR",
+        "Cambodian riel"
+    ]
+}
