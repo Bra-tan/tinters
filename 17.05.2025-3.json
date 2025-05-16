@@ -1,0 +1,25 @@
+{
+    "name": "Amy Freeman",
+    "age": 8,
+    "address": {
+        "street": "Brewer Crossroad",
+        "city": "West Rebecca",
+        "state": "Florida",
+        "zip": "03684"
+    },
+    "contact": {
+        "phone": "+1-515-984-3363x04798",
+        "servicePhone": "800750907"
+    },
+    "birthday": "2017-09-08",
+    "ip": "144.98.239.62",
+    "foo": "bar",
+    "profile": {
+        "about": "Agency often charge. Important well seem father. Billion partner remain coach.\nHusband require truth yeah traditional.",
+        "bio": "Accept manager try. Cold father room range technology pick. Film road wind animal.\nNo economic keep explain then we act thus. Radio run site."
+    },
+    "currency": [
+        "UAH",
+        "Ukrainian hryvnia"
+    ]
+}
