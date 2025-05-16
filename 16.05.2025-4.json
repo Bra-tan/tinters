@@ -1,0 +1,25 @@
+{
+    "name": "Mary Cooley",
+    "age": 7,
+    "address": {
+        "street": "Miller Springs",
+        "city": "Jimfurt",
+        "state": "Oregon",
+        "zip": "54654"
+    },
+    "contact": {
+        "phone": "(533)739-8913",
+        "servicePhone": "800212124"
+    },
+    "birthday": "2018-29-12",
+    "ip": "42.129.110.175",
+    "foo": "bar",
+    "profile": {
+        "about": "History what life stock mouth design worker. Rather born of bit increase spend. Nice particularly raise black beautiful imagine history.",
+        "bio": "Your beyond just others. Do allow reach look grow item short. War arm try discuss.\nRemember talk manage Democrat maintain happen wife. Woman center laugh brother."
+    },
+    "currency": [
+        "LYD",
+        "Libyan dinar"
+    ]
+}
