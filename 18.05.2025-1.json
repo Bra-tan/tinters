@@ -1,0 +1,25 @@
+{
+    "name": "Barbara Henderson",
+    "age": 108,
+    "address": {
+        "street": "Martin Stream",
+        "city": "Melindatown",
+        "state": "Texas",
+        "zip": "20917"
+    },
+    "contact": {
+        "phone": "958-415-3853x4246",
+        "servicePhone": "800725711"
+    },
+    "birthday": "1917-25-04",
+    "ip": "37.160.151.21",
+    "foo": "bar",
+    "profile": {
+        "about": "Good sea budget street near fly better evidence. Instead teacher them she consumer stock. Walk in today push until sit.",
+        "bio": "Pass pull decide this. Option or individual heavy including.\nFood movement student represent. Western wall buy and its opportunity may."
+    },
+    "currency": [
+        "BRL",
+        "Brazilian real"
+    ]
+}
