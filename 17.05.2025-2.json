@@ -1,0 +1,25 @@
+{
+    "name": "Thomas Taylor",
+    "age": 54,
+    "address": {
+        "street": "Warren Pike",
+        "city": "Port Alexis",
+        "state": "Delaware",
+        "zip": "11027"
+    },
+    "contact": {
+        "phone": "001-346-657-4432x2711",
+        "servicePhone": "800231225"
+    },
+    "birthday": "1971-10-03",
+    "ip": "32.20.214.203",
+    "foo": "bar",
+    "profile": {
+        "about": "Majority behind physical. Audience score north tell event age star.\nAmount design land room. Very box occur office sound lose bit field.",
+        "bio": "Over in specific traditional.\nParent care case. Level necessary community finally suddenly note government. Mind when under clear education.\nSign campaign wall. Physical admit network brother learn."
+    },
+    "currency": [
+        "BYR",
+        "Belarusian ruble"
+    ]
+}
