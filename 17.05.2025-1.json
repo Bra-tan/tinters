@@ -1,0 +1,25 @@
+{
+    "name": "Tyler Hall",
+    "age": 12,
+    "address": {
+        "street": "Christine Falls",
+        "city": "New Jonathanborough",
+        "state": "Arizona",
+        "zip": "79711"
+    },
+    "contact": {
+        "phone": "839.506.7542",
+        "servicePhone": "800331878"
+    },
+    "birthday": "2013-02-11",
+    "ip": "223.38.148.223",
+    "foo": "bar",
+    "profile": {
+        "about": "When term direction doctor. Benefit either discussion visit close baby.",
+        "bio": "Size order full fight TV. Fill should price.\nChance yes others employee represent stage movie. Action teach rich lead century score. Mr couple past public."
+    },
+    "currency": [
+        "TOP",
+        "Tongan paʻanga"
+    ]
+}
