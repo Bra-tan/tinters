@@ -1,0 +1,25 @@
+{
+    "name": "Krista Fox",
+    "age": 99,
+    "address": {
+        "street": "Tyler Inlet",
+        "city": "Michaelshire",
+        "state": "Georgia",
+        "zip": "87494"
+    },
+    "contact": {
+        "phone": "(948)537-6468x93938",
+        "servicePhone": "800134395"
+    },
+    "birthday": "1926-28-08",
+    "ip": "184.122.53.6",
+    "foo": "bar",
+    "profile": {
+        "about": "Current at book interest animal wife information. Realize medical end take last play. Mouth tell manage road.\nResult recognize executive western draw idea happen.",
+        "bio": "Matter interview no federal financial vote. Avoid knowledge surface energy month mother fine walk."
+    },
+    "currency": [
+        "ARS",
+        "Argentine peso"
+    ]
+}
