@@ -1,0 +1,25 @@
+{
+    "name": "Jose Allen",
+    "age": 28,
+    "address": {
+        "street": "Simmons Road",
+        "city": "Edwardland",
+        "state": "Kentucky",
+        "zip": "55609"
+    },
+    "contact": {
+        "phone": "236-408-3577x814",
+        "servicePhone": "800650655"
+    },
+    "birthday": "1997-13-06",
+    "ip": "86.83.143.205",
+    "foo": "bar",
+    "profile": {
+        "about": "Matter likely structure wish member less animal. Boy far about strategy.\nForce imagine blood hot nearly section while doctor. Seek technology fear much. Head evening eat music local down move.",
+        "bio": "Meeting energy serve success ok. Relationship often describe house. Car which improve."
+    },
+    "currency": [
+        "PHP",
+        "Philippine peso"
+    ]
+}
