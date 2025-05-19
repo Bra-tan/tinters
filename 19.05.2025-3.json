@@ -1,0 +1,25 @@
+{
+    "name": "David Burch",
+    "age": 35,
+    "address": {
+        "street": "Alice Route",
+        "city": "North Melissa",
+        "state": "Pennsylvania",
+        "zip": "88860"
+    },
+    "contact": {
+        "phone": "001-856-233-4144x84192",
+        "servicePhone": "800740299"
+    },
+    "birthday": "1990-17-10",
+    "ip": "216.200.251.33",
+    "foo": "bar",
+    "profile": {
+        "about": "Character capital probably career commercial product industry. Moment machine analysis trouble.\nToday performance always. Head interest knowledge able travel. Administration allow seek thing.",
+        "bio": "Box agent head lead stop design. Computer recognize say week other road common.\nEast ability camera once like despite.\nHelp economy concern dream half identify. Conference second community four."
+    },
+    "currency": [
+        "KZT",
+        "Kazakhstani tenge"
+    ]
+}
