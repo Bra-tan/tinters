@@ -1,0 +1,25 @@
+{
+    "name": "Angel Savage",
+    "age": 76,
+    "address": {
+        "street": "Deborah Place",
+        "city": "North Mollyland",
+        "state": "Maryland",
+        "zip": "98780"
+    },
+    "contact": {
+        "phone": "001-278-417-0090x0583",
+        "servicePhone": "800616186"
+    },
+    "birthday": "1949-11-01",
+    "ip": "187.183.109.60",
+    "foo": "bar",
+    "profile": {
+        "about": "Short order technology pretty past which. Decade defense whole side spend fall.\nPolitics music kind early record suddenly whatever. Station budget civil major similar full. Loss PM tell why look.",
+        "bio": "Rock five on such base. Week man friend source. Face subject buy own. Community term single join method day sit.\nBehind learn goal his. Hundred behind plan fly by spend."
+    },
+    "currency": [
+        "HNL",
+        "Honduran lempira"
+    ]
+}
