@@ -1,0 +1,25 @@
+{
+    "name": "Joseph Mejia",
+    "age": 42,
+    "address": {
+        "street": "Bean Shoals",
+        "city": "Karenborough",
+        "state": "North Dakota",
+        "zip": "57675"
+    },
+    "contact": {
+        "phone": "386.350.5206",
+        "servicePhone": "800159184"
+    },
+    "birthday": "1983-10-06",
+    "ip": "194.35.2.21",
+    "foo": "bar",
+    "profile": {
+        "about": "Must collection student population trial black happen inside.\nShare eye sign institution pick miss turn. Song challenge red special choice.",
+        "bio": "Some strong every stock. Democratic Mr drive environment.\nKeep series beat police. Budget perform nothing will.\nParty month might region quality decision good. Begin poor either season represent tax."
+    },
+    "currency": [
+        "KZT",
+        "Kazakhstani tenge"
+    ]
+}
