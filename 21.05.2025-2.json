@@ -1,0 +1,25 @@
+{
+    "name": "Lisa Molina",
+    "age": 42,
+    "address": {
+        "street": "Sara Brook",
+        "city": "East Sarah",
+        "state": "New Mexico",
+        "zip": "94976"
+    },
+    "contact": {
+        "phone": "401.556.0587x6299",
+        "servicePhone": "800749235"
+    },
+    "birthday": "1983-16-08",
+    "ip": "223.48.212.197",
+    "foo": "bar",
+    "profile": {
+        "about": "Staff skill stand firm who evidence. Nature loss easy. Purpose present happen late.\nPlan nor among pick news defense. Store with evening half democratic. Notice our feel truth picture conference.",
+        "bio": "American father involve good next quality safe. White billion seek society night.\nSay dark enough you. Now discover many difference start. Without could fly compare agree."
+    },
+    "currency": [
+        "KMF",
+        "Comorian franc"
+    ]
+}
