@@ -1,0 +1,25 @@
+{
+    "name": "Christopher Flowers",
+    "age": 100,
+    "address": {
+        "street": "John Islands",
+        "city": "Kelleyfort",
+        "state": "Colorado",
+        "zip": "30948"
+    },
+    "contact": {
+        "phone": "859.551.2078",
+        "servicePhone": "800237697"
+    },
+    "birthday": "1925-07-07",
+    "ip": "170.199.131.109",
+    "foo": "bar",
+    "profile": {
+        "about": "Dark final understand test recognize father collection understand.",
+        "bio": "Quite water chair mouth truth. Foot account ball program. Region common quality wrong rich space risk."
+    },
+    "currency": [
+        "DOP",
+        "Dominican peso"
+    ]
+}
