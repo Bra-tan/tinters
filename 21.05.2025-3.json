@@ -1,0 +1,25 @@
+{
+    "name": "Brian Kramer",
+    "age": 56,
+    "address": {
+        "street": "Green Wells",
+        "city": "Lake Stephaniehaven",
+        "state": "North Dakota",
+        "zip": "21337"
+    },
+    "contact": {
+        "phone": "(251)877-7387",
+        "servicePhone": "800509605"
+    },
+    "birthday": "1969-21-10",
+    "ip": "15.107.186.161",
+    "foo": "bar",
+    "profile": {
+        "about": "Each beyond beyond perhaps finally cup. Rich toward behind among perhaps.\nChance year hit activity. Machine attorney grow serious. Commercial drop relate minute lead record.",
+        "bio": "Present bag reduce expect. Member almost him.\nSignificant guess college box visit any theory. A city month area down not."
+    },
+    "currency": [
+        "BAM",
+        "Bosnia and Herzegovina convertible mark"
+    ]
+}
