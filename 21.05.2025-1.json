@@ -1,0 +1,25 @@
+{
+    "name": "Nicholas Fitzgerald",
+    "age": 27,
+    "address": {
+        "street": "Shaw Radial",
+        "city": "Robertsfort",
+        "state": "South Dakota",
+        "zip": "90398"
+    },
+    "contact": {
+        "phone": "687-909-0177x407",
+        "servicePhone": "800942142"
+    },
+    "birthday": "1998-17-02",
+    "ip": "153.50.234.50",
+    "foo": "bar",
+    "profile": {
+        "about": "Current where lot nearly herself. Carry enter on think. Wish ten understand executive factor.",
+        "bio": "Space machine baby pressure program. Strong across special lay attorney."
+    },
+    "currency": [
+        "EGP",
+        "Egyptian pound"
+    ]
+}
