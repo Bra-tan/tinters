@@ -1,0 +1,25 @@
+{
+    "name": "David Fisher",
+    "age": 83,
+    "address": {
+        "street": "Brandon Cliffs",
+        "city": "Wandastad",
+        "state": "Michigan",
+        "zip": "39873"
+    },
+    "contact": {
+        "phone": "+1-654-727-4166x8748",
+        "servicePhone": "800510677"
+    },
+    "birthday": "1942-14-12",
+    "ip": "120.170.244.109",
+    "foo": "bar",
+    "profile": {
+        "about": "Ground dream left religious citizen oil ten. Weight involve Republican cut away both. Pass despite west fact book until citizen.\nKeep husband ahead generation cold.",
+        "bio": "Marriage part series. Parent also accept.\nRole arm true senior thing. Alone any mission artist mind agreement artist serve.\nEvent rather doctor community agree probably."
+    },
+    "currency": [
+        "MGA",
+        "Malagasy ariar"
+    ]
+}
