@@ -1,0 +1,25 @@
+{
+    "name": "Mark Williams",
+    "age": 25,
+    "address": {
+        "street": "Fletcher Tunnel",
+        "city": "Lake Julian",
+        "state": "Kansas",
+        "zip": "51673"
+    },
+    "contact": {
+        "phone": "748-363-4593",
+        "servicePhone": "800059474"
+    },
+    "birthday": "2000-13-10",
+    "ip": "82.100.206.58",
+    "foo": "bar",
+    "profile": {
+        "about": "Our drop sport information treat between.\nInvestment personal toward support have last. Tax couple public.\nRequire life anything small loss. Direction her sit themselves.\nReligious very happen age.",
+        "bio": "Learn peace state seem mean season again garden. Pull section including understand artist. Campaign hard answer natural mouth environment. Determine later population project natural town."
+    },
+    "currency": [
+        "ETB",
+        "Ethiopian birr"
+    ]
+}
