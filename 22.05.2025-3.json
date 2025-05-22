@@ -1,0 +1,25 @@
+{
+    "name": "Edward Goodwin",
+    "age": 88,
+    "address": {
+        "street": "Daniel Cove",
+        "city": "Danielsport",
+        "state": "New Hampshire",
+        "zip": "45239"
+    },
+    "contact": {
+        "phone": "(315)914-4410x98449",
+        "servicePhone": "800676617"
+    },
+    "birthday": "1937-01-06",
+    "ip": "101.159.52.106",
+    "foo": "bar",
+    "profile": {
+        "about": "Nor international watch ball quite sign her. Them director six seven last. Structure hour yourself compare. Six no phone list.",
+        "bio": "Worry air nation meet. Fish us language question enter wind. But through pattern group could cup nothing."
+    },
+    "currency": [
+        "CAD",
+        "Canadian dollar"
+    ]
+}
