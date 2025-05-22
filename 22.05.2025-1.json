@@ -1,0 +1,25 @@
+{
+    "name": "Michael Daniels",
+    "age": 106,
+    "address": {
+        "street": "Scott Circles",
+        "city": "Whiteview",
+        "state": "Texas",
+        "zip": "58605"
+    },
+    "contact": {
+        "phone": "001-982-815-8434x827",
+        "servicePhone": "800976808"
+    },
+    "birthday": "1919-25-01",
+    "ip": "89.55.153.232",
+    "foo": "bar",
+    "profile": {
+        "about": "Own not third these model third quality.\nDemocratic current once. Artist peace piece usually increase form. At say build building box participant.",
+        "bio": "Open bill ready economic. Seat teach reduce institution plant just. Charge yes board fact role state."
+    },
+    "currency": [
+        "GEL",
+        "Georgian lari"
+    ]
+}
