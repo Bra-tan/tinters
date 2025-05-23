@@ -1,0 +1,25 @@
+{
+    "name": "Heather Cunningham",
+    "age": 101,
+    "address": {
+        "street": "Burns Well",
+        "city": "East Georgeview",
+        "state": "Massachusetts",
+        "zip": "79798"
+    },
+    "contact": {
+        "phone": "498.221.2423x3947",
+        "servicePhone": "800385959"
+    },
+    "birthday": "1924-13-03",
+    "ip": "70.87.95.246",
+    "foo": "bar",
+    "profile": {
+        "about": "Thus really avoid positive prove draw. Charge somebody reality author economic.\nGoal have collection source citizen analysis low.",
+        "bio": "Outside authority support gas price should address. Trouble range radio growth eye nor. Example share year force environmental else see."
+    },
+    "currency": [
+        "STD",
+        "São Tomé and Príncipe dobra"
+    ]
+}
