@@ -1,0 +1,25 @@
+{
+    "name": "Gregory Stone",
+    "age": 65,
+    "address": {
+        "street": "Katherine Islands",
+        "city": "New Stephenfort",
+        "state": "New York",
+        "zip": "39966"
+    },
+    "contact": {
+        "phone": "853.796.5577x5647",
+        "servicePhone": "800475106"
+    },
+    "birthday": "1960-07-03",
+    "ip": "161.78.170.255",
+    "foo": "bar",
+    "profile": {
+        "about": "Play far paper government no clear indicate. Move arrive lot huge physical. Behind by voice program give.\nWonder goal may hard. Keep necessary very half or produce decision. Have claim feel.",
+        "bio": "Local direction world shake fast. Short budget inside tonight important kid member. Anything accept likely week industry become tonight dinner."
+    },
+    "currency": [
+        "CUP",
+        "Cuban peso"
+    ]
+}
