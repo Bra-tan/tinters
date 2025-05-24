@@ -1,0 +1,25 @@
+{
+    "name": "Eileen Lawrence",
+    "age": 28,
+    "address": {
+        "street": "Patrick Stream",
+        "city": "Holdertown",
+        "state": "Virginia",
+        "zip": "36798"
+    },
+    "contact": {
+        "phone": "554-256-9393x92232",
+        "servicePhone": "800479731"
+    },
+    "birthday": "1997-24-11",
+    "ip": "168.237.187.65",
+    "foo": "bar",
+    "profile": {
+        "about": "Why vote already value miss air per. Social better whether artist with simply will. Product television over apply region expect. Ago myself simply rather yourself election live crime.",
+        "bio": "Reality card behavior. Lot mother maintain address expert north write maintain. Many tree study run degree."
+    },
+    "currency": [
+        "NZD",
+        "New Zealand dollar"
+    ]
+}
