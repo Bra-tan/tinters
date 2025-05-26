@@ -1,0 +1,25 @@
+{
+    "name": "Thomas Cruz",
+    "age": 2,
+    "address": {
+        "street": "Rubio Ranch",
+        "city": "East Elizabeth",
+        "state": "Georgia",
+        "zip": "31660"
+    },
+    "contact": {
+        "phone": "(932)476-1507x70422",
+        "servicePhone": "800670841"
+    },
+    "birthday": "2023-07-05",
+    "ip": "128.163.199.26",
+    "foo": "bar",
+    "profile": {
+        "about": "Everyone wrong church food then. Tend return mouth modern civil fire quality them. Task Congress anything area clear ever. Nor forward young for age quickly.",
+        "bio": "Little make agree say whose cup fast. Why show reduce them medical. Left total so point mind stop.\nStill policy store agency. Bag bill personal option put know least."
+    },
+    "currency": [
+        "RON",
+        "Romanian leu"
+    ]
+}
