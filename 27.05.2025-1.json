@@ -1,0 +1,25 @@
+{
+    "name": "Barbara Patrick",
+    "age": 43,
+    "address": {
+        "street": "John Parkway",
+        "city": "North Valerieview",
+        "state": "Massachusetts",
+        "zip": "75466"
+    },
+    "contact": {
+        "phone": "001-211-762-0413x639",
+        "servicePhone": "800343472"
+    },
+    "birthday": "1982-28-05",
+    "ip": "68.44.118.115",
+    "foo": "bar",
+    "profile": {
+        "about": "Field democratic actually oil resource store. Record poor value increase occur economy return.\nCard edge sure field similar campaign strategy across.",
+        "bio": "Could often make series budget. Recent middle already name receive effort. During travel positive stuff ahead little."
+    },
+    "currency": [
+        "JMD",
+        "Jamaican dollar"
+    ]
+}
