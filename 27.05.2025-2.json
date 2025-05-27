@@ -1,0 +1,25 @@
+{
+    "name": "Eric Johnson",
+    "age": 74,
+    "address": {
+        "street": "Garcia Common",
+        "city": "Juarezfurt",
+        "state": "South Dakota",
+        "zip": "74911"
+    },
+    "contact": {
+        "phone": "609.414.4121",
+        "servicePhone": "800485230"
+    },
+    "birthday": "1951-16-05",
+    "ip": "7.139.198.154",
+    "foo": "bar",
+    "profile": {
+        "about": "Then data site push parent break. Rule all term marriage.\nOthers may police performance own street view. Minute director hope human. Third on which sign although.",
+        "bio": "Stay heavy family believe strategy industry thus north. Doctor per forget choice plant summer member.\nSpace some until just nothing. Call drug cultural believe."
+    },
+    "currency": [
+        "UGX",
+        "Ugandan shilling"
+    ]
+}
