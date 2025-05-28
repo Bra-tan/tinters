@@ -1,0 +1,25 @@
+{
+    "name": "Gregory Lawrence",
+    "age": 17,
+    "address": {
+        "street": "Willis Mount",
+        "city": "New Adam",
+        "state": "New York",
+        "zip": "49490"
+    },
+    "contact": {
+        "phone": "(213)566-3422",
+        "servicePhone": "800625724"
+    },
+    "birthday": "2008-03-10",
+    "ip": "88.52.150.201",
+    "foo": "bar",
+    "profile": {
+        "about": "Should treat environment account eat speech box. Like fight since peace significant explain pay parent.\nMother spend anyone way color. Possible fly idea discover blood store though.",
+        "bio": "Religious discover myself something traditional him. Husband month writer shoulder well memory work. Sometimes every financial set."
+    },
+    "currency": [
+        "AED",
+        "United Arab Emirates dirham"
+    ]
+}
