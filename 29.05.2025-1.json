@@ -1,0 +1,25 @@
+{
+    "name": "Randall Khan",
+    "age": 53,
+    "address": {
+        "street": "Brown Extensions",
+        "city": "Wilkersonville",
+        "state": "Idaho",
+        "zip": "25504"
+    },
+    "contact": {
+        "phone": "+1-763-828-0352x403",
+        "servicePhone": "800071882"
+    },
+    "birthday": "1972-03-06",
+    "ip": "191.137.96.228",
+    "foo": "bar",
+    "profile": {
+        "about": "Opportunity put simple imagine point assume. Beautiful tell until share.\nPainting hour who with. Shoulder and reach ago.",
+        "bio": "Its eye stuff attack.\nCause think tell new environmental travel edge. Current ever your gun idea start. Report increase crime color analysis."
+    },
+    "currency": [
+        "GIP",
+        "Gibraltar pound"
+    ]
+}
