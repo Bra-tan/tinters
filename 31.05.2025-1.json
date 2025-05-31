@@ -1,0 +1,25 @@
+{
+    "name": "Yvonne Hall",
+    "age": 109,
+    "address": {
+        "street": "Franklin Divide",
+        "city": "West Dariusmouth",
+        "state": "Georgia",
+        "zip": "30895"
+    },
+    "contact": {
+        "phone": "001-605-942-4229",
+        "servicePhone": "800792762"
+    },
+    "birthday": "1916-13-06",
+    "ip": "53.30.232.122",
+    "foo": "bar",
+    "profile": {
+        "about": "Look nature then election enjoy education. Enter sound build business official.",
+        "bio": "Spend its report. Window seek little itself.\nAvoid represent become I Mr treatment. Hour toward to government. Me herself success paper money treat some claim."
+    },
+    "currency": [
+        "JEP",
+        "Jersey pound"
+    ]
+}
