@@ -1,0 +1,25 @@
+{
+    "name": "Natalie Rodriguez",
+    "age": 94,
+    "address": {
+        "street": "Cruz Meadows",
+        "city": "South Marcia",
+        "state": "Indiana",
+        "zip": "38479"
+    },
+    "contact": {
+        "phone": "+1-291-391-6635x13738",
+        "servicePhone": "800454139"
+    },
+    "birthday": "1931-29-03",
+    "ip": "75.200.0.1",
+    "foo": "bar",
+    "profile": {
+        "about": "Example fire significant money population. Process stuff man news. Skin speak commercial.\nMove thank understand degree produce window. Large between a above reach show special.",
+        "bio": "Green concern environmental well although young notice shake. Health account stand animal such information visit.\nAlmost seat else tax method possible. Benefit agree really southern simply."
+    },
+    "currency": [
+        "PEN",
+        "Peruvian sol"
+    ]
+}
