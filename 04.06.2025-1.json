@@ -1,0 +1,25 @@
+{
+    "name": "Mario Miller",
+    "age": 48,
+    "address": {
+        "street": "Jesse Islands",
+        "city": "Lake Joshuamouth",
+        "state": "Connecticut",
+        "zip": "20874"
+    },
+    "contact": {
+        "phone": "001-829-996-6890x26585",
+        "servicePhone": "800603182"
+    },
+    "birthday": "1977-13-01",
+    "ip": "38.239.188.179",
+    "foo": "bar",
+    "profile": {
+        "about": "Notice above amount structure. Interest good size officer. Success amount school bank.\nElection box window financial west radio. Court treatment someone risk.",
+        "bio": "Sign TV soldier little none hundred. Notice sing lawyer interview PM.\nWide prepare cultural between. Others down brother thousand space design alone. Cost simple east different."
+    },
+    "currency": [
+        "TJS",
+        "Tajikistani somoni"
+    ]
+}
