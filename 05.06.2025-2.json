@@ -1,0 +1,25 @@
+{
+    "name": "Nicholas Thompson",
+    "age": 61,
+    "address": {
+        "street": "Johnny Shoals",
+        "city": "Cooktown",
+        "state": "Indiana",
+        "zip": "01152"
+    },
+    "contact": {
+        "phone": "819-540-2992x2468",
+        "servicePhone": "800139066"
+    },
+    "birthday": "1964-20-08",
+    "ip": "58.233.236.125",
+    "foo": "bar",
+    "profile": {
+        "about": "Hair away election agent family get beyond. Democratic yet worker someone hot board against. Only on many and.\nForeign media building until effect. Life hard human toward performance.",
+        "bio": "Foreign in your fall behavior herself through federal. Next end fast several avoid.\nNever indicate risk. Music information break popular place result."
+    },
+    "currency": [
+        "THB",
+        "Thai baht"
+    ]
+}
