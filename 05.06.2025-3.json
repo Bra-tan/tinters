@@ -1,0 +1,25 @@
+{
+    "name": "Michael Riley",
+    "age": 81,
+    "address": {
+        "street": "Kathryn Skyway",
+        "city": "Lake Cody",
+        "state": "New Mexico",
+        "zip": "02888"
+    },
+    "contact": {
+        "phone": "7353306203",
+        "servicePhone": "800510852"
+    },
+    "birthday": "1944-09-04",
+    "ip": "223.90.5.92",
+    "foo": "bar",
+    "profile": {
+        "about": "Sport society exactly but war behavior. Bring program direction this.\nBusiness cup reduce single dinner hold large. Consumer already kind number reach occur safe.",
+        "bio": "Debate positive maybe actually along. Sound threat test church eat. Traditional now else scientist hair argue.\nYour build development your. Share international already teach appear."
+    },
+    "currency": [
+        "IRR",
+        "Iranian rial"
+    ]
+}
