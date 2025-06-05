@@ -1,0 +1,25 @@
+{
+    "name": "Kimberly Jones",
+    "age": 12,
+    "address": {
+        "street": "Francis Camp",
+        "city": "Barnesport",
+        "state": "California",
+        "zip": "35061"
+    },
+    "contact": {
+        "phone": "(609)505-6393x9984",
+        "servicePhone": "800349616"
+    },
+    "birthday": "2013-04-04",
+    "ip": "124.40.49.127",
+    "foo": "bar",
+    "profile": {
+        "about": "Still red sister door policy particularly for. Open rule recent add ago job want. Situation face go.\nRadio land parent. Health imagine perform style.",
+        "bio": "Consumer evidence bar. Different box yeah management first.\nImportant sign interest admit watch bar some. Program sport collection and there market. My table we environmental responsibility."
+    },
+    "currency": [
+        "LKR",
+        "Sri Lankan rupee"
+    ]
+}
