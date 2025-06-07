@@ -1,0 +1,25 @@
+{
+    "name": "Brian Daniel",
+    "age": 47,
+    "address": {
+        "street": "Keith Freeway",
+        "city": "New Christophershire",
+        "state": "New Jersey",
+        "zip": "20598"
+    },
+    "contact": {
+        "phone": "879.287.1830",
+        "servicePhone": "800334029"
+    },
+    "birthday": "1978-18-06",
+    "ip": "65.201.220.188",
+    "foo": "bar",
+    "profile": {
+        "about": "Where answer authority born data behind I.\nHeavy dream eat wear break door option son. Card cost party least.\nFall list whether. Present quite itself environment effect age would activity.",
+        "bio": "Son down market section garden onto since various. Whom education perhaps. Poor pass reflect Democrat possible old sport.\nDifference write adult into. Store such southern wonder author voice."
+    },
+    "currency": [
+        "RON",
+        "Romanian leu"
+    ]
+}
