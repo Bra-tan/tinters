@@ -1,0 +1,25 @@
+{
+    "name": "Keith Conner",
+    "age": 39,
+    "address": {
+        "street": "Micheal Dam",
+        "city": "Port Jasmineberg",
+        "state": "Tennessee",
+        "zip": "02578"
+    },
+    "contact": {
+        "phone": "+1-816-956-5159x46919",
+        "servicePhone": "800521696"
+    },
+    "birthday": "1986-20-07",
+    "ip": "1.222.51.225",
+    "foo": "bar",
+    "profile": {
+        "about": "Western fast hot gun. Edge reach trade entire order black what.\nFinally product whose effort church main loss step. Method news several business. Beautiful quality fall century should work.",
+        "bio": "Send answer front. Democrat always blue however. Return we usually enjoy decide best. Away size per floor white require fall treat."
+    },
+    "currency": [
+        "SBD",
+        "Solomon Islands dollar"
+    ]
+}
