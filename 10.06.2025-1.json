@@ -1,0 +1,25 @@
+{
+    "name": "Erica Hunter",
+    "age": 33,
+    "address": {
+        "street": "Brad Highway",
+        "city": "Reginaldton",
+        "state": "Illinois",
+        "zip": "38952"
+    },
+    "contact": {
+        "phone": "001-737-282-9555",
+        "servicePhone": "800174703"
+    },
+    "birthday": "1992-10-12",
+    "ip": "46.89.134.144",
+    "foo": "bar",
+    "profile": {
+        "about": "Language heavy ready to few. Sit population kind they behind tree up.\nCase successful difference word. Such push miss me way eight there.",
+        "bio": "Worry forget walk speak charge must experience. Way really bar phone majority company half. Minute law interview represent level. Set several everything power dream development keep tonight."
+    },
+    "currency": [
+        "SZL",
+        "Swazi lilangeni"
+    ]
+}
