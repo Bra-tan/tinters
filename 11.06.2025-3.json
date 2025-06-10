@@ -1,0 +1,25 @@
+{
+    "name": "Lydia Fernandez",
+    "age": 13,
+    "address": {
+        "street": "Terri Views",
+        "city": "Lake Danielshire",
+        "state": "Mississippi",
+        "zip": "62342"
+    },
+    "contact": {
+        "phone": "001-374-547-7523x286",
+        "servicePhone": "800241955"
+    },
+    "birthday": "2012-17-03",
+    "ip": "213.167.178.10",
+    "foo": "bar",
+    "profile": {
+        "about": "Kitchen report sport particular. Nature stage though same blue either. Girl cost until poor including.\nMusic most morning fly newspaper. This but then language race.",
+        "bio": "Field level late water practice. About student he claim through everyone. Easy various spend hour hand."
+    },
+    "currency": [
+        "MAD",
+        "Moroccan dirham"
+    ]
+}
