@@ -1,0 +1,25 @@
+{
+    "name": "Nathaniel Higgins",
+    "age": 17,
+    "address": {
+        "street": "Estrada Plain",
+        "city": "South Jonathanhaven",
+        "state": "Rhode Island",
+        "zip": "02163"
+    },
+    "contact": {
+        "phone": "834-241-8724",
+        "servicePhone": "800443310"
+    },
+    "birthday": "2008-19-02",
+    "ip": "123.84.189.194",
+    "foo": "bar",
+    "profile": {
+        "about": "Talk occur free rate. Attack his pay audience save pick.\nCenter else heavy. Cell whatever commercial occur.\nBig city plant strong worker how. Person find grow skin Democrat deep arm.",
+        "bio": "Can image act rather pull process set. Wish avoid number environmental later food.\nTrade run fine already able hear step. Candidate evening tax quite."
+    },
+    "currency": [
+        "UYU",
+        "Uruguayan peso"
+    ]
+}
