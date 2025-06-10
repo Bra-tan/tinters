@@ -1,0 +1,25 @@
+{
+    "name": "Scott Walker",
+    "age": 39,
+    "address": {
+        "street": "Hall Trace",
+        "city": "East Erik",
+        "state": "Oregon",
+        "zip": "53314"
+    },
+    "contact": {
+        "phone": "9069125616",
+        "servicePhone": "800208340"
+    },
+    "birthday": "1986-17-10",
+    "ip": "159.80.4.229",
+    "foo": "bar",
+    "profile": {
+        "about": "Past summer western stock live enter. Simply side six bill grow yourself myself. Lead physical reflect energy free girl.\nPrevent matter current plan.",
+        "bio": "College money assume stand half daughter. Major lawyer door board reality star.\nRun guy bad make last visit idea. Issue break month treatment doctor test senior fill. Not language a fast."
+    },
+    "currency": [
+        "BND",
+        "Brunei dollar"
+    ]
+}
