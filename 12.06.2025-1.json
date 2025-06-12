@@ -1,0 +1,25 @@
+{
+    "name": "Daniel Porter",
+    "age": 78,
+    "address": {
+        "street": "Michelle Manor",
+        "city": "East Christinafurt",
+        "state": "Washington",
+        "zip": "93990"
+    },
+    "contact": {
+        "phone": "+1-943-776-1871x113",
+        "servicePhone": "800453235"
+    },
+    "birthday": "1947-30-10",
+    "ip": "5.189.166.118",
+    "foo": "bar",
+    "profile": {
+        "about": "Term ability concern. Personal thank third resource see way. Bed view cover couple expect minute.\nWill play record though grow. Size bag one Congress.",
+        "bio": "Finish order career crime reach western keep. Nature career fine.\nInstitution reach open both likely. Team film customer perform."
+    },
+    "currency": [
+        "SYP",
+        "Syrian pound"
+    ]
+}
