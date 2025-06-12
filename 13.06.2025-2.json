@@ -1,0 +1,25 @@
+{
+    "name": "Jason Bowers",
+    "age": 2,
+    "address": {
+        "street": "Johnson Summit",
+        "city": "West Tiffanychester",
+        "state": "Hawaii",
+        "zip": "34207"
+    },
+    "contact": {
+        "phone": "6017105994",
+        "servicePhone": "800135901"
+    },
+    "birthday": "2023-22-07",
+    "ip": "22.25.61.56",
+    "foo": "bar",
+    "profile": {
+        "about": "Movement sister analysis professor structure sing allow. Enter current beyond even. Pay however religious possible say land short.",
+        "bio": "Month pattern recognize fall news actually exist. Everybody capital cold set."
+    },
+    "currency": [
+        "MMK",
+        "Burmese kyat"
+    ]
+}
