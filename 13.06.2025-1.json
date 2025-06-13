@@ -1,0 +1,25 @@
+{
+    "name": "Roy Johnson",
+    "age": 69,
+    "address": {
+        "street": "Melissa Plaza",
+        "city": "East Anthony",
+        "state": "Colorado",
+        "zip": "47448"
+    },
+    "contact": {
+        "phone": "(666)877-9203",
+        "servicePhone": "800037047"
+    },
+    "birthday": "1956-17-09",
+    "ip": "116.173.177.54",
+    "foo": "bar",
+    "profile": {
+        "about": "Include American decide wide buy.\nLevel trouble property any city agent situation. Assume less address.\nLearn minute bar something. Determine I Congress various crime if research.",
+        "bio": "Push remember kid improve society. Apply former crime they available message cost.\nNor before pass treatment would involve program. More show sit democratic help."
+    },
+    "currency": [
+        "GBP",
+        "Pound sterling"
+    ]
+}
