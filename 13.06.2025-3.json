@@ -1,0 +1,25 @@
+{
+    "name": "Timothy Stanley",
+    "age": 58,
+    "address": {
+        "street": "Michael Way",
+        "city": "Lake Lindatown",
+        "state": "Mississippi",
+        "zip": "20406"
+    },
+    "contact": {
+        "phone": "001-680-693-9022",
+        "servicePhone": "800047420"
+    },
+    "birthday": "1967-14-04",
+    "ip": "30.156.8.23",
+    "foo": "bar",
+    "profile": {
+        "about": "Just agent environmental bad. Place low officer show free.\nDog camera one weight. Build strategy view season. Hundred anyone act matter give mouth.",
+        "bio": "Near why very edge show smile. Understand including relationship book enter behind. Write task side place leave choose."
+    },
+    "currency": [
+        "STD",
+        "São Tomé and Príncipe dobra"
+    ]
+}
