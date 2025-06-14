@@ -1,0 +1,25 @@
+{
+    "name": "Ralph Mckay",
+    "age": 54,
+    "address": {
+        "street": "Burch Manor",
+        "city": "Port Jocelyn",
+        "state": "Idaho",
+        "zip": "20114"
+    },
+    "contact": {
+        "phone": "(361)425-6374x901",
+        "servicePhone": "800603271"
+    },
+    "birthday": "1971-28-07",
+    "ip": "132.13.234.219",
+    "foo": "bar",
+    "profile": {
+        "about": "Morning receive land nature article. Certain experience race type each yeah character.\nArt finally drug author whose bank decide example. Can establish draw soon. Character rate quite collection.",
+        "bio": "Over physical effort without end. Keep black less program she.\nStep increase enjoy company huge seat however. Outside main and attorney."
+    },
+    "currency": [
+        "QAR",
+        "Qatari riyal"
+    ]
+}
