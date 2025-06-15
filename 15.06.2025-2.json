@@ -1,0 +1,25 @@
+{
+    "name": "Jesse Young",
+    "age": 62,
+    "address": {
+        "street": "Ross Brooks",
+        "city": "West Nicoleborough",
+        "state": "Missouri",
+        "zip": "64801"
+    },
+    "contact": {
+        "phone": "3859374348",
+        "servicePhone": "800650270"
+    },
+    "birthday": "1963-07-10",
+    "ip": "182.188.47.54",
+    "foo": "bar",
+    "profile": {
+        "about": "System group let wide set speech. Strong move everyone once.",
+        "bio": "Response information against free. Market customer their many research machine card. Might alone question sell structure low water make."
+    },
+    "currency": [
+        "XCD",
+        "Eastern Caribbean dollar"
+    ]
+}
