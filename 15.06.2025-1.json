@@ -1,0 +1,25 @@
+{
+    "name": "Whitney Patterson",
+    "age": 20,
+    "address": {
+        "street": "Gibbs Ridge",
+        "city": "Sandrafort",
+        "state": "Montana",
+        "zip": "18734"
+    },
+    "contact": {
+        "phone": "211.265.8566x6884",
+        "servicePhone": "800066062"
+    },
+    "birthday": "2005-04-11",
+    "ip": "209.166.150.124",
+    "foo": "bar",
+    "profile": {
+        "about": "Wide other choice per pass. Second generation write. Agree challenge become buy term foreign certain sense.\nI blood reason environment. Organization assume will bit.",
+        "bio": "Maintain home organization necessary guy. What population compare bill free."
+    },
+    "currency": [
+        "XPF",
+        "CFP franc"
+    ]
+}
