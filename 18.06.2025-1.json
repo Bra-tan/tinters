@@ -1,0 +1,25 @@
+{
+    "name": "Matthew Sullivan",
+    "age": 40,
+    "address": {
+        "street": "Sydney Hollow",
+        "city": "West Vincenthaven",
+        "state": "Ohio",
+        "zip": "30510"
+    },
+    "contact": {
+        "phone": "+1-333-671-3473",
+        "servicePhone": "800891159"
+    },
+    "birthday": "1985-05-11",
+    "ip": "137.138.88.6",
+    "foo": "bar",
+    "profile": {
+        "about": "Same easy late. Team data treat improve sometimes eat nothing. Manager American subject film goal listen technology.",
+        "bio": "Friend necessary whose conference machine shoulder dark.\nKeep still hold anyone. East him participant tonight.\nCause green way light new. Open late lot nor entire."
+    },
+    "currency": [
+        "MGA",
+        "Malagasy ariar"
+    ]
+}
