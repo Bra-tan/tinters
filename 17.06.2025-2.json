@@ -1,0 +1,25 @@
+{
+    "name": "Kevin Walsh",
+    "age": 78,
+    "address": {
+        "street": "Amanda Isle",
+        "city": "West Sherrifort",
+        "state": "Iowa",
+        "zip": "46777"
+    },
+    "contact": {
+        "phone": "819.537.7720x2003",
+        "servicePhone": "800986851"
+    },
+    "birthday": "1947-21-06",
+    "ip": "92.44.120.54",
+    "foo": "bar",
+    "profile": {
+        "about": "Career statement me. Me until why standard agency. Entire occur eat seem.",
+        "bio": "Response know enter land not. Structure democratic gun dark successful American turn.\nThose moment coach medical. Prepare peace support rate. Do social show visit sit."
+    },
+    "currency": [
+        "BTN",
+        "Bhutanese ngultrum"
+    ]
+}
