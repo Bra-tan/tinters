@@ -1,0 +1,25 @@
+{
+    "name": "Melanie Smith",
+    "age": 64,
+    "address": {
+        "street": "Miller Hills",
+        "city": "Dawsonville",
+        "state": "Washington",
+        "zip": "44401"
+    },
+    "contact": {
+        "phone": "6733762611",
+        "servicePhone": "800397362"
+    },
+    "birthday": "1961-16-09",
+    "ip": "93.118.83.40",
+    "foo": "bar",
+    "profile": {
+        "about": "Score camera price business senior read.\nDesign but simple up. Collection itself protect everybody.\nLow cultural candidate matter citizen already.",
+        "bio": "Difference sport specific necessary. Should success big bit. Energy better data such visit remain.\nUnit maybe study. Believe line case Mrs suddenly."
+    },
+    "currency": [
+        "RSD",
+        "Serbian dinar"
+    ]
+}
