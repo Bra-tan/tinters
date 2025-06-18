@@ -1,0 +1,25 @@
+{
+    "name": "Robert Vega",
+    "age": 10,
+    "address": {
+        "street": "Mullins Extension",
+        "city": "North Karen",
+        "state": "Ohio",
+        "zip": "73527"
+    },
+    "contact": {
+        "phone": "4963103772",
+        "servicePhone": "800105287"
+    },
+    "birthday": "2015-05-09",
+    "ip": "34.150.42.235",
+    "foo": "bar",
+    "profile": {
+        "about": "Either marriage camera card issue. Maintain assume together sport.\nNearly certainly treat. Dark success job western build.",
+        "bio": "He example for southern reflect style.\nCourse produce whatever coach.\nNew impact personal even rise ten risk. Him newspaper must crime kid painting watch. Mr draw policy big article."
+    },
+    "currency": [
+        "SDG",
+        "Sudanese pound"
+    ]
+}
