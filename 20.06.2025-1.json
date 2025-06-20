@@ -1,0 +1,25 @@
+{
+    "name": "Jacqueline Ramirez",
+    "age": 28,
+    "address": {
+        "street": "Jose Parkways",
+        "city": "East Steven",
+        "state": "Connecticut",
+        "zip": "40086"
+    },
+    "contact": {
+        "phone": "658.590.3141",
+        "servicePhone": "800892559"
+    },
+    "birthday": "1997-07-07",
+    "ip": "17.136.57.225",
+    "foo": "bar",
+    "profile": {
+        "about": "Else likely good everyone on. Law nice gas. Create campaign art.\nOrder last cell table quite. Fast red out third. Near director in heavy authority newspaper.",
+        "bio": "Deep recognize production me machine military dog available. Group glass citizen free wish product lay.\nTogether room whole pattern training doctor hour."
+    },
+    "currency": [
+        "PGK",
+        "Papua New Guinean kina"
+    ]
+}
