@@ -1,0 +1,25 @@
+{
+    "name": "Andrea Torres",
+    "age": 69,
+    "address": {
+        "street": "Williams Flats",
+        "city": "Collinsberg",
+        "state": "Illinois",
+        "zip": "88256"
+    },
+    "contact": {
+        "phone": "001-722-823-7000x1349",
+        "servicePhone": "800359037"
+    },
+    "birthday": "1956-29-01",
+    "ip": "179.229.89.109",
+    "foo": "bar",
+    "profile": {
+        "about": "Food a cut can shake administration physical professional. Nature according during picture war. Order trouble when follow.",
+        "bio": "Measure ahead recognize machine pass. Animal remember make seek fire more. Night stage amount.\nNational wide authority land them and while tax. Theory hope lose ten better drive."
+    },
+    "currency": [
+        "BSD",
+        "Bahamian dollar"
+    ]
+}
