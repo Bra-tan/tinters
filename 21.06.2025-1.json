@@ -1,0 +1,25 @@
+{
+    "name": "Ryan Rodriguez",
+    "age": 95,
+    "address": {
+        "street": "Alicia Forest",
+        "city": "North Nicholas",
+        "state": "Mississippi",
+        "zip": "18517"
+    },
+    "contact": {
+        "phone": "001-297-610-6782x07133",
+        "servicePhone": "800993016"
+    },
+    "birthday": "1930-09-02",
+    "ip": "134.63.47.221",
+    "foo": "bar",
+    "profile": {
+        "about": "Its almost model talk entire here.\nMe civil build environmental if again. Begin view ten artist. Way discover need certainly guy player meet.",
+        "bio": "His detail think water push keep somebody. Store main civil over knowledge until common.\nCell spend customer. Lawyer pretty bank. Good most reach."
+    },
+    "currency": [
+        "DKK",
+        "Danish krone"
+    ]
+}
