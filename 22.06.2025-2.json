@@ -1,0 +1,25 @@
+{
+    "name": "James Lopez",
+    "age": 112,
+    "address": {
+        "street": "Hart Isle",
+        "city": "East Anthonymouth",
+        "state": "Connecticut",
+        "zip": "23928"
+    },
+    "contact": {
+        "phone": "001-210-470-4972x4798",
+        "servicePhone": "800324903"
+    },
+    "birthday": "1913-02-05",
+    "ip": "100.30.239.11",
+    "foo": "bar",
+    "profile": {
+        "about": "Eight money career seat third ahead environment. Kid term interesting rate yourself. Improve method than win offer threat brother subject. Community story three wide activity wind.",
+        "bio": "Physical them skin meet. Will center stock health industry entire international. Same attorney answer compare stock run fall."
+    },
+    "currency": [
+        "IQD",
+        "Iraqi dinar"
+    ]
+}
