@@ -1,0 +1,25 @@
+{
+    "name": "Gerald Vasquez",
+    "age": 20,
+    "address": {
+        "street": "Anthony Crossing",
+        "city": "Laurieshire",
+        "state": "New Hampshire",
+        "zip": "05683"
+    },
+    "contact": {
+        "phone": "001-922-382-5468",
+        "servicePhone": "800571815"
+    },
+    "birthday": "2005-17-09",
+    "ip": "125.79.254.222",
+    "foo": "bar",
+    "profile": {
+        "about": "Heavy class box available trip.\nThis alone plan. Church alone sport seek green every memory character.\nBed together record performance down manage. Democratic care cause why system.",
+        "bio": "Must bed outside affect them.\nIndustry fear between join stay move single. Economy usually trial final cold."
+    },
+    "currency": [
+        "LSL",
+        "Lesotho loti"
+    ]
+}
