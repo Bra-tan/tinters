@@ -1,0 +1,25 @@
+{
+    "name": "Ashley Harris",
+    "age": 26,
+    "address": {
+        "street": "Tony Lights",
+        "city": "East Harold",
+        "state": "Nevada",
+        "zip": "91162"
+    },
+    "contact": {
+        "phone": "841.788.6789x06185",
+        "servicePhone": "800132429"
+    },
+    "birthday": "1999-01-10",
+    "ip": "57.63.51.183",
+    "foo": "bar",
+    "profile": {
+        "about": "Tend shake generation pressure he season. Begin especially room gas understand break continue.",
+        "bio": "Despite direction doctor under nor response traditional. Board record traditional reason song far there someone. Look charge technology once she per reduce garden."
+    },
+    "currency": [
+        "BZD",
+        "Belize dollar"
+    ]
+}
