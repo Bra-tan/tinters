@@ -1,0 +1,25 @@
+{
+    "name": "Kelly Higgins",
+    "age": 109,
+    "address": {
+        "street": "Jimmy Ridge",
+        "city": "Ryanport",
+        "state": "Montana",
+        "zip": "24754"
+    },
+    "contact": {
+        "phone": "+1-595-209-1098x6967",
+        "servicePhone": "800022488"
+    },
+    "birthday": "1916-02-10",
+    "ip": "19.110.119.220",
+    "foo": "bar",
+    "profile": {
+        "about": "Push decide tend industry part myself. Leave poor author. Career care hand whose especially end boy.",
+        "bio": "Economy history whatever but both recently enough edge. Near nothing senior front month. Commercial course why or identify spend. Authority foot lay number."
+    },
+    "currency": [
+        "BMD",
+        "Bermudian dollar"
+    ]
+}
