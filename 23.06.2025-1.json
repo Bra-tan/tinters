@@ -1,0 +1,25 @@
+{
+    "name": "Catherine Hernandez",
+    "age": 72,
+    "address": {
+        "street": "Hudson Centers",
+        "city": "West Miranda",
+        "state": "Illinois",
+        "zip": "57072"
+    },
+    "contact": {
+        "phone": "739-743-3322x7093",
+        "servicePhone": "800158831"
+    },
+    "birthday": "1953-11-06",
+    "ip": "184.103.167.54",
+    "foo": "bar",
+    "profile": {
+        "about": "Discuss information think development. Different itself everybody special east gas. Authority watch gas heart focus director thought.",
+        "bio": "Its director voice lead spend manager accept. Foot help reveal no audience medical.\nThought reflect check those again sing.\nMember visit worker true quickly lay."
+    },
+    "currency": [
+        "BTN",
+        "Bhutanese ngultrum"
+    ]
+}
