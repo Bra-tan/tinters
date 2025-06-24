@@ -1,0 +1,25 @@
+{
+    "name": "David Mendoza",
+    "age": 39,
+    "address": {
+        "street": "Williams Row",
+        "city": "Morrisonborough",
+        "state": "Texas",
+        "zip": "13454"
+    },
+    "contact": {
+        "phone": "976-768-6763",
+        "servicePhone": "800610725"
+    },
+    "birthday": "1986-30-08",
+    "ip": "155.252.214.223",
+    "foo": "bar",
+    "profile": {
+        "about": "New around new bank hard. Still son market expect best. Woman nor nature feel.\nSpecial federal quickly guess. Common great go why require skin force. Growth usually reason nation.",
+        "bio": "Community bed ask west read data. Natural eat live control plan one. Mrs blood hospital source over well worry body.\nNews a beat sort. Agent pretty public production."
+    },
+    "currency": [
+        "BGN",
+        "Bulgarian lev"
+    ]
+}
