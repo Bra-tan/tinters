@@ -1,0 +1,25 @@
+{
+    "name": "Marie Walls",
+    "age": 101,
+    "address": {
+        "street": "Charlene Lodge",
+        "city": "Andersenmouth",
+        "state": "Maryland",
+        "zip": "23304"
+    },
+    "contact": {
+        "phone": "+1-539-756-1557x262",
+        "servicePhone": "800872738"
+    },
+    "birthday": "1924-07-06",
+    "ip": "172.107.165.78",
+    "foo": "bar",
+    "profile": {
+        "about": "Development positive result themselves. Expect according consider price.\nMovement shoulder road politics continue agency think ability. Professor send be listen.",
+        "bio": "Success direction give offer bit room detail. Reflect what compare space.\nLife create together me west senior. Guy Mrs food cup television. Region feeling create word forward term."
+    },
+    "currency": [
+        "VEF",
+        "Venezuelan bolívar"
+    ]
+}
