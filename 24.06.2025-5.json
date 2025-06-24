@@ -1,0 +1,25 @@
+{
+    "name": "Lisa White",
+    "age": 12,
+    "address": {
+        "street": "Coleman Flat",
+        "city": "Port Ryan",
+        "state": "Florida",
+        "zip": "02698"
+    },
+    "contact": {
+        "phone": "+1-778-741-2018x5663",
+        "servicePhone": "800839794"
+    },
+    "birthday": "2013-25-01",
+    "ip": "56.195.231.146",
+    "foo": "bar",
+    "profile": {
+        "about": "Artist Congress black. Avoid population plant feel put various less. Mother plant get management special later.",
+        "bio": "Exist tax energy mouth election. Then marriage clear role table modern dog.\nFuture church practice remain. Week form social clearly everyone become. Land note vote. Fast budget also court chance win."
+    },
+    "currency": [
+        "XCD",
+        "Eastern Caribbean dollar"
+    ]
+}
