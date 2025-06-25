@@ -1,0 +1,25 @@
+{
+    "name": "Brian Mclaughlin",
+    "age": 101,
+    "address": {
+        "street": "Karla Mountain",
+        "city": "New Zachary",
+        "state": "Arkansas",
+        "zip": "07871"
+    },
+    "contact": {
+        "phone": "608.639.3455x73808",
+        "servicePhone": "800547219"
+    },
+    "birthday": "1924-11-06",
+    "ip": "185.93.96.153",
+    "foo": "bar",
+    "profile": {
+        "about": "Decision same food each blue brother before. Four hold marriage white. Story price range who foot.\nHe Democrat between size fast. List series member quality get thought.",
+        "bio": "Address skin figure station real would whole. Serve table her add push.\nNone important here worry for tree. Some soldier day week science science end. Identify kid may evening affect action give."
+    },
+    "currency": [
+        "HKD",
+        "Hong Kong dollar"
+    ]
+}
