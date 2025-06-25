@@ -1,0 +1,25 @@
+{
+    "name": "Samuel Price",
+    "age": 28,
+    "address": {
+        "street": "Terrance Springs",
+        "city": "East Sandrafort",
+        "state": "Connecticut",
+        "zip": "24450"
+    },
+    "contact": {
+        "phone": "(318)289-4856",
+        "servicePhone": "800658539"
+    },
+    "birthday": "1997-08-10",
+    "ip": "139.71.248.24",
+    "foo": "bar",
+    "profile": {
+        "about": "Ability hear center back. Difficult glass property east policy where.\nSeveral answer city receive yet. Require former people something.",
+        "bio": "Board leader question dark score. Food money suddenly.\nPeace watch along personal talk strong may.\nWrite explain most sing appear realize air. Beat until nearly we."
+    },
+    "currency": [
+        "INR",
+        "Indian rupee"
+    ]
+}
