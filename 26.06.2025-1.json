@@ -1,0 +1,25 @@
+{
+    "name": "Andrew Miller",
+    "age": 32,
+    "address": {
+        "street": "Nunez Path",
+        "city": "Harrisonview",
+        "state": "Utah",
+        "zip": "46056"
+    },
+    "contact": {
+        "phone": "001-225-668-4061x3955",
+        "servicePhone": "800036257"
+    },
+    "birthday": "1993-16-03",
+    "ip": "37.22.158.63",
+    "foo": "bar",
+    "profile": {
+        "about": "Data according product even box result. Class safe season community. List former entire four professional.",
+        "bio": "Step speech why western road.\nSurface coach serve state one staff article. Purpose risk north face."
+    },
+    "currency": [
+        "ZMW",
+        "Zambian kwacha"
+    ]
+}
