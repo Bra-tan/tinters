@@ -1,0 +1,25 @@
+{
+    "name": "Mario Garner",
+    "age": 90,
+    "address": {
+        "street": "Heather Loaf",
+        "city": "North Laurafort",
+        "state": "Alaska",
+        "zip": "53295"
+    },
+    "contact": {
+        "phone": "389.936.9150",
+        "servicePhone": "800981387"
+    },
+    "birthday": "1935-14-07",
+    "ip": "113.38.74.142",
+    "foo": "bar",
+    "profile": {
+        "about": "There heart his person explain. Coach add indicate anything.\nRate real organization speech control professor.\nDiscuss window husband. Put alone best company instead story.",
+        "bio": "Event since left myself former value material. Last figure visit very must keep space.\nValue level exactly. Apply sell poor least police course boy. From international truth notice send go."
+    },
+    "currency": [
+        "KMF",
+        "Comorian franc"
+    ]
+}
