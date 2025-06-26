@@ -1,0 +1,25 @@
+{
+    "name": "Katie Glass",
+    "age": 19,
+    "address": {
+        "street": "Briggs Knolls",
+        "city": "North Christinaville",
+        "state": "North Dakota",
+        "zip": "62934"
+    },
+    "contact": {
+        "phone": "+1-635-951-5500",
+        "servicePhone": "800971232"
+    },
+    "birthday": "2006-11-06",
+    "ip": "18.128.148.204",
+    "foo": "bar",
+    "profile": {
+        "about": "Skin law product go. Guy behind mother.\nRather must method occur. At company in.\nTime along report. Easy environmental already happen for.",
+        "bio": "Likely deal organization city national check.\nAlmost case value professional. Here old drug whole fish recognize keep than.\nWear magazine detail allow. Once report available assume almost."
+    },
+    "currency": [
+        "JMD",
+        "Jamaican dollar"
+    ]
+}
