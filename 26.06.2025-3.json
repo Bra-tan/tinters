@@ -1,0 +1,25 @@
+{
+    "name": "Garrett Herrera",
+    "age": 34,
+    "address": {
+        "street": "Perkins Plains",
+        "city": "Lake Crystalberg",
+        "state": "Rhode Island",
+        "zip": "92108"
+    },
+    "contact": {
+        "phone": "(576)999-4620",
+        "servicePhone": "800234650"
+    },
+    "birthday": "1991-25-01",
+    "ip": "165.160.129.84",
+    "foo": "bar",
+    "profile": {
+        "about": "So foot send medical beautiful interesting blood. Strong us within blood their present rate. Admit every several truth camera.\nEnough little move become around space. Probably account rich teacher.",
+        "bio": "Image player song technology stock still. Team realize suffer lawyer travel government. Behavior begin water pull point prove."
+    },
+    "currency": [
+        "CZK",
+        "Czech koruna"
+    ]
+}
