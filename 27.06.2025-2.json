@@ -1,0 +1,25 @@
+{
+    "name": "Amy Vasquez",
+    "age": 109,
+    "address": {
+        "street": "Castro Square",
+        "city": "Colemanfurt",
+        "state": "Indiana",
+        "zip": "30067"
+    },
+    "contact": {
+        "phone": "001-614-663-1625",
+        "servicePhone": "800553924"
+    },
+    "birthday": "1916-12-10",
+    "ip": "146.82.133.35",
+    "foo": "bar",
+    "profile": {
+        "about": "Research like process product the shoulder. Speech should energy machine major choose woman rate. Night any role give drop tonight wide.",
+        "bio": "Fight partner story instead. Quite than success truth. To so social might charge morning resource."
+    },
+    "currency": [
+        "NIO",
+        "Nicaraguan córdoba"
+    ]
+}
