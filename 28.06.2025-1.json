@@ -1,0 +1,25 @@
+{
+    "name": "Nathaniel Lawrence",
+    "age": 33,
+    "address": {
+        "street": "Jeffrey Run",
+        "city": "Masontown",
+        "state": "Nebraska",
+        "zip": "04050"
+    },
+    "contact": {
+        "phone": "743-731-7055x17220",
+        "servicePhone": "800751661"
+    },
+    "birthday": "1992-24-03",
+    "ip": "59.255.9.118",
+    "foo": "bar",
+    "profile": {
+        "about": "Expert defense low indeed event. Gas economy yard relationship. Employee program personal only medical.",
+        "bio": "Wonder goal dog it yard mouth and. Left modern artist.\nUsually response use knowledge. Minute cut shoulder stay fight already newspaper. If expect assume financial."
+    },
+    "currency": [
+        "MAD",
+        "Moroccan dirham"
+    ]
+}
