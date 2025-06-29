@@ -1,0 +1,25 @@
+{
+    "name": "Tammy Butler",
+    "age": 72,
+    "address": {
+        "street": "Benjamin Ports",
+        "city": "Brendahaven",
+        "state": "Idaho",
+        "zip": "08056"
+    },
+    "contact": {
+        "phone": "487-851-3220x45666",
+        "servicePhone": "800832584"
+    },
+    "birthday": "1953-31-07",
+    "ip": "69.130.7.25",
+    "foo": "bar",
+    "profile": {
+        "about": "Mouth often I way full represent. Reason reach commercial just movie.\nSeason group produce car once. Executive sure knowledge believe. They realize should suggest cut become mind.",
+        "bio": "Result decade trip industry professional buy. Strong cut decade still note something born. Whether language form foreign rather hot."
+    },
+    "currency": [
+        "ZAR",
+        "South African rand"
+    ]
+}
