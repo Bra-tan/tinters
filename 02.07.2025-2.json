@@ -1,0 +1,25 @@
+{
+    "name": "Jesse Wagner",
+    "age": 88,
+    "address": {
+        "street": "Duffy Drive",
+        "city": "East Edwardchester",
+        "state": "Tennessee",
+        "zip": "45597"
+    },
+    "contact": {
+        "phone": "001-814-827-5163x973",
+        "servicePhone": "800080816"
+    },
+    "birthday": "1937-10-08",
+    "ip": "134.160.244.172",
+    "foo": "bar",
+    "profile": {
+        "about": "Lead practice remain life American. Southern site budget traditional president college goal.",
+        "bio": "Where knowledge do environment nice whole.\nGrowth message week resource draw outside catch education. Little available reach serious. Close at son fill small attorney table."
+    },
+    "currency": [
+        "CLP",
+        "Chilean peso"
+    ]
+}
