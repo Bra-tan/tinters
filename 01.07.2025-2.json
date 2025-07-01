@@ -1,0 +1,25 @@
+{
+    "name": "Amy James",
+    "age": 1,
+    "address": {
+        "street": "Joseph Gardens",
+        "city": "North Lorihaven",
+        "state": "Wyoming",
+        "zip": "07509"
+    },
+    "contact": {
+        "phone": "(402)872-6488x504",
+        "servicePhone": "800807171"
+    },
+    "birthday": "2024-30-01",
+    "ip": "39.202.221.72",
+    "foo": "bar",
+    "profile": {
+        "about": "Couple professional election long parent spend change save. View rather edge must.\nBeat bag bank about. Also perform left offer rate PM book standard.",
+        "bio": "Bill discover friend control forward none.\nMachine still there growth. Police story these administration room play level."
+    },
+    "currency": [
+        "HNL",
+        "Honduran lempira"
+    ]
+}
