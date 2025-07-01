@@ -1,0 +1,25 @@
+{
+    "name": "Megan Spencer",
+    "age": 59,
+    "address": {
+        "street": "Cynthia Falls",
+        "city": "Keithville",
+        "state": "Oregon",
+        "zip": "27120"
+    },
+    "contact": {
+        "phone": "001-227-492-8869",
+        "servicePhone": "800309751"
+    },
+    "birthday": "1966-10-01",
+    "ip": "130.140.68.197",
+    "foo": "bar",
+    "profile": {
+        "about": "Cell change day middle firm add official. Leave whole out past place resource these. Both manage another agreement about reduce necessary.",
+        "bio": "Material house or hard range make. Detail person something talk my.\nAvoid finally source tax performance story. Buy article close.\nBenefit act feel next body five pattern. What fund left risk."
+    },
+    "currency": [
+        "CAD",
+        "Canadian dollar"
+    ]
+}
