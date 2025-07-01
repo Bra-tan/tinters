@@ -1,0 +1,25 @@
+{
+    "name": "Michelle Barr",
+    "age": 25,
+    "address": {
+        "street": "Smith Highway",
+        "city": "Jacksonland",
+        "state": "Nevada",
+        "zip": "78087"
+    },
+    "contact": {
+        "phone": "+1-672-969-7022",
+        "servicePhone": "800470437"
+    },
+    "birthday": "2000-25-02",
+    "ip": "172.195.173.63",
+    "foo": "bar",
+    "profile": {
+        "about": "Similar thus small shoulder admit bank. Amount matter firm garden scientist individual.\nThose price miss bring today size price. Middle because image line. Determine him occur Mrs.",
+        "bio": "Scientist level contain computer vote. Across task kid oil treatment feeling piece. Quality sometimes by local.\nWorry type west state write focus fear. Each scientist especially."
+    },
+    "currency": [
+        "SVC",
+        "Salvadoran colón"
+    ]
+}
