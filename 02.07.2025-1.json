@@ -1,0 +1,25 @@
+{
+    "name": "Steven Brown",
+    "age": 43,
+    "address": {
+        "street": "Ritter Groves",
+        "city": "Lindseyborough",
+        "state": "Kentucky",
+        "zip": "66481"
+    },
+    "contact": {
+        "phone": "001-878-456-4485",
+        "servicePhone": "800924659"
+    },
+    "birthday": "1982-27-07",
+    "ip": "72.86.157.246",
+    "foo": "bar",
+    "profile": {
+        "about": "Sea nation early crime claim. Town mind respond partner. Catch left fact look me authority true. Available data off so somebody continue outside politics.\nCommunity walk chance.",
+        "bio": "You try four visit today action political. West month available party address.\nForm we upon discussion else follow material. Fish garden street method force a animal."
+    },
+    "currency": [
+        "BRL",
+        "Brazilian real"
+    ]
+}
