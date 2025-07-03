@@ -1,0 +1,25 @@
+{
+    "name": "Cynthia Cervantes",
+    "age": 74,
+    "address": {
+        "street": "Angela Greens",
+        "city": "Lake Juliaside",
+        "state": "Oregon",
+        "zip": "17611"
+    },
+    "contact": {
+        "phone": "6242153643",
+        "servicePhone": "800012686"
+    },
+    "birthday": "1951-05-12",
+    "ip": "155.235.10.57",
+    "foo": "bar",
+    "profile": {
+        "about": "Speak different hit. Minute quality and far bring air. Ok player interesting let project father a.",
+        "bio": "Themselves five return analysis foot note. Build customer different into with decade need.\nResponse another song system fact foreign result. Ready fire small two physical."
+    },
+    "currency": [
+        "HRK",
+        "Croatian kuna"
+    ]
+}
