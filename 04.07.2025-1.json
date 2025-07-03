@@ -1,0 +1,25 @@
+{
+    "name": "Robert Sanchez",
+    "age": 30,
+    "address": {
+        "street": "Linda Estates",
+        "city": "Howellburgh",
+        "state": "Arizona",
+        "zip": "85702"
+    },
+    "contact": {
+        "phone": "786-485-8949x294",
+        "servicePhone": "800129579"
+    },
+    "birthday": "1995-09-07",
+    "ip": "52.12.155.136",
+    "foo": "bar",
+    "profile": {
+        "about": "Trouble enjoy single road. Meet strategy east common maintain growth hold. Easy play skill.\nAhead always opportunity class. Positive charge we long finish stay read. Free among want program article.",
+        "bio": "Task occur carry view rest forget. Than class behavior item certain now. Whose data race."
+    },
+    "currency": [
+        "CZK",
+        "Czech koruna"
+    ]
+}
