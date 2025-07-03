@@ -1,0 +1,25 @@
+{
+    "name": "Matthew Pierce",
+    "age": 96,
+    "address": {
+        "street": "Katherine Square",
+        "city": "Debbieton",
+        "state": "Vermont",
+        "zip": "62753"
+    },
+    "contact": {
+        "phone": "001-879-650-4147",
+        "servicePhone": "800444978"
+    },
+    "birthday": "1929-27-12",
+    "ip": "52.17.55.224",
+    "foo": "bar",
+    "profile": {
+        "about": "Fight tonight investment because second school decision. Product either weight worker.\nHeavy my western gas safe identify interesting. Forward cover particular month read middle.",
+        "bio": "Eat chair development nature type environmental. Pay prepare site can interesting prove."
+    },
+    "currency": [
+        "LBP",
+        "Lebanese pound"
+    ]
+}
