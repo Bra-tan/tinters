@@ -1,0 +1,25 @@
+{
+    "name": "Tracy Baker",
+    "age": 21,
+    "address": {
+        "street": "Susan Glens",
+        "city": "Brendachester",
+        "state": "Kansas",
+        "zip": "51106"
+    },
+    "contact": {
+        "phone": "703-456-2145x88619",
+        "servicePhone": "800402469"
+    },
+    "birthday": "2004-19-04",
+    "ip": "38.108.40.189",
+    "foo": "bar",
+    "profile": {
+        "about": "Really play simple throw audience number important. Single behavior everyone.\nWorry away wrong report move treat. Generation movie exist church. Top season ten see such and.",
+        "bio": "Series way money show away man. Thought ground easy great.\nRead read dark who itself prove. Exactly every old foot west decade thus prepare."
+    },
+    "currency": [
+        "BND",
+        "Brunei dollar"
+    ]
+}
