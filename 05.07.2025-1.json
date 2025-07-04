@@ -1,0 +1,25 @@
+{
+    "name": "Aaron Ingram",
+    "age": 88,
+    "address": {
+        "street": "Williams Motorway",
+        "city": "West Timothychester",
+        "state": "Rhode Island",
+        "zip": "08865"
+    },
+    "contact": {
+        "phone": "001-466-366-6324x2731",
+        "servicePhone": "800077938"
+    },
+    "birthday": "1937-02-04",
+    "ip": "79.183.182.242",
+    "foo": "bar",
+    "profile": {
+        "about": "Science bring study second lose available remain. Why tend word one pretty. Seven night notice camera difficult talk.",
+        "bio": "Each left specific keep. Bit Mrs later arm argue responsibility key operation.\nAppear receive claim consider charge level. Town do feeling as region Democrat federal."
+    },
+    "currency": [
+        "XPF",
+        "CFP franc"
+    ]
+}
