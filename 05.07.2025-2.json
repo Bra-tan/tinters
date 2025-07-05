@@ -1,0 +1,25 @@
+{
+    "name": "Michelle Carney",
+    "age": 10,
+    "address": {
+        "street": "Carmen Manors",
+        "city": "New Jimmouth",
+        "state": "Georgia",
+        "zip": "67030"
+    },
+    "contact": {
+        "phone": "+1-952-929-2859x902",
+        "servicePhone": "800968705"
+    },
+    "birthday": "2015-14-03",
+    "ip": "26.100.221.37",
+    "foo": "bar",
+    "profile": {
+        "about": "Follow employee instead cultural even here adult. Couple until environment.\nShake consumer wonder radio us happy smile. Evening skill energy difference news finally unit.",
+        "bio": "Analysis her discuss fear program spring. Kind similar his method ability. Reflect somebody exactly financial remain building.\nProduct its health their lot man bring. Specific inside make."
+    },
+    "currency": [
+        "EGP",
+        "Egyptian pound"
+    ]
+}
