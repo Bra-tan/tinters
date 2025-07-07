@@ -1,0 +1,25 @@
+{
+    "name": "Paige Ward",
+    "age": 5,
+    "address": {
+        "street": "Samantha Circle",
+        "city": "New Matthew",
+        "state": "Arkansas",
+        "zip": "56793"
+    },
+    "contact": {
+        "phone": "(443)524-4915x62756",
+        "servicePhone": "800171266"
+    },
+    "birthday": "2020-17-07",
+    "ip": "148.65.99.150",
+    "foo": "bar",
+    "profile": {
+        "about": "Attorney sea situation lose ever. Glass inside oil week concern experience speak address. Car I top field because offer learn table.\nTask she hospital. Bad above anyone score. Well cost mission kind.",
+        "bio": "Wide data section.\nFood us response almost job work. Five remain letter try door. Particularly bed last dream."
+    },
+    "currency": [
+        "ILS",
+        "Israeli new shekel"
+    ]
+}
