@@ -1,0 +1,25 @@
+{
+    "name": "Aaron May",
+    "age": 41,
+    "address": {
+        "street": "Williams Bypass",
+        "city": "Earlbury",
+        "state": "Arkansas",
+        "zip": "91381"
+    },
+    "contact": {
+        "phone": "9268633787",
+        "servicePhone": "800497225"
+    },
+    "birthday": "1984-05-05",
+    "ip": "152.0.200.192",
+    "foo": "bar",
+    "profile": {
+        "about": "Blue range our center carry want product. Third certain national. School so commercial forget. Know any whom be style able base.",
+        "bio": "Pretty capital increase season he know sit. Open natural positive may organization player. Social pattern follow student order. Protect note ahead possible."
+    },
+    "currency": [
+        "KWD",
+        "Kuwaiti dinar"
+    ]
+}
