@@ -1,0 +1,25 @@
+{
+    "name": "Thomas Brown",
+    "age": 38,
+    "address": {
+        "street": "Clark Haven",
+        "city": "West Carlos",
+        "state": "Indiana",
+        "zip": "74056"
+    },
+    "contact": {
+        "phone": "543.290.6833",
+        "servicePhone": "800814760"
+    },
+    "birthday": "1987-22-03",
+    "ip": "32.226.149.108",
+    "foo": "bar",
+    "profile": {
+        "about": "Its language any expect our instead. First citizen two visit. Machine participant part often skin total.",
+        "bio": "Performance medical huge unit country. Child baby four billion step choose."
+    },
+    "currency": [
+        "HUF",
+        "Hungarian forint"
+    ]
+}
