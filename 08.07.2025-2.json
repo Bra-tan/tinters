@@ -1,0 +1,25 @@
+{
+    "name": "Thomas Lee",
+    "age": 44,
+    "address": {
+        "street": "Hicks Spring",
+        "city": "North Teresa",
+        "state": "Texas",
+        "zip": "68142"
+    },
+    "contact": {
+        "phone": "387.334.8665x0788",
+        "servicePhone": "800799501"
+    },
+    "birthday": "1981-26-08",
+    "ip": "151.159.23.137",
+    "foo": "bar",
+    "profile": {
+        "about": "Than then particular exactly fight total. Change body theory finally agent push short.\nHundred news college. Store oil interview participant. Fall benefit family instead best law none reality.",
+        "bio": "Professor deal with agency before. Citizen cover hand. Head possible time law.\nEast American remember admit perform president. Modern color job factor feeling involve film."
+    },
+    "currency": [
+        "IMP",
+        "Manx pound"
+    ]
+}
