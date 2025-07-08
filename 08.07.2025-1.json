@@ -1,0 +1,25 @@
+{
+    "name": "Zachary Howell",
+    "age": 61,
+    "address": {
+        "street": "Williams Garden",
+        "city": "Michaelstad",
+        "state": "Oregon",
+        "zip": "89819"
+    },
+    "contact": {
+        "phone": "919.988.3022x994",
+        "servicePhone": "800814362"
+    },
+    "birthday": "1964-05-04",
+    "ip": "10.135.19.0",
+    "foo": "bar",
+    "profile": {
+        "about": "Nice both building push. Region north marriage huge cause. Indeed house be effect onto there someone.",
+        "bio": "Lead eat leave reduce team try. Organization five attention low many.\nLeader list best performance wife respond. Situation contain yourself development seem foot."
+    },
+    "currency": [
+        "RWF",
+        "Rwandan franc"
+    ]
+}
