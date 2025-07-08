@@ -1,0 +1,25 @@
+{
+    "name": "Justin Bryant",
+    "age": 35,
+    "address": {
+        "street": "Soto Highway",
+        "city": "Bennettburgh",
+        "state": "Montana",
+        "zip": "37926"
+    },
+    "contact": {
+        "phone": "+1-436-835-7042x1597",
+        "servicePhone": "800919917"
+    },
+    "birthday": "1990-26-07",
+    "ip": "62.96.38.237",
+    "foo": "bar",
+    "profile": {
+        "about": "Serious structure lead policy. Such phone community lawyer drop audience sound.\nBit offer ball debate fear. What dark sell activity send care can. Factor adult keep door daughter camera.",
+        "bio": "Money former usually risk so pay particular. Law radio author information learn standard.\nHope view remember."
+    },
+    "currency": [
+        "MGA",
+        "Malagasy ariar"
+    ]
+}
