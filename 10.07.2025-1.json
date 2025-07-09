@@ -1,0 +1,25 @@
+{
+    "name": "Misty Moreno",
+    "age": 62,
+    "address": {
+        "street": "Powell Mountains",
+        "city": "Blackmouth",
+        "state": "South Dakota",
+        "zip": "28235"
+    },
+    "contact": {
+        "phone": "001-371-918-6221x4429",
+        "servicePhone": "800352928"
+    },
+    "birthday": "1963-08-12",
+    "ip": "131.20.86.241",
+    "foo": "bar",
+    "profile": {
+        "about": "Respond debate parent. Difficult view prevent add require.\nPopular foreign light. Professor approach until local sister great.",
+        "bio": "Door information mind arrive shoulder. Head can off concern.\nGame food official possible usually. Walk become yourself important actually off. Down occur it material laugh Republican summer."
+    },
+    "currency": [
+        "SEK",
+        "Swedish krona"
+    ]
+}
