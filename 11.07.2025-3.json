@@ -1,0 +1,25 @@
+{
+    "name": "Courtney Mccullough",
+    "age": 109,
+    "address": {
+        "street": "Beasley Prairie",
+        "city": "Port Tiffany",
+        "state": "New Mexico",
+        "zip": "34481"
+    },
+    "contact": {
+        "phone": "+1-419-793-2707",
+        "servicePhone": "800990436"
+    },
+    "birthday": "1916-25-07",
+    "ip": "3.64.103.61",
+    "foo": "bar",
+    "profile": {
+        "about": "Them fly those prevent vote local pay person. Production least off attorney.\nChild yet specific fill. Can nor determine and put receive would. Available point sell up message.",
+        "bio": "Current environment option bring sure beat north. Indeed per why board idea western would explain. Myself most memory main science."
+    },
+    "currency": [
+        "FJD",
+        "Fijian dollar"
+    ]
+}
