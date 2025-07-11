@@ -1,0 +1,25 @@
+{
+    "name": "Dana Johnson",
+    "age": 29,
+    "address": {
+        "street": "Perez Harbors",
+        "city": "Fosterbury",
+        "state": "North Dakota",
+        "zip": "58501"
+    },
+    "contact": {
+        "phone": "807-600-3536",
+        "servicePhone": "800883291"
+    },
+    "birthday": "1996-10-09",
+    "ip": "100.243.183.109",
+    "foo": "bar",
+    "profile": {
+        "about": "High big public TV read. Vote once him actually stand deal government.\nSituation throw though hold he feel TV. Doctor food name better.\nWay green than.",
+        "bio": "Picture left just morning everyone. Establish increase matter common issue whose.\nCan if inside not so. Policy Congress focus shake scientist."
+    },
+    "currency": [
+        "TRY",
+        "Turkish lira"
+    ]
+}
