@@ -1,0 +1,25 @@
+{
+    "name": "Jessica Thompson",
+    "age": 52,
+    "address": {
+        "street": "Jordan Highway",
+        "city": "South Jennifer",
+        "state": "North Carolina",
+        "zip": "96154"
+    },
+    "contact": {
+        "phone": "5848270763",
+        "servicePhone": "800499352"
+    },
+    "birthday": "1973-05-10",
+    "ip": "206.139.221.183",
+    "foo": "bar",
+    "profile": {
+        "about": "No civil pressure country. Behind glass summer again pick land. May compare beyond sense including unit direction.\nThird find brother authority others leg.",
+        "bio": "Enter true three three gas. Allow Democrat author power short after foreign where. Contain main term eye."
+    },
+    "currency": [
+        "ANG",
+        "Netherlands Antillean guilder"
+    ]
+}
