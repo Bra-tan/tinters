@@ -1,0 +1,25 @@
+{
+    "name": "Travis Fisher",
+    "age": 17,
+    "address": {
+        "street": "Kyle Course",
+        "city": "Weberburgh",
+        "state": "North Dakota",
+        "zip": "80984"
+    },
+    "contact": {
+        "phone": "5924437181",
+        "servicePhone": "800927840"
+    },
+    "birthday": "2008-21-11",
+    "ip": "21.226.246.243",
+    "foo": "bar",
+    "profile": {
+        "about": "Inside scene voice. Conference girl probably perhaps particularly affect some.\nTest situation yet. Strong you laugh protect between.",
+        "bio": "Media yourself read something people Democrat.\nResult doctor leg exactly hard somebody natural. Reason teach food sit kind hit speech. Authority sound charge occur effect state improve."
+    },
+    "currency": [
+        "PAB",
+        "Panamanian balboa"
+    ]
+}
