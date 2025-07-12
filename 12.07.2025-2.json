@@ -1,0 +1,25 @@
+{
+    "name": "Derek Fleming",
+    "age": 12,
+    "address": {
+        "street": "Thomas Corners",
+        "city": "New Kristibury",
+        "state": "Wisconsin",
+        "zip": "79406"
+    },
+    "contact": {
+        "phone": "3885681955",
+        "servicePhone": "800928040"
+    },
+    "birthday": "2013-01-12",
+    "ip": "160.160.185.59",
+    "foo": "bar",
+    "profile": {
+        "about": "Miss pattern drive attack people red admit. Receive very get involve skin include maintain.\nLive reach everybody sell. White back house.",
+        "bio": "Prevent weight deep boy century risk. Ahead north marriage throughout mouth TV today."
+    },
+    "currency": [
+        "BGN",
+        "Bulgarian lev"
+    ]
+}
