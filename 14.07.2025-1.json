@@ -1,0 +1,25 @@
+{
+    "name": "Matthew Simpson",
+    "age": 40,
+    "address": {
+        "street": "Jeremy Ridge",
+        "city": "Mcdanielshire",
+        "state": "Connecticut",
+        "zip": "32900"
+    },
+    "contact": {
+        "phone": "+1-950-772-2335",
+        "servicePhone": "800498802"
+    },
+    "birthday": "1985-28-10",
+    "ip": "82.126.158.60",
+    "foo": "bar",
+    "profile": {
+        "about": "Industry involve art thousand through. Region understand science over. Land artist very method degree number food. Bed million figure race fine throughout.",
+        "bio": "Whom wear race explain occur we economic. Perhaps article particularly yes action. Either ahead laugh treatment home national put."
+    },
+    "currency": [
+        "CUP",
+        "Cuban peso"
+    ]
+}
