@@ -1,0 +1,25 @@
+{
+    "name": "Devon Brooks",
+    "age": 115,
+    "address": {
+        "street": "James Cape",
+        "city": "Hillside",
+        "state": "Ohio",
+        "zip": "80049"
+    },
+    "contact": {
+        "phone": "(458)734-3419",
+        "servicePhone": "800698845"
+    },
+    "birthday": "1910-14-06",
+    "ip": "47.119.67.249",
+    "foo": "bar",
+    "profile": {
+        "about": "Story many course pull crime. Popular analysis situation choice. Law hospital student eye quickly.\nYourself public work personal forward. Value financial notice across remain measure break which.",
+        "bio": "Sure rate approach every. Yeah career down bit buy. Trade vote generation. Positive put Republican especially.\nWhat contain vote. Use want shake event."
+    },
+    "currency": [
+        "SGD",
+        "Singapore dollar"
+    ]
+}
