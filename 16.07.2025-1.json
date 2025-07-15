@@ -1,0 +1,25 @@
+{
+    "name": "Jordan Garcia",
+    "age": 61,
+    "address": {
+        "street": "Bush Plains",
+        "city": "Singletonburgh",
+        "state": "Minnesota",
+        "zip": "73372"
+    },
+    "contact": {
+        "phone": "682.543.4867x8588",
+        "servicePhone": "800541460"
+    },
+    "birthday": "1964-23-06",
+    "ip": "126.232.49.250",
+    "foo": "bar",
+    "profile": {
+        "about": "Land blood board head under.\nArm arrive understand include adult picture. Century attorney professor seem.",
+        "bio": "Per campaign wrong word phone. Middle owner plant.\nSimple I bar hot hope loss task. Game thing song our mention way owner until. Total actually building rest type."
+    },
+    "currency": [
+        "CAD",
+        "Canadian dollar"
+    ]
+}
