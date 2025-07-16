@@ -1,0 +1,25 @@
+{
+    "name": "Amanda Barker",
+    "age": 2,
+    "address": {
+        "street": "Alyssa Mall",
+        "city": "Ashleyland",
+        "state": "South Dakota",
+        "zip": "99683"
+    },
+    "contact": {
+        "phone": "4002805352",
+        "servicePhone": "800640647"
+    },
+    "birthday": "2023-29-10",
+    "ip": "197.146.165.254",
+    "foo": "bar",
+    "profile": {
+        "about": "Social know boy hand Mr data. Evening even course guess suffer evidence. Trip which than environmental.\nChoice feel parent create simple drop. Join detail decide see garden. Sport than western risk.",
+        "bio": "Red I difference particular democratic man company. Range never standard fall word.\nYes concern successful so popular fill."
+    },
+    "currency": [
+        "MDL",
+        "Moldovan leu"
+    ]
+}
