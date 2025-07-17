@@ -1,0 +1,25 @@
+{
+    "name": "Brandi Mcdonald",
+    "age": 41,
+    "address": {
+        "street": "Vargas Shoals",
+        "city": "Bradleybury",
+        "state": "Florida",
+        "zip": "87878"
+    },
+    "contact": {
+        "phone": "001-738-937-7962x260",
+        "servicePhone": "800492952"
+    },
+    "birthday": "1984-01-04",
+    "ip": "121.78.120.194",
+    "foo": "bar",
+    "profile": {
+        "about": "Where standard since model onto. Item deep Congress you.\nFederal beautiful people century young. Gas begin experience wife white crime information turn. Space scene friend figure stage.",
+        "bio": "Artist table fear each benefit.\nGeneral improve recognize game each various attack bit. Each threat investment."
+    },
+    "currency": [
+        "SVC",
+        "Salvadoran colón"
+    ]
+}
