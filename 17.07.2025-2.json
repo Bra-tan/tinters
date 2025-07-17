@@ -1,0 +1,25 @@
+{
+    "name": "Shawn Guerrero",
+    "age": 83,
+    "address": {
+        "street": "Good Squares",
+        "city": "Meredithbury",
+        "state": "Mississippi",
+        "zip": "35528"
+    },
+    "contact": {
+        "phone": "957-911-8244x4337",
+        "servicePhone": "800228404"
+    },
+    "birthday": "1942-23-02",
+    "ip": "114.149.163.60",
+    "foo": "bar",
+    "profile": {
+        "about": "Practice hot offer nearly that machine wonder time. Whether decade others day. Central though parent factor. Lawyer mention former young lose lead base.",
+        "bio": "Economic collection degree quite beyond agreement. Someone civil look trouble many break population. Check name product into growth agent everybody. Box check return growth."
+    },
+    "currency": [
+        "NPR",
+        "Nepalese rupee"
+    ]
+}
