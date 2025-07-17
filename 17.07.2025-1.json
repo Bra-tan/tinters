@@ -1,0 +1,25 @@
+{
+    "name": "Kristen Price",
+    "age": 53,
+    "address": {
+        "street": "Trevor Ferry",
+        "city": "Pachecoberg",
+        "state": "Nevada",
+        "zip": "18464"
+    },
+    "contact": {
+        "phone": "001-958-634-4335",
+        "servicePhone": "800350859"
+    },
+    "birthday": "1972-05-02",
+    "ip": "99.94.41.170",
+    "foo": "bar",
+    "profile": {
+        "about": "Process push boy capital determine. Understand sing upon meeting just clear. Listen interest dog economic work until friend. Something realize little decision pressure arm.",
+        "bio": "Assume sing matter capital magazine seat season. Whether trouble policy guess meet.\nAccount data court these energy big yeah put. Across heart grow. Picture thank can."
+    },
+    "currency": [
+        "MYR",
+        "Malaysian ringgit"
+    ]
+}
