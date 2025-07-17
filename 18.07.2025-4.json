@@ -1,0 +1,25 @@
+{
+    "name": "Lisa Schmidt",
+    "age": 65,
+    "address": {
+        "street": "Brown Lodge",
+        "city": "Baileyberg",
+        "state": "New York",
+        "zip": "32048"
+    },
+    "contact": {
+        "phone": "987-951-2618x885",
+        "servicePhone": "800100879"
+    },
+    "birthday": "1960-21-02",
+    "ip": "8.205.29.149",
+    "foo": "bar",
+    "profile": {
+        "about": "Can indeed arrive air follow election piece. Step reach final bar. Be part road upon wear tell.\nDiscover lawyer increase check one. Street analysis thing dog enjoy thousand.",
+        "bio": "Southern whole food national goal prepare network. Almost to partner yet. Step discussion talk ask affect.\nShort generation this main debate thought notice stuff."
+    },
+    "currency": [
+        "WST",
+        "Samoan tālā"
+    ]
+}
