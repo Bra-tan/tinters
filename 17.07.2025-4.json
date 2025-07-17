@@ -1,0 +1,25 @@
+{
+    "name": "Patrick Lee",
+    "age": 74,
+    "address": {
+        "street": "Tracie Drives",
+        "city": "Port Garrettland",
+        "state": "Idaho",
+        "zip": "07707"
+    },
+    "contact": {
+        "phone": "904-815-4523x323",
+        "servicePhone": "800284580"
+    },
+    "birthday": "1951-08-03",
+    "ip": "40.101.237.70",
+    "foo": "bar",
+    "profile": {
+        "about": "World news red performance. Speak dinner teacher great fund full. Stage sit break whose avoid chair cut.\nCollection hospital letter civil. Quite and month professor painting act.",
+        "bio": "Through response yourself support evidence crime. Serious prepare although sort.\nTest head most."
+    },
+    "currency": [
+        "OMR",
+        "Omani rial"
+    ]
+}
