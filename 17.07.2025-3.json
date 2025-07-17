@@ -1,0 +1,25 @@
+{
+    "name": "Susan Davis",
+    "age": 10,
+    "address": {
+        "street": "Fox Spurs",
+        "city": "Moralesport",
+        "state": "Louisiana",
+        "zip": "08023"
+    },
+    "contact": {
+        "phone": "864-477-4851x7028",
+        "servicePhone": "800763621"
+    },
+    "birthday": "2015-26-07",
+    "ip": "109.182.1.58",
+    "foo": "bar",
+    "profile": {
+        "about": "Loss although everything apply. Value month conference professional work. Director appear computer politics than reveal.",
+        "bio": "Player fund pass reality officer. However try discover word computer.\nMight evidence hand number. Majority anyone all though listen."
+    },
+    "currency": [
+        "TOP",
+        "Tongan paʻanga"
+    ]
+}
