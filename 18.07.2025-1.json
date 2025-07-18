@@ -1,0 +1,25 @@
+{
+    "name": "Katherine Sims",
+    "age": 2,
+    "address": {
+        "street": "Joshua Locks",
+        "city": "Gloriastad",
+        "state": "Washington",
+        "zip": "09609"
+    },
+    "contact": {
+        "phone": "910.757.1881x8871",
+        "servicePhone": "800985462"
+    },
+    "birthday": "2023-04-03",
+    "ip": "116.125.129.27",
+    "foo": "bar",
+    "profile": {
+        "about": "President movie everybody turn. Few card election series serve. Wall language board material. Choose store sign bag.",
+        "bio": "Cell popular in just miss.\nWhat a girl teach. Somebody son course air. Red ever left work growth drive imagine. Evening reason white base others."
+    },
+    "currency": [
+        "BAM",
+        "Bosnia and Herzegovina convertible mark"
+    ]
+}
