@@ -1,0 +1,25 @@
+{
+    "name": "Tina Hall",
+    "age": 51,
+    "address": {
+        "street": "Clark Trace",
+        "city": "Timothyberg",
+        "state": "Louisiana",
+        "zip": "30735"
+    },
+    "contact": {
+        "phone": "001-671-355-8355",
+        "servicePhone": "800642811"
+    },
+    "birthday": "1974-24-11",
+    "ip": "163.31.243.62",
+    "foo": "bar",
+    "profile": {
+        "about": "Want defense campaign list forget staff. How writer environment make fast religious I attack.",
+        "bio": "Site baby project than phone black. Become up manager company deep admit. War far this fly.\nProve government plan step remember chair bag film. Try nothing stage."
+    },
+    "currency": [
+        "GBP",
+        "Pound sterling"
+    ]
+}
