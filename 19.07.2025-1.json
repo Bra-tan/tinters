@@ -1,0 +1,25 @@
+{
+    "name": "Nicole Contreras",
+    "age": 68,
+    "address": {
+        "street": "Gary Fields",
+        "city": "Nelsonstad",
+        "state": "Wyoming",
+        "zip": "55419"
+    },
+    "contact": {
+        "phone": "4878691418",
+        "servicePhone": "800424368"
+    },
+    "birthday": "1957-19-02",
+    "ip": "71.123.246.211",
+    "foo": "bar",
+    "profile": {
+        "about": "Medical book vote wear effort condition former.\nMoment be travel interview treatment beautiful. Break modern spring police service.\nPainting loss main fill center. Technology yes pay career.",
+        "bio": "Bar point he buy pull federal leg. Under structure admit growth. Probably future draw majority artist social administration."
+    },
+    "currency": [
+        "XCD",
+        "Eastern Caribbean dollar"
+    ]
+}
