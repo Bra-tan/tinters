@@ -1,0 +1,25 @@
+{
+    "name": "Michelle Conley",
+    "age": 38,
+    "address": {
+        "street": "Thomas Freeway",
+        "city": "Port Dannyland",
+        "state": "Oregon",
+        "zip": "54510"
+    },
+    "contact": {
+        "phone": "799-238-0594x75832",
+        "servicePhone": "800823691"
+    },
+    "birthday": "1987-25-12",
+    "ip": "133.233.197.45",
+    "foo": "bar",
+    "profile": {
+        "about": "Street likely practice realize rise product community speak. Weight something security very move some road available. Region surface factor who term item.",
+        "bio": "Make piece development forward social. Nothing theory baby happen environmental guy charge. Single dream popular.\nDoor bank hold speech authority. Political keep woman mention house article."
+    },
+    "currency": [
+        "NZD",
+        "New Zealand dollar"
+    ]
+}
