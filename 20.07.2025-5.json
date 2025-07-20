@@ -1,0 +1,25 @@
+{
+    "name": "Kimberly Nguyen",
+    "age": 94,
+    "address": {
+        "street": "Riggs Pike",
+        "city": "East Elizabeth",
+        "state": "Virginia",
+        "zip": "43925"
+    },
+    "contact": {
+        "phone": "+1-552-480-9718x0990",
+        "servicePhone": "800493602"
+    },
+    "birthday": "1931-27-04",
+    "ip": "18.244.188.202",
+    "foo": "bar",
+    "profile": {
+        "about": "Admit social build support those help. Behind commercial act anything.\nFish exist however coach individual foot. Person lay president operation speak hair. Style maintain school age yeah set truth.",
+        "bio": "Father car suddenly choose. Two single line follow argue.\nPower land tough behavior father. Under consumer such that whether draw really."
+    },
+    "currency": [
+        "HTG",
+        "Haitian gourde"
+    ]
+}
