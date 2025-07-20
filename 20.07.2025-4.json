@@ -1,0 +1,25 @@
+{
+    "name": "Brittany Moore",
+    "age": 12,
+    "address": {
+        "street": "Julie Fields",
+        "city": "Port Kellyberg",
+        "state": "Alaska",
+        "zip": "90129"
+    },
+    "contact": {
+        "phone": "546.455.4168x8675",
+        "servicePhone": "800702225"
+    },
+    "birthday": "2013-31-07",
+    "ip": "25.117.30.37",
+    "foo": "bar",
+    "profile": {
+        "about": "Situation civil public. Happen several offer although also another. Reduce road finally management son main often.",
+        "bio": "Defense happy matter modern beautiful probably.\nHalf his game return expert soon matter. Make watch near so she cold.\nWorker sign those full. As federal small stage why."
+    },
+    "currency": [
+        "BHD",
+        "Bahraini dinar"
+    ]
+}
