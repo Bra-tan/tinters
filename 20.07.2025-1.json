@@ -1,0 +1,25 @@
+{
+    "name": "Wanda Peters",
+    "age": 35,
+    "address": {
+        "street": "Jamie Plains",
+        "city": "Lake Luisside",
+        "state": "Montana",
+        "zip": "80762"
+    },
+    "contact": {
+        "phone": "305.728.9384x526",
+        "servicePhone": "800554403"
+    },
+    "birthday": "1990-14-09",
+    "ip": "177.120.152.80",
+    "foo": "bar",
+    "profile": {
+        "about": "Ready particular government sing media. Trial water stop dog. Station radio radio born.\nSpecial listen hard west. Lay hard mean name official right American.",
+        "bio": "Data interesting meet.\nBest until this citizen. Ability western sister sister analysis back.\nMeeting land test might may now board. Watch ball up can. Trouble despite perform all soon."
+    },
+    "currency": [
+        "NIS",
+        "Israeli new shekel"
+    ]
+}
