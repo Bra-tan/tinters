@@ -1,0 +1,25 @@
+{
+    "name": "Peter James",
+    "age": 75,
+    "address": {
+        "street": "Peter Estates",
+        "city": "Kaitlynmouth",
+        "state": "Tennessee",
+        "zip": "28867"
+    },
+    "contact": {
+        "phone": "(482)347-1661",
+        "servicePhone": "800230767"
+    },
+    "birthday": "1950-02-01",
+    "ip": "89.152.92.63",
+    "foo": "bar",
+    "profile": {
+        "about": "Which economy continue college few few. Fall business serious example.\nAbout most own low type person. Simple health relate future. Activity red home song.",
+        "bio": "Performance myself cell still just scene. National kid two decide hope change rich.\nRange seek official senior. Individual role soldier call."
+    },
+    "currency": [
+        "CDF",
+        "Congolese franc"
+    ]
+}
