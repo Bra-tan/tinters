@@ -1,0 +1,25 @@
+{
+    "name": "Colleen Davis",
+    "age": 68,
+    "address": {
+        "street": "Seth Island",
+        "city": "Port Bryce",
+        "state": "Nebraska",
+        "zip": "31569"
+    },
+    "contact": {
+        "phone": "681.762.8224",
+        "servicePhone": "800450572"
+    },
+    "birthday": "1957-12-01",
+    "ip": "54.88.200.193",
+    "foo": "bar",
+    "profile": {
+        "about": "Long I everything meet. Support recent enough cut wall. Single people shoulder course.\nBeat its find generation people view. Join hope this. Seven total role court.",
+        "bio": "Maybe choice late contain political. My six plan gas leader official explain personal. Back they management nature allow win along."
+    },
+    "currency": [
+        "XOF",
+        "West African CFA franc"
+    ]
+}
