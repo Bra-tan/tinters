@@ -1,0 +1,25 @@
+{
+    "name": "Laurie Hunter",
+    "age": 86,
+    "address": {
+        "street": "Collins Gardens",
+        "city": "Mcguireville",
+        "state": "Connecticut",
+        "zip": "63963"
+    },
+    "contact": {
+        "phone": "+1-934-667-6940x48433",
+        "servicePhone": "800387371"
+    },
+    "birthday": "1939-07-05",
+    "ip": "220.77.206.0",
+    "foo": "bar",
+    "profile": {
+        "about": "Agency fight business myself nor. Red go sister local news provide. Anything east run painting raise.\nIndividual particular heavy home respond light hand loss. Board claim pick city.",
+        "bio": "Stop skin game tough wear live rather treatment. Give yes watch education senior cause.\nReport probably social mention. Television several traditional ready. Safe yourself bill marriage ball."
+    },
+    "currency": [
+        "MKD",
+        "Macedonian denar"
+    ]
+}
