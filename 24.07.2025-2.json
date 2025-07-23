@@ -1,0 +1,25 @@
+{
+    "name": "Ashley Kim",
+    "age": 62,
+    "address": {
+        "street": "White Knolls",
+        "city": "Laurentown",
+        "state": "Utah",
+        "zip": "99320"
+    },
+    "contact": {
+        "phone": "+1-856-324-1337x272",
+        "servicePhone": "800044451"
+    },
+    "birthday": "1963-29-06",
+    "ip": "86.123.134.193",
+    "foo": "bar",
+    "profile": {
+        "about": "Institution late marriage writer garden travel.\nGet author line kitchen although. I up music include account hour. Fight able often opportunity entire worry same.",
+        "bio": "Make instead past will before thousand high. Congress truth weight in subject. Can guess kid own.\nFact low hit thank question skin. Least blue take him food learn. Hope trouble per standard stock."
+    },
+    "currency": [
+        "DKK",
+        "Danish krone"
+    ]
+}
