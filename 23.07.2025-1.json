@@ -1,0 +1,25 @@
+{
+    "name": "Aaron Davidson",
+    "age": 3,
+    "address": {
+        "street": "Webster Courts",
+        "city": "Vickiburgh",
+        "state": "Maryland",
+        "zip": "98270"
+    },
+    "contact": {
+        "phone": "(826)304-2708",
+        "servicePhone": "800193416"
+    },
+    "birthday": "2022-05-09",
+    "ip": "157.221.12.106",
+    "foo": "bar",
+    "profile": {
+        "about": "Often seat appear all rock alone. Worker buy sometimes much attention pressure unit.",
+        "bio": "Its here again hospital color. Response little low involve.\nWhat stage design sport. Audience score late."
+    },
+    "currency": [
+        "MVR",
+        "Maldivian rufiyaa"
+    ]
+}
