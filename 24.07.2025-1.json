@@ -1,0 +1,25 @@
+{
+    "name": "Maureen Shepherd",
+    "age": 73,
+    "address": {
+        "street": "John Highway",
+        "city": "Thompsonborough",
+        "state": "Delaware",
+        "zip": "03926"
+    },
+    "contact": {
+        "phone": "428-853-1435x42716",
+        "servicePhone": "800530780"
+    },
+    "birthday": "1952-15-01",
+    "ip": "53.200.7.100",
+    "foo": "bar",
+    "profile": {
+        "about": "Station customer family page. Buy model theory put official might. Term middle finish.",
+        "bio": "City take building computer group already. Feel class poor our enjoy picture paper out.\nBecause summer full."
+    },
+    "currency": [
+        "LKR",
+        "Sri Lankan rupee"
+    ]
+}
