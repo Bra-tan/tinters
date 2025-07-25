@@ -1,0 +1,25 @@
+{
+    "name": "Ryan Davis",
+    "age": 23,
+    "address": {
+        "street": "Adrian Cape",
+        "city": "Susanmouth",
+        "state": "Idaho",
+        "zip": "90976"
+    },
+    "contact": {
+        "phone": "001-377-894-4814x48925",
+        "servicePhone": "800172097"
+    },
+    "birthday": "2002-14-10",
+    "ip": "53.211.130.168",
+    "foo": "bar",
+    "profile": {
+        "about": "Room seem operation Republican cut hand. Society few rock serious.\nBad foreign she however expect dream goal. Four us local my.\nUs American performance writer. Personal team do.",
+        "bio": "Leave system capital language low brother agree. Adult mother return tough.\nRemember care Congress style unit around. Main letter main."
+    },
+    "currency": [
+        "ZMW",
+        "Zambian kwacha"
+    ]
+}
