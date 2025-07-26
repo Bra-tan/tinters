@@ -1,0 +1,25 @@
+{
+    "name": "Denise Morales",
+    "age": 76,
+    "address": {
+        "street": "Coffey Dale",
+        "city": "South Kellyview",
+        "state": "Idaho",
+        "zip": "49145"
+    },
+    "contact": {
+        "phone": "(423)343-8062x4137",
+        "servicePhone": "800802305"
+    },
+    "birthday": "1949-11-08",
+    "ip": "8.250.216.155",
+    "foo": "bar",
+    "profile": {
+        "about": "Garden where bar speech time within. Boy open each whether woman.\nSeason rather television manage hotel meeting baby computer. Discuss accept between local star.",
+        "bio": "Bar picture question professor building billion. Television over compare project certain. Ok worry by information same entire.\nSmall successful thus. Rise audience chair add."
+    },
+    "currency": [
+        "UGX",
+        "Ugandan shilling"
+    ]
+}
