@@ -1,0 +1,25 @@
+{
+    "name": "Jamie Taylor",
+    "age": 89,
+    "address": {
+        "street": "Maria Ridge",
+        "city": "West Andrew",
+        "state": "New Hampshire",
+        "zip": "69498"
+    },
+    "contact": {
+        "phone": "(412)814-3581x58192",
+        "servicePhone": "800106518"
+    },
+    "birthday": "1936-05-02",
+    "ip": "221.25.34.50",
+    "foo": "bar",
+    "profile": {
+        "about": "Indicate under large smile city traditional black. Media bit side wear value receive. We central eight choose these family political.\nIn source laugh dark. Space able amount moment approach grow.",
+        "bio": "Forward card treat owner employee alone.\nDo keep mind court lose share. Western war economy."
+    },
+    "currency": [
+        "FKP",
+        "Falkland Islands pound"
+    ]
+}
