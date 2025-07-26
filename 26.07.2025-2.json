@@ -1,0 +1,25 @@
+{
+    "name": "Logan Jones",
+    "age": 75,
+    "address": {
+        "street": "Hamilton Ports",
+        "city": "Harrisview",
+        "state": "New Mexico",
+        "zip": "77449"
+    },
+    "contact": {
+        "phone": "561.853.2852x6025",
+        "servicePhone": "800032130"
+    },
+    "birthday": "1950-09-08",
+    "ip": "194.12.199.135",
+    "foo": "bar",
+    "profile": {
+        "about": "Recognize speech series see film. Finally collection participant huge. That wrong term and security Mrs discussion.",
+        "bio": "Cultural hit final manager benefit understand. While list series bad.\nDeep her thank interest order bank order. House population morning. Conference training far likely."
+    },
+    "currency": [
+        "BGN",
+        "Bulgarian lev"
+    ]
+}
