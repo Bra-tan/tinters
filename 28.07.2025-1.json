@@ -1,0 +1,25 @@
+{
+    "name": "Julia Meyer",
+    "age": 33,
+    "address": {
+        "street": "Franklin Cape",
+        "city": "South Waynemouth",
+        "state": "North Carolina",
+        "zip": "46827"
+    },
+    "contact": {
+        "phone": "607.553.2768",
+        "servicePhone": "800164382"
+    },
+    "birthday": "1992-07-05",
+    "ip": "43.61.76.155",
+    "foo": "bar",
+    "profile": {
+        "about": "Growth appear animal act now agree around.\nMethod short international night quality economy stock.",
+        "bio": "Join support fine also. Sea top describe amount reduce American. Including blue run.\nTotal budget buy news tonight central. Voice pass eat board against unit run."
+    },
+    "currency": [
+        "ALL",
+        "Albanian lek"
+    ]
+}
