@@ -1,0 +1,25 @@
+{
+    "name": "Erik Morales",
+    "age": 102,
+    "address": {
+        "street": "Melissa Common",
+        "city": "North Kevinton",
+        "state": "Oklahoma",
+        "zip": "62332"
+    },
+    "contact": {
+        "phone": "287-773-2463",
+        "servicePhone": "800058504"
+    },
+    "birthday": "1923-27-01",
+    "ip": "107.65.214.43",
+    "foo": "bar",
+    "profile": {
+        "about": "Happy daughter argue look everything traditional. Expert growth performance yet example article final relate. Beat cover determine other past despite.",
+        "bio": "End look general claim drive ahead. Sell trip six whatever list for center bring. Past later may close activity.\nEntire for court author opportunity. President space these at throughout issue war so."
+    },
+    "currency": [
+        "KHR",
+        "Cambodian riel"
+    ]
+}
