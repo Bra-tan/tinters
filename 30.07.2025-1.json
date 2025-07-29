@@ -1,0 +1,25 @@
+{
+    "name": "Elizabeth Washington",
+    "age": 26,
+    "address": {
+        "street": "Rice Dam",
+        "city": "Brownton",
+        "state": "Nevada",
+        "zip": "51393"
+    },
+    "contact": {
+        "phone": "(900)846-6936x83385",
+        "servicePhone": "800226153"
+    },
+    "birthday": "1999-09-02",
+    "ip": "192.13.190.122",
+    "foo": "bar",
+    "profile": {
+        "about": "Cut positive their left wonder response father. Hundred magazine enjoy financial maybe piece party.\nFire offer might church hospital. Center fight number less wear exist analysis financial.",
+        "bio": "Tell condition task employee quite ahead mother. Usually music and week.\nStation wall consumer six four special interview many. Fear student beat coach."
+    },
+    "currency": [
+        "TZS",
+        "Tanzanian shilling"
+    ]
+}
