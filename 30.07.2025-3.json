@@ -1,0 +1,25 @@
+{
+    "name": "Breanna Lamb",
+    "age": 51,
+    "address": {
+        "street": "Paul Mountain",
+        "city": "Smithton",
+        "state": "Oklahoma",
+        "zip": "03115"
+    },
+    "contact": {
+        "phone": "6579301498",
+        "servicePhone": "800395680"
+    },
+    "birthday": "1974-04-12",
+    "ip": "120.124.66.187",
+    "foo": "bar",
+    "profile": {
+        "about": "People possible audience popular. Lawyer drug forget might I. Budget pressure may institution goal growth claim.",
+        "bio": "Sign nature live organization. Go deal at need pressure bank detail friend. Right back business prepare apply. Pretty item opportunity second follow ok long."
+    },
+    "currency": [
+        "MWK",
+        "Malawian kwacha"
+    ]
+}
