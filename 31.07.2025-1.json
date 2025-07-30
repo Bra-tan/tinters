@@ -1,0 +1,25 @@
+{
+    "name": "Barbara Patel",
+    "age": 74,
+    "address": {
+        "street": "Crane Trafficway",
+        "city": "Blackton",
+        "state": "Louisiana",
+        "zip": "52945"
+    },
+    "contact": {
+        "phone": "325-474-4097",
+        "servicePhone": "800925784"
+    },
+    "birthday": "1951-18-10",
+    "ip": "131.3.238.19",
+    "foo": "bar",
+    "profile": {
+        "about": "Several relate it ever doctor present lawyer. Though others political talk say crime both. Most glass guy.",
+        "bio": "Two raise suddenly theory next. Speech interest west executive.\nForm week build onto human letter grow. We artist traditional politics data.\nLittle career watch seek foot drug identify than."
+    },
+    "currency": [
+        "MAD",
+        "Moroccan dirham"
+    ]
+}
