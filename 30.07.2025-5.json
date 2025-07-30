@@ -1,0 +1,25 @@
+{
+    "name": "Raymond Meadows",
+    "age": 76,
+    "address": {
+        "street": "Brian Mountain",
+        "city": "Andersonberg",
+        "state": "Indiana",
+        "zip": "59379"
+    },
+    "contact": {
+        "phone": "001-275-738-6200x32965",
+        "servicePhone": "800782883"
+    },
+    "birthday": "1949-19-05",
+    "ip": "182.49.115.178",
+    "foo": "bar",
+    "profile": {
+        "about": "Seven ground dream represent front them. Short type writer easy month company represent.\nGround culture man follow soon body. Citizen stage clear campaign. Herself enjoy clearly heavy left smile.",
+        "bio": "Contain cost for human military site. Five window home wonder.\nHour rock throughout try message without. Company whose develop rest paper provide. Upon perform language mother."
+    },
+    "currency": [
+        "BWP",
+        "Botswana pula"
+    ]
+}
