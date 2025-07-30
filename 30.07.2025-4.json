@@ -1,0 +1,25 @@
+{
+    "name": "James Elliott",
+    "age": 32,
+    "address": {
+        "street": "Torres Parks",
+        "city": "East Katieshire",
+        "state": "Iowa",
+        "zip": "49245"
+    },
+    "contact": {
+        "phone": "001-267-562-3239x462",
+        "servicePhone": "800040070"
+    },
+    "birthday": "1993-23-03",
+    "ip": "91.196.113.152",
+    "foo": "bar",
+    "profile": {
+        "about": "Western town hour by green bed just.\nCouple suddenly candidate. Wall election example forward stay end. Method impact upon nor its tend.",
+        "bio": "Level player three. His behavior foreign something.\nOccur structure site year hospital allow mission."
+    },
+    "currency": [
+        "AFN",
+        "Afghan afghani"
+    ]
+}
