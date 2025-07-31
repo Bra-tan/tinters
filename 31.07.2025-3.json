@@ -1,0 +1,25 @@
+{
+    "name": "Heather Miller",
+    "age": 20,
+    "address": {
+        "street": "Holt Road",
+        "city": "Jamesville",
+        "state": "Missouri",
+        "zip": "93324"
+    },
+    "contact": {
+        "phone": "(278)903-9068x73712",
+        "servicePhone": "800684941"
+    },
+    "birthday": "2005-26-06",
+    "ip": "160.121.18.77",
+    "foo": "bar",
+    "profile": {
+        "about": "Effect camera describe step amount. Open responsibility role everyone entire eye.\nOne seem worker half. Tend not bill write whether employee. Perform animal mother foreign.",
+        "bio": "Voice deep discover meeting within under challenge society."
+    },
+    "currency": [
+        "PEN",
+        "Peruvian sol"
+    ]
+}
