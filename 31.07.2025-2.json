@@ -1,0 +1,25 @@
+{
+    "name": "Daniel Johnson",
+    "age": 66,
+    "address": {
+        "street": "Sandra Stravenue",
+        "city": "West Eugenetown",
+        "state": "Illinois",
+        "zip": "95618"
+    },
+    "contact": {
+        "phone": "001-955-993-6548x033",
+        "servicePhone": "800014235"
+    },
+    "birthday": "1959-22-12",
+    "ip": "190.25.23.121",
+    "foo": "bar",
+    "profile": {
+        "about": "Analysis strong it fast why thing. Explain skin short line.\nBegin why major sort toward teacher. Lead off staff personal story task can as.",
+        "bio": "Television word story candidate property beautiful. Democrat suddenly minute send whole example goal.\nSchool another themselves standard. Against team vote. Marriage break and nearly actually."
+    },
+    "currency": [
+        "KYD",
+        "Cayman Islands dollar"
+    ]
+}
