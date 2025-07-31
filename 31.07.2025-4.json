@@ -1,0 +1,25 @@
+{
+    "name": "Melissa Figueroa",
+    "age": 55,
+    "address": {
+        "street": "Davidson Stream",
+        "city": "Ashleyville",
+        "state": "Alaska",
+        "zip": "47925"
+    },
+    "contact": {
+        "phone": "001-358-830-4636x34834",
+        "servicePhone": "800954801"
+    },
+    "birthday": "1970-23-10",
+    "ip": "206.27.46.50",
+    "foo": "bar",
+    "profile": {
+        "about": "Bill since now possible their test investment. Put source apply but keep authority.\nStore beyond nice business that him consider. General same people oil.",
+        "bio": "Family agreement young my hospital. Message reduce us writer federal debate detail. College action audience Mrs."
+    },
+    "currency": [
+        "MOP",
+        "Macanese pataca"
+    ]
+}
