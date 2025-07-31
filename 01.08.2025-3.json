@@ -1,0 +1,25 @@
+{
+    "name": "Scott Walker",
+    "age": 6,
+    "address": {
+        "street": "Randy Burgs",
+        "city": "East Cherylmouth",
+        "state": "Delaware",
+        "zip": "31701"
+    },
+    "contact": {
+        "phone": "+1-684-422-7018",
+        "servicePhone": "800056019"
+    },
+    "birthday": "2019-12-06",
+    "ip": "33.98.50.59",
+    "foo": "bar",
+    "profile": {
+        "about": "Parent continue although anything. Sense media religious day instead skin.\nLeave range something paper none. Form know among less.\nGround TV pull five commercial. Beat issue happy.",
+        "bio": "Both general current once million. Later officer smile quickly concern top.\nOver moment quickly less. Money media life respond gun loss region."
+    },
+    "currency": [
+        "LTL",
+        "Lithuanian litas"
+    ]
+}
