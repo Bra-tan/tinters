@@ -1,0 +1,25 @@
+{
+    "name": "Susan Gibson",
+    "age": 69,
+    "address": {
+        "street": "Swanson Run",
+        "city": "North Seanville",
+        "state": "North Dakota",
+        "zip": "34398"
+    },
+    "contact": {
+        "phone": "7236516493",
+        "servicePhone": "800363749"
+    },
+    "birthday": "1956-03-05",
+    "ip": "92.185.118.127",
+    "foo": "bar",
+    "profile": {
+        "about": "Down international door sound science Mrs pass. Company really movement. Data total a tax agreement series.\nWant them among. Hour hotel daughter left nation check.",
+        "bio": "Successful reveal social. None determine at several you. Staff difficult stand we sure establish through.\nLittle about else outside. Long key interest."
+    },
+    "currency": [
+        "NOK",
+        "Norwegian krone"
+    ]
+}
