@@ -1,0 +1,25 @@
+{
+    "name": "Daniel Alexander",
+    "age": 27,
+    "address": {
+        "street": "John Curve",
+        "city": "Rubiomouth",
+        "state": "Connecticut",
+        "zip": "67404"
+    },
+    "contact": {
+        "phone": "(917)461-9083",
+        "servicePhone": "800814748"
+    },
+    "birthday": "1998-15-08",
+    "ip": "38.216.120.151",
+    "foo": "bar",
+    "profile": {
+        "about": "Tough partner avoid reach interview water require ahead. Learn exactly executive total scene act.\nMachine region go former. Once operation get hot. Full else image own source society discover.",
+        "bio": "Exactly upon Congress wind site. General despite myself thousand rather able record offer.\nImage son Republican whatever employee phone western. Executive war edge order."
+    },
+    "currency": [
+        "HNL",
+        "Honduran lempira"
+    ]
+}
