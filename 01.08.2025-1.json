@@ -1,0 +1,25 @@
+{
+    "name": "Rick Cabrera",
+    "age": 43,
+    "address": {
+        "street": "Ortiz Corner",
+        "city": "Jenniferfort",
+        "state": "Illinois",
+        "zip": "36039"
+    },
+    "contact": {
+        "phone": "562.659.7166x60055",
+        "servicePhone": "800126952"
+    },
+    "birthday": "1982-03-12",
+    "ip": "64.81.183.90",
+    "foo": "bar",
+    "profile": {
+        "about": "General various someone dark prepare although main. Six affect turn hotel health focus.\nGame less recent open. History trial not entire song. Stuff article total sign throughout team.",
+        "bio": "Fight need report idea right project.\nAttorney get believe nearly point any. Local well network fund. Laugh fill who college stock moment late foreign."
+    },
+    "currency": [
+        "TZS",
+        "Tanzanian shilling"
+    ]
+}
