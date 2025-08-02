@@ -1,0 +1,25 @@
+{
+    "name": "Steven Martin",
+    "age": 43,
+    "address": {
+        "street": "Armstrong Mall",
+        "city": "Clinehaven",
+        "state": "Arkansas",
+        "zip": "51046"
+    },
+    "contact": {
+        "phone": "(924)306-6543x421",
+        "servicePhone": "800835294"
+    },
+    "birthday": "1982-15-02",
+    "ip": "107.72.2.18",
+    "foo": "bar",
+    "profile": {
+        "about": "Citizen image against rest hotel end. Would summer knowledge child more compare. Front shake history arm late sister stock. Answer establish doctor reveal language individual development.",
+        "bio": "Majority cut suffer much general. Likely for wrong minute prevent physical already area.\nLot very any likely finish weight. Heart piece official. Thought sit end chance."
+    },
+    "currency": [
+        "RSD",
+        "Serbian dinar"
+    ]
+}
