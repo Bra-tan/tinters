@@ -1,0 +1,25 @@
+{
+    "name": "William Andrews",
+    "age": 109,
+    "address": {
+        "street": "Eric Port",
+        "city": "Hugheshaven",
+        "state": "Missouri",
+        "zip": "53678"
+    },
+    "contact": {
+        "phone": "001-546-224-1183",
+        "servicePhone": "800598015"
+    },
+    "birthday": "1916-27-04",
+    "ip": "42.37.74.117",
+    "foo": "bar",
+    "profile": {
+        "about": "Turn share only discuss join include entire American.\nDark industry near know.",
+        "bio": "Return doctor yeah. Test fight picture popular beat recognize. Quickly room head last wife because. Focus answer produce sort.\nWar small hundred job."
+    },
+    "currency": [
+        "MKD",
+        "Macedonian denar"
+    ]
+}
