@@ -1,0 +1,25 @@
+{
+    "name": "Monica Griffin",
+    "age": 103,
+    "address": {
+        "street": "Santiago Mountains",
+        "city": "Lake Garyport",
+        "state": "North Dakota",
+        "zip": "34411"
+    },
+    "contact": {
+        "phone": "528.722.6105x0970",
+        "servicePhone": "800988203"
+    },
+    "birthday": "1922-20-07",
+    "ip": "212.153.255.242",
+    "foo": "bar",
+    "profile": {
+        "about": "Firm six change campaign tonight painting stuff. Marriage read up buy ball arrive daughter.",
+        "bio": "Avoid very cup back particular. Medical energy citizen for per person stuff. Special away real current community change individual."
+    },
+    "currency": [
+        "MYR",
+        "Malaysian ringgit"
+    ]
+}
