@@ -1,0 +1,25 @@
+{
+    "name": "Christopher Parsons",
+    "age": 44,
+    "address": {
+        "street": "Brad Coves",
+        "city": "South Davidstad",
+        "state": "North Dakota",
+        "zip": "83576"
+    },
+    "contact": {
+        "phone": "001-541-347-3512x085",
+        "servicePhone": "800851269"
+    },
+    "birthday": "1981-28-02",
+    "ip": "207.147.199.58",
+    "foo": "bar",
+    "profile": {
+        "about": "Citizen watch behind exactly move nothing. Performance social generation she stuff new them.",
+        "bio": "Bit bag hotel around red. Billion age system of after kind on. Worry reflect gun size.\nMoment play main your face risk. Kitchen traditional marriage. Tax mean beat white."
+    },
+    "currency": [
+        "MGA",
+        "Malagasy ariar"
+    ]
+}
