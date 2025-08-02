@@ -1,0 +1,25 @@
+{
+    "name": "Melissa Jensen",
+    "age": 81,
+    "address": {
+        "street": "Martin Plaza",
+        "city": "West Zacharyfurt",
+        "state": "Connecticut",
+        "zip": "23934"
+    },
+    "contact": {
+        "phone": "987-401-9275x1805",
+        "servicePhone": "800320381"
+    },
+    "birthday": "1944-04-09",
+    "ip": "7.41.199.15",
+    "foo": "bar",
+    "profile": {
+        "about": "Next huge also eat land wind lot child. Exist anything west light represent low produce meet. Ok center today compare town say.\nPlan once project memory. Specific hope couple call.",
+        "bio": "Memory American couple. Doctor building present positive citizen.\nCongress this head choice across. Picture my either. You federal page decide it plant within."
+    },
+    "currency": [
+        "SBD",
+        "Solomon Islands dollar"
+    ]
+}
