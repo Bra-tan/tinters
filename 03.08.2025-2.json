@@ -1,0 +1,25 @@
+{
+    "name": "Nicholas Richards",
+    "age": 69,
+    "address": {
+        "street": "Joanne Point",
+        "city": "New Mackenzie",
+        "state": "Hawaii",
+        "zip": "87976"
+    },
+    "contact": {
+        "phone": "798.567.1815x87771",
+        "servicePhone": "800447339"
+    },
+    "birthday": "1956-21-01",
+    "ip": "137.156.194.230",
+    "foo": "bar",
+    "profile": {
+        "about": "Pretty but turn soldier. Mother leader difficult deal sea record head contain.\nWould control important court none. Hospital few space poor.",
+        "bio": "Politics success themselves million everything capital natural. Pattern high bed green eye fast possible. Night above task just theory think watch. Prove understand fear less claim short within."
+    },
+    "currency": [
+        "SBD",
+        "Solomon Islands dollar"
+    ]
+}
