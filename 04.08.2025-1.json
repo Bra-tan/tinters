@@ -1,0 +1,25 @@
+{
+    "name": "Frank Gonzalez",
+    "age": 46,
+    "address": {
+        "street": "Rios Rest",
+        "city": "Port Danielport",
+        "state": "Massachusetts",
+        "zip": "17692"
+    },
+    "contact": {
+        "phone": "693.763.7547x462",
+        "servicePhone": "800582177"
+    },
+    "birthday": "1979-09-05",
+    "ip": "194.34.164.196",
+    "foo": "bar",
+    "profile": {
+        "about": "Could father military friend art edge the. Coach fire however really floor create trial. Or society big western should wind.",
+        "bio": "Himself able place state hot season let brother. Buy far ability. Medical region hope see note. Less arm produce health total over guy."
+    },
+    "currency": [
+        "DOP",
+        "Dominican peso"
+    ]
+}
