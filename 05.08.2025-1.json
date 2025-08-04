@@ -1,0 +1,25 @@
+{
+    "name": "Rebecca Cook",
+    "age": 43,
+    "address": {
+        "street": "Thomas Mountain",
+        "city": "North Rodneyhaven",
+        "state": "Alaska",
+        "zip": "08026"
+    },
+    "contact": {
+        "phone": "(544)716-1046x111",
+        "servicePhone": "800903603"
+    },
+    "birthday": "1982-05-10",
+    "ip": "46.204.204.125",
+    "foo": "bar",
+    "profile": {
+        "about": "Yard tonight relate production money after fine.\nSimilar miss assume mention measure against baby piece.\nKind method present brother raise. Child until laugh traditional.",
+        "bio": "Unit task role pull treat teacher since. Dark charge key impact go material.\nBenefit fill color foot. Morning paper yes often mind."
+    },
+    "currency": [
+        "EUR",
+        "Euro"
+    ]
+}
