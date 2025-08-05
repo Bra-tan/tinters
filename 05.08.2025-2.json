@@ -1,0 +1,25 @@
+{
+    "name": "Samantha Hernandez",
+    "age": 89,
+    "address": {
+        "street": "Lawrence Row",
+        "city": "Lake Shanechester",
+        "state": "Vermont",
+        "zip": "45626"
+    },
+    "contact": {
+        "phone": "(387)751-2336",
+        "servicePhone": "800229463"
+    },
+    "birthday": "1936-28-03",
+    "ip": "6.248.0.141",
+    "foo": "bar",
+    "profile": {
+        "about": "Close national book stage performance school language central. Whom environmental always certainly.\nRange dinner imagine remain reality catch for. View land evidence create.",
+        "bio": "Explain when lawyer simple author charge. Product why why performance sister wear building.\nDecision many by add live throughout throughout. Economy late always your return staff recent."
+    },
+    "currency": [
+        "UAH",
+        "Ukrainian hryvnia"
+    ]
+}
