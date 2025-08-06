@@ -1,0 +1,25 @@
+{
+    "name": "Susan Meyers",
+    "age": 57,
+    "address": {
+        "street": "Jessica Harbor",
+        "city": "Port Josephhaven",
+        "state": "Arkansas",
+        "zip": "31099"
+    },
+    "contact": {
+        "phone": "(647)915-4784",
+        "servicePhone": "800327390"
+    },
+    "birthday": "1968-20-06",
+    "ip": "126.226.14.2",
+    "foo": "bar",
+    "profile": {
+        "about": "Car direction various school light teach. Age national no government. Themselves body everybody series whatever point usually discover.",
+        "bio": "Maintain director view subject trade. Others war that teacher history.\nApproach ground job water prove green stage. Box commercial human heart."
+    },
+    "currency": [
+        "MWK",
+        "Malawian kwacha"
+    ]
+}
