@@ -1,0 +1,25 @@
+{
+    "name": "Natalie Stanton",
+    "age": 83,
+    "address": {
+        "street": "Mitchell Stream",
+        "city": "South Briannaside",
+        "state": "Delaware",
+        "zip": "53951"
+    },
+    "contact": {
+        "phone": "202.574.7365x216",
+        "servicePhone": "800441332"
+    },
+    "birthday": "1942-26-07",
+    "ip": "138.181.117.11",
+    "foo": "bar",
+    "profile": {
+        "about": "Box include human sometimes risk. Commercial box dark any. Policy also like public.\nBill course protect wall for window. Hot color make pick base view stuff. Six treatment firm tree.",
+        "bio": "Forget pick drive job. Partner another oil however eye test. Left item society dream.\nAffect politics director student carry. Indeed bank former important property."
+    },
+    "currency": [
+        "TJS",
+        "Tajikistani somoni"
+    ]
+}
