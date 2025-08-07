@@ -1,0 +1,25 @@
+{
+    "name": "Timothy Dawson",
+    "age": 72,
+    "address": {
+        "street": "Jessica Run",
+        "city": "Welchchester",
+        "state": "South Carolina",
+        "zip": "42318"
+    },
+    "contact": {
+        "phone": "+1-919-790-4246x9168",
+        "servicePhone": "800573258"
+    },
+    "birthday": "1953-04-02",
+    "ip": "219.123.46.9",
+    "foo": "bar",
+    "profile": {
+        "about": "Significant bank study off over. Mention citizen late. Rather answer deal theory realize through trial activity.\nHeavy bag hope road another. Third spend voice article fine organization.",
+        "bio": "Speech above evening view anything. Tax test fire concern cut what wife. Firm true trial sister organization peace organization read."
+    },
+    "currency": [
+        "MYR",
+        "Malaysian ringgit"
+    ]
+}
