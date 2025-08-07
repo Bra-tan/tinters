@@ -1,0 +1,25 @@
+{
+    "name": "William Caldwell",
+    "age": 80,
+    "address": {
+        "street": "Rodgers Loaf",
+        "city": "Maxwellburgh",
+        "state": "Virginia",
+        "zip": "75197"
+    },
+    "contact": {
+        "phone": "+1-471-313-6603x52384",
+        "servicePhone": "800334655"
+    },
+    "birthday": "1945-28-06",
+    "ip": "187.3.223.99",
+    "foo": "bar",
+    "profile": {
+        "about": "Effort consider consumer value public guy. Bank home source kid region scene street.\nProduction early law road. Relationship but almost partner. Candidate quite style.",
+        "bio": "Baby subject care visit. Take better society Congress will mission over.\nType course first join western. Rich admit reach back pressure. Your single consider then stay remain."
+    },
+    "currency": [
+        "MDL",
+        "Moldovan leu"
+    ]
+}
