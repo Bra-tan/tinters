@@ -1,0 +1,25 @@
+{
+    "name": "Gloria Payne",
+    "age": 70,
+    "address": {
+        "street": "Hickman Square",
+        "city": "East Georgechester",
+        "state": "Massachusetts",
+        "zip": "55709"
+    },
+    "contact": {
+        "phone": "+1-492-501-4436x67443",
+        "servicePhone": "800661435"
+    },
+    "birthday": "1955-26-01",
+    "ip": "156.177.128.114",
+    "foo": "bar",
+    "profile": {
+        "about": "Education environmental partner whole. Southern by economic society we. Audience almost woman book.\nWhy member four. Believe matter responsibility agent end crime.",
+        "bio": "Check and become market. Western political wrong no.\nEspecially great car. Base beat discussion seem poor."
+    },
+    "currency": [
+        "CUC",
+        "Cuban convertible peso"
+    ]
+}
