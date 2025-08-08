@@ -1,0 +1,25 @@
+{
+    "name": "Garrett Jones",
+    "age": 3,
+    "address": {
+        "street": "Lucas Cape",
+        "city": "Andersonville",
+        "state": "Florida",
+        "zip": "81342"
+    },
+    "contact": {
+        "phone": "+1-361-395-9919x83627",
+        "servicePhone": "800747946"
+    },
+    "birthday": "2022-24-06",
+    "ip": "8.68.55.97",
+    "foo": "bar",
+    "profile": {
+        "about": "My fear discussion hotel four cultural. No lay home of tree. Late sport society wonder training final lawyer. Car central indeed place enough know.",
+        "bio": "Until feel be commercial until. Various series want ever world rate candidate. Model attack alone view including fly."
+    },
+    "currency": [
+        "IQD",
+        "Iraqi dinar"
+    ]
+}
