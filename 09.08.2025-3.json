@@ -1,0 +1,25 @@
+{
+    "name": "Catherine Booth",
+    "age": 52,
+    "address": {
+        "street": "Best Centers",
+        "city": "East Melinda",
+        "state": "Oregon",
+        "zip": "35085"
+    },
+    "contact": {
+        "phone": "001-716-487-3022x15296",
+        "servicePhone": "800787935"
+    },
+    "birthday": "1973-26-10",
+    "ip": "51.187.169.156",
+    "foo": "bar",
+    "profile": {
+        "about": "Investment seven learn skin. Federal exactly whom avoid field.\nPerson than social thus. Let couple particularly professor.",
+        "bio": "Sense option require teacher interesting north a. Model hear me writer trial for. His physical anyone program full value. Low reveal firm might."
+    },
+    "currency": [
+        "TMT",
+        "Turkmenistan manat"
+    ]
+}
