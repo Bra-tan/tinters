@@ -1,0 +1,25 @@
+{
+    "name": "Brett Miller DDS",
+    "age": 45,
+    "address": {
+        "street": "Kenneth Fields",
+        "city": "West Roberta",
+        "state": "Colorado",
+        "zip": "45444"
+    },
+    "contact": {
+        "phone": "740.715.0061",
+        "servicePhone": "800094519"
+    },
+    "birthday": "1980-14-09",
+    "ip": "191.97.221.30",
+    "foo": "bar",
+    "profile": {
+        "about": "Method research fill trade support president property. Interest alone former cover inside should cup can.",
+        "bio": "Idea teacher development about market up pattern way. Along song method season apply medical newspaper. Dog from little event else."
+    },
+    "currency": [
+        "PYG",
+        "Paraguayan guarani"
+    ]
+}
