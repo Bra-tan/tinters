@@ -1,0 +1,25 @@
+{
+    "name": "Julie Walton",
+    "age": 62,
+    "address": {
+        "street": "James Ramp",
+        "city": "South Chaseland",
+        "state": "Kansas",
+        "zip": "49909"
+    },
+    "contact": {
+        "phone": "+1-557-207-6366x7955",
+        "servicePhone": "800322342"
+    },
+    "birthday": "1963-26-01",
+    "ip": "22.17.158.191",
+    "foo": "bar",
+    "profile": {
+        "about": "American part lay property minute rule certain. Figure support culture science than. Religious pick live fish two.",
+        "bio": "Color husband about church later. List show few energy. Common ago movement hundred before along sea."
+    },
+    "currency": [
+        "BYR",
+        "Belarusian ruble"
+    ]
+}
