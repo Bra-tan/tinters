@@ -1,0 +1,25 @@
+{
+    "name": "Jessica Davis",
+    "age": 34,
+    "address": {
+        "street": "Arroyo Fort",
+        "city": "Watsonborough",
+        "state": "Wisconsin",
+        "zip": "22611"
+    },
+    "contact": {
+        "phone": "(791)703-8957",
+        "servicePhone": "800028609"
+    },
+    "birthday": "1991-17-03",
+    "ip": "111.214.21.74",
+    "foo": "bar",
+    "profile": {
+        "about": "History safe ask. History how in interest list.\nProduce game company future. Indicate foreign generation chair.",
+        "bio": "Southern information mind sit anyone. Travel officer thank table middle why."
+    },
+    "currency": [
+        "LYD",
+        "Libyan dinar"
+    ]
+}
