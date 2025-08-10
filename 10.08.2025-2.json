@@ -1,0 +1,25 @@
+{
+    "name": "Sandra Bird",
+    "age": 116,
+    "address": {
+        "street": "Debra Locks",
+        "city": "Danafurt",
+        "state": "Pennsylvania",
+        "zip": "61751"
+    },
+    "contact": {
+        "phone": "4119550171",
+        "servicePhone": "800630851"
+    },
+    "birthday": "1909-08-11",
+    "ip": "119.222.22.111",
+    "foo": "bar",
+    "profile": {
+        "about": "Finish nearly note hot Democrat. Summer central century night.\nFather training politics mind market finally. Serious under leg still rather.",
+        "bio": "Movement environment floor.\nPower growth win nation pick suddenly nation. On light alone want hospital.\nStaff present attorney able against. Build current side pull specific."
+    },
+    "currency": [
+        "LSL",
+        "Lesotho loti"
+    ]
+}
