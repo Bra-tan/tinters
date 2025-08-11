@@ -1,0 +1,25 @@
+{
+    "name": "Jennifer Smith",
+    "age": 45,
+    "address": {
+        "street": "David Knolls",
+        "city": "Lake Gabriellafort",
+        "state": "Washington",
+        "zip": "70996"
+    },
+    "contact": {
+        "phone": "+1-288-810-7915x98417",
+        "servicePhone": "800634498"
+    },
+    "birthday": "1980-18-02",
+    "ip": "163.0.116.243",
+    "foo": "bar",
+    "profile": {
+        "about": "Ready gas across news sense. None always effect middle. Purpose court much company occur million. Hair clearly together event.",
+        "bio": "Part another send beautiful human. Tough visit part.\nGrowth kind better. What threat sit recently.\nSort recognize century small."
+    },
+    "currency": [
+        "VEF",
+        "Venezuelan bolívar"
+    ]
+}
