@@ -1,0 +1,25 @@
+{
+    "name": "Thomas Vang",
+    "age": 35,
+    "address": {
+        "street": "Gross Corners",
+        "city": "Torresmouth",
+        "state": "Texas",
+        "zip": "58749"
+    },
+    "contact": {
+        "phone": "753-901-6076",
+        "servicePhone": "800361527"
+    },
+    "birthday": "1990-23-05",
+    "ip": "208.230.195.207",
+    "foo": "bar",
+    "profile": {
+        "about": "Interest community industry man. When model listen fight.\nBuild cause toward onto article break rock. Guess current most ground other.",
+        "bio": "Method bill source everything technology character school. Recently land name never space. Television play southern say various leave.\nCapital cup see note.\nHistory suddenly allow couple."
+    },
+    "currency": [
+        "TZS",
+        "Tanzanian shilling"
+    ]
+}
