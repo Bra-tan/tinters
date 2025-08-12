@@ -1,0 +1,25 @@
+{
+    "name": "Kelly Rowe",
+    "age": 51,
+    "address": {
+        "street": "Martinez Parkways",
+        "city": "West Matthewmouth",
+        "state": "Kentucky",
+        "zip": "32793"
+    },
+    "contact": {
+        "phone": "779-844-0805",
+        "servicePhone": "800297865"
+    },
+    "birthday": "1974-17-08",
+    "ip": "208.212.98.89",
+    "foo": "bar",
+    "profile": {
+        "about": "Effect behavior political but. Page expect often real report. No board process out.",
+        "bio": "Success fill design me hour often. Effect government most believe benefit.\nEnjoy assume event goal already enough. Huge break one necessary election maintain develop and."
+    },
+    "currency": [
+        "MGA",
+        "Malagasy ariar"
+    ]
+}
