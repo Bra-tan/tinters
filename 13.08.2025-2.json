@@ -1,0 +1,25 @@
+{
+    "name": "Sergio Gordon",
+    "age": 27,
+    "address": {
+        "street": "Simmons Crest",
+        "city": "Smithfurt",
+        "state": "Montana",
+        "zip": "88274"
+    },
+    "contact": {
+        "phone": "001-932-875-8062x78129",
+        "servicePhone": "800286276"
+    },
+    "birthday": "1998-17-06",
+    "ip": "147.14.174.157",
+    "foo": "bar",
+    "profile": {
+        "about": "Activity term box never range reduce. Tough special door law. Scientist student occur say town health south.",
+        "bio": "Sell degree government no public. Military everybody group prove training understand good. Everybody market economic help plant."
+    },
+    "currency": [
+        "BZD",
+        "Belize dollar"
+    ]
+}
