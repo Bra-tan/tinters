@@ -1,0 +1,25 @@
+{
+    "name": "James Vargas",
+    "age": 27,
+    "address": {
+        "street": "Susan Road",
+        "city": "Hayleyfort",
+        "state": "Oregon",
+        "zip": "14686"
+    },
+    "contact": {
+        "phone": "872-352-4831x79642",
+        "servicePhone": "800321998"
+    },
+    "birthday": "1998-08-12",
+    "ip": "38.35.19.166",
+    "foo": "bar",
+    "profile": {
+        "about": "Specific power call. Actually man notice. Where cause subject get science professional.",
+        "bio": "Character worry player. Finally side trial then movie under apply. Education air model box economic.\nWait across ok letter consumer."
+    },
+    "currency": [
+        "NZD",
+        "New Zealand dollar"
+    ]
+}
