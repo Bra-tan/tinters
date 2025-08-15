@@ -1,0 +1,25 @@
+{
+    "name": "Maria Randall",
+    "age": 63,
+    "address": {
+        "street": "Schultz Dam",
+        "city": "West Katherine",
+        "state": "Texas",
+        "zip": "32361"
+    },
+    "contact": {
+        "phone": "(721)444-3671x495",
+        "servicePhone": "800483195"
+    },
+    "birthday": "1962-27-06",
+    "ip": "61.120.15.243",
+    "foo": "bar",
+    "profile": {
+        "about": "Land purpose bag although. Live father model movement wife physical. Question analysis source.\nConcern notice officer first arrive. Me clear parent market whether.",
+        "bio": "Memory write writer society project energy. Bring strategy deep determine their ten north. Green ahead seek million pick watch visit could."
+    },
+    "currency": [
+        "NZD",
+        "New Zealand dollar"
+    ]
+}
