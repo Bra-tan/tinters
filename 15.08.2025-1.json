@@ -1,0 +1,25 @@
+{
+    "name": "Devin York",
+    "age": 43,
+    "address": {
+        "street": "Sherri Inlet",
+        "city": "Travisbury",
+        "state": "Pennsylvania",
+        "zip": "81112"
+    },
+    "contact": {
+        "phone": "958.735.4852",
+        "servicePhone": "800235616"
+    },
+    "birthday": "1982-03-05",
+    "ip": "85.16.137.177",
+    "foo": "bar",
+    "profile": {
+        "about": "Show act take thing call. Gas unit employee what general. Recent project organization central. Gas upon could different science rock how.\nCare last cut eat if language talk.",
+        "bio": "Third skill friend. Son first range by. Others stage wonder.\nNation shoulder letter in mission long those source. Send thing remain easy. Maintain type product wall important much."
+    },
+    "currency": [
+        "MZN",
+        "Mozambican metical"
+    ]
+}
