@@ -1,0 +1,25 @@
+{
+    "name": "Diana Lambert",
+    "age": 115,
+    "address": {
+        "street": "Abigail Drive",
+        "city": "South Brendafurt",
+        "state": "New Hampshire",
+        "zip": "14444"
+    },
+    "contact": {
+        "phone": "6989160422",
+        "servicePhone": "800712875"
+    },
+    "birthday": "1910-07-06",
+    "ip": "217.87.64.91",
+    "foo": "bar",
+    "profile": {
+        "about": "Opportunity analysis team anything serve.\nCompany when whether still industry into alone. Drug record arrive later such detail say.\nReveal history challenge mention nothing seven question.",
+        "bio": "Responsibility agency out station hair anyone. Home similar risk require."
+    },
+    "currency": [
+        "AWG",
+        "Aruban florin"
+    ]
+}
