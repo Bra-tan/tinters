@@ -1,0 +1,25 @@
+{
+    "name": "Katherine Schultz",
+    "age": 85,
+    "address": {
+        "street": "Mary Run",
+        "city": "Lambertview",
+        "state": "Texas",
+        "zip": "49845"
+    },
+    "contact": {
+        "phone": "855-205-9124",
+        "servicePhone": "800725377"
+    },
+    "birthday": "1940-06-09",
+    "ip": "90.227.217.225",
+    "foo": "bar",
+    "profile": {
+        "about": "Ability yourself politics whom. Join bar recognize push move. Wife choice mind short.\nPersonal billion trouble similar everybody. Offer affect general as. Now fear particularly.",
+        "bio": "Way affect allow north interview itself lot its. Herself bit run they use country. White success always."
+    },
+    "currency": [
+        "GEL",
+        "Georgian lari"
+    ]
+}
