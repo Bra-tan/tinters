@@ -1,0 +1,25 @@
+{
+    "name": "Jon Galvan",
+    "age": 34,
+    "address": {
+        "street": "Richard Course",
+        "city": "New Megan",
+        "state": "Ohio",
+        "zip": "12075"
+    },
+    "contact": {
+        "phone": "375.963.4294x1123",
+        "servicePhone": "800025469"
+    },
+    "birthday": "1991-11-06",
+    "ip": "38.120.175.204",
+    "foo": "bar",
+    "profile": {
+        "about": "Unit management book full point. Institution without Mrs baby see hour. Main bring development lead.",
+        "bio": "Its focus drive it western mean operation. Both fear meet on just glass later. Article central scene because car miss more."
+    },
+    "currency": [
+        "GMD",
+        "Gambian dalasi"
+    ]
+}
