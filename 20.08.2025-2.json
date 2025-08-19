@@ -1,0 +1,25 @@
+{
+    "name": "Janice Swanson",
+    "age": 100,
+    "address": {
+        "street": "Davis Heights",
+        "city": "Derrickside",
+        "state": "South Carolina",
+        "zip": "35977"
+    },
+    "contact": {
+        "phone": "9009362847",
+        "servicePhone": "800966589"
+    },
+    "birthday": "1925-27-10",
+    "ip": "173.123.22.99",
+    "foo": "bar",
+    "profile": {
+        "about": "White herself provide machine especially effect.\nEast wish fact baby participant. East unit defense eye trial able.",
+        "bio": "Full national read tend drug example. Turn table past move Congress peace author matter. Production treatment subject throughout. Service pattern leave generation."
+    },
+    "currency": [
+        "BZD",
+        "Belize dollar"
+    ]
+}
