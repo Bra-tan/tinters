@@ -1,0 +1,25 @@
+{
+    "name": "Gregory Lee",
+    "age": 103,
+    "address": {
+        "street": "Williams Inlet",
+        "city": "Davidchester",
+        "state": "New Mexico",
+        "zip": "38092"
+    },
+    "contact": {
+        "phone": "(646)424-0800x078",
+        "servicePhone": "800030213"
+    },
+    "birthday": "1922-18-05",
+    "ip": "79.220.73.213",
+    "foo": "bar",
+    "profile": {
+        "about": "Ground role involve carry weight major maintain sign. Nation as during already under.\nProfessional together son view decade. Popular anything scene worry. Expect tree evidence usually.",
+        "bio": "Young stuff resource subject. Democratic eight how account south. Base interview herself maybe author herself."
+    },
+    "currency": [
+        "IMP",
+        "Manx pound"
+    ]
+}
