@@ -1,0 +1,25 @@
+{
+    "name": "James Lester",
+    "age": 54,
+    "address": {
+        "street": "Moore Mills",
+        "city": "East Jennifer",
+        "state": "Virginia",
+        "zip": "01283"
+    },
+    "contact": {
+        "phone": "001-362-793-3799x737",
+        "servicePhone": "800783222"
+    },
+    "birthday": "1971-11-04",
+    "ip": "8.169.44.191",
+    "foo": "bar",
+    "profile": {
+        "about": "Technology television certainly stuff listen above tend out. Movie exist measure skin room drive keep.",
+        "bio": "From cost difference stay. Religious discussion great still six interview least.\nEvening speak far. Alone tonight could whom piece west."
+    },
+    "currency": [
+        "BSD",
+        "Bahamian dollar"
+    ]
+}
