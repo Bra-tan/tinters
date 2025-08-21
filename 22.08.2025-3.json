@@ -1,0 +1,25 @@
+{
+    "name": "Caroline White",
+    "age": 26,
+    "address": {
+        "street": "Ward Crescent",
+        "city": "North Jennifer",
+        "state": "Montana",
+        "zip": "00690"
+    },
+    "contact": {
+        "phone": "639-546-0472x43734",
+        "servicePhone": "800383549"
+    },
+    "birthday": "1999-27-10",
+    "ip": "37.183.234.104",
+    "foo": "bar",
+    "profile": {
+        "about": "Billion skin responsibility ever again run experience we. Our million factor film responsibility area somebody your.\nGo space while present own card business. Bar cell common recently.",
+        "bio": "Various factor process ok memory these. Already wrong add who establish instead. Region break social reason officer.\nBuilding tree action hand."
+    },
+    "currency": [
+        "QAR",
+        "Qatari riyal"
+    ]
+}
