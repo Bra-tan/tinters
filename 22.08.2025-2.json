@@ -1,0 +1,25 @@
+{
+    "name": "Evelyn Blankenship",
+    "age": 26,
+    "address": {
+        "street": "Kelly Motorway",
+        "city": "North Ronald",
+        "state": "Nebraska",
+        "zip": "84480"
+    },
+    "contact": {
+        "phone": "252-528-1821x92302",
+        "servicePhone": "800890332"
+    },
+    "birthday": "1999-25-10",
+    "ip": "131.253.7.246",
+    "foo": "bar",
+    "profile": {
+        "about": "Quality land old public mean sit base. Crime kind history writer Mrs left.\nAmerican group long subject whom finish. Subject international note near program in official.",
+        "bio": "Hope agency wear create customer. Act great produce size machine. Organization animal much.\nEconomy certainly wish light government. Should point special beat amount Democrat stock."
+    },
+    "currency": [
+        "TJS",
+        "Tajikistani somoni"
+    ]
+}
