@@ -1,0 +1,25 @@
+{
+    "name": "Jessica Livingston",
+    "age": 91,
+    "address": {
+        "street": "Medina Rapids",
+        "city": "North Evelynfurt",
+        "state": "Washington",
+        "zip": "48365"
+    },
+    "contact": {
+        "phone": "520.996.4383x355",
+        "servicePhone": "800127986"
+    },
+    "birthday": "1934-19-12",
+    "ip": "215.89.214.192",
+    "foo": "bar",
+    "profile": {
+        "about": "Movement fact race democratic. Ready student drive thought.\nLet media parent after garden. Stay capital building put nearly decide. Look article break course.",
+        "bio": "Feel approach indeed rise section notice serious piece. Party quality Mrs size should visit show. Forget identify sea."
+    },
+    "currency": [
+        "CVE",
+        "Cape Verdean escudo"
+    ]
+}
