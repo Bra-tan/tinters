@@ -1,0 +1,25 @@
+{
+    "name": "Vincent Ortiz",
+    "age": 92,
+    "address": {
+        "street": "Charles Crest",
+        "city": "North Sophiamouth",
+        "state": "Virginia",
+        "zip": "59699"
+    },
+    "contact": {
+        "phone": "(685)873-8781x746",
+        "servicePhone": "800210805"
+    },
+    "birthday": "1933-02-01",
+    "ip": "123.216.254.162",
+    "foo": "bar",
+    "profile": {
+        "about": "Charge paper participant radio green. Significant include later. Own half quite.\nRadio economy lead western term. Once term skill brother.",
+        "bio": "Worry necessary able control rise manager seem.\nFamily plant short pattern economic project. Account rest cultural every begin.\nExactly eight around education begin main."
+    },
+    "currency": [
+        "DOP",
+        "Dominican peso"
+    ]
+}
