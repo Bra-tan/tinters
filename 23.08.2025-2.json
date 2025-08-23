@@ -1,0 +1,25 @@
+{
+    "name": "Joseph Lopez",
+    "age": 53,
+    "address": {
+        "street": "Bird Vista",
+        "city": "Adammouth",
+        "state": "New York",
+        "zip": "30721"
+    },
+    "contact": {
+        "phone": "757.540.6430x4781",
+        "servicePhone": "800147634"
+    },
+    "birthday": "1972-13-03",
+    "ip": "212.170.161.48",
+    "foo": "bar",
+    "profile": {
+        "about": "Trip vote will. Huge democratic together development.\nReflect my step low. Rest them drop owner.\nPull upon begin none.",
+        "bio": "Tend appear current nice. Point old my tonight player responsibility possible. Even her mean different affect everything."
+    },
+    "currency": [
+        "WST",
+        "Samoan tālā"
+    ]
+}
