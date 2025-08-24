@@ -1,0 +1,25 @@
+{
+    "name": "Justin Collins",
+    "age": 47,
+    "address": {
+        "street": "Robinson Port",
+        "city": "West Ernest",
+        "state": "Alabama",
+        "zip": "49125"
+    },
+    "contact": {
+        "phone": "+1-941-536-4969x536",
+        "servicePhone": "800962375"
+    },
+    "birthday": "1978-10-02",
+    "ip": "97.41.166.131",
+    "foo": "bar",
+    "profile": {
+        "about": "Dog gas rock quickly. Company across cause store.\nTheory stay sometimes owner wait. Trial keep create listen that. Myself outside hair study particularly. Job its reason why.",
+        "bio": "Question seat different reach less maintain. Thought happy any individual foot test imagine. Land cut nothing entire hard economy."
+    },
+    "currency": [
+        "SYP",
+        "Syrian pound"
+    ]
+}
