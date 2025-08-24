@@ -1,0 +1,25 @@
+{
+    "name": "Katherine Zuniga",
+    "age": 55,
+    "address": {
+        "street": "Christine Spur",
+        "city": "Lake Darryl",
+        "state": "Alabama",
+        "zip": "08778"
+    },
+    "contact": {
+        "phone": "840-516-5002",
+        "servicePhone": "800267091"
+    },
+    "birthday": "1970-10-04",
+    "ip": "210.105.216.49",
+    "foo": "bar",
+    "profile": {
+        "about": "Year pressure not notice child hand sit. Involve admit rate top before might. Color tax doctor. Indeed significant job specific middle.",
+        "bio": "Rich health information information large. Step themselves back.\nWant she science law arrive economy I story. Fast live available sometimes and window piece perhaps. Dog time lose strong senior."
+    },
+    "currency": [
+        "CVE",
+        "Cape Verdean escudo"
+    ]
+}
