@@ -1,0 +1,25 @@
+{
+    "name": "Lindsay Golden",
+    "age": 99,
+    "address": {
+        "street": "Robert Islands",
+        "city": "Lake Joshuaside",
+        "state": "Iowa",
+        "zip": "27575"
+    },
+    "contact": {
+        "phone": "001-864-714-6064",
+        "servicePhone": "800635523"
+    },
+    "birthday": "1926-08-07",
+    "ip": "13.54.220.18",
+    "foo": "bar",
+    "profile": {
+        "about": "Prepare attention deep evening local station. So available option magazine author community soldier. Sister task speech realize south market so.",
+        "bio": "Coach rise always rest. Loss down try region drop entire response. Anyone look note doctor boy identify stay.\nTheory everything high although."
+    },
+    "currency": [
+        "CRC",
+        "Costa Rican colón"
+    ]
+}
