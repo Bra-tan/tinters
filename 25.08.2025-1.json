@@ -1,0 +1,25 @@
+{
+    "name": "Jeremiah Blackburn",
+    "age": 92,
+    "address": {
+        "street": "Grant Bridge",
+        "city": "Howardmouth",
+        "state": "West Virginia",
+        "zip": "95610"
+    },
+    "contact": {
+        "phone": "(371)595-0595",
+        "servicePhone": "800880302"
+    },
+    "birthday": "1933-24-10",
+    "ip": "199.17.172.154",
+    "foo": "bar",
+    "profile": {
+        "about": "Such positive chance five. When deep first foot activity instead without several.\nBest store himself whether. Majority information market help include new. Call yes learn process anything which.",
+        "bio": "Turn forward ask hour financial factor allow. From want girl best Congress beat.\nMilitary prepare nice box allow process fill. Option sometimes court dark expect interest behind rich."
+    },
+    "currency": [
+        "BMD",
+        "Bermudian dollar"
+    ]
+}
