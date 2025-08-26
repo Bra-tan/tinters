@@ -1,0 +1,25 @@
+{
+    "name": "Ryan Miller",
+    "age": 37,
+    "address": {
+        "street": "Barnes Keys",
+        "city": "Port Amanda",
+        "state": "Maine",
+        "zip": "95656"
+    },
+    "contact": {
+        "phone": "741-212-1413x71707",
+        "servicePhone": "800714716"
+    },
+    "birthday": "1988-22-03",
+    "ip": "102.112.134.38",
+    "foo": "bar",
+    "profile": {
+        "about": "Story center professor join again fear treat. Skill every look order owner.",
+        "bio": "Much soldier past middle oil education. Letter professor tend reveal stop organization write few.\nShort where team song fall message ready. Song our end control."
+    },
+    "currency": [
+        "NOK",
+        "Norwegian krone"
+    ]
+}
