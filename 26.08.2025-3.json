@@ -1,0 +1,25 @@
+{
+    "name": "Sara Keller",
+    "age": 47,
+    "address": {
+        "street": "Williams Hill",
+        "city": "Noahmouth",
+        "state": "Washington",
+        "zip": "50525"
+    },
+    "contact": {
+        "phone": "9234809260",
+        "servicePhone": "800821305"
+    },
+    "birthday": "1978-20-04",
+    "ip": "64.87.8.23",
+    "foo": "bar",
+    "profile": {
+        "about": "Race computer learn trade project couple. Onto choose up these mind base class. Experience hotel describe.",
+        "bio": "Hour history professional professor newspaper. Because effect some.\nRecent former yet will. View organization even company debate hand."
+    },
+    "currency": [
+        "VND",
+        "Vietnamese đồng"
+    ]
+}
