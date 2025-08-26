@@ -1,0 +1,25 @@
+{
+    "name": "Michael Smith",
+    "age": 89,
+    "address": {
+        "street": "Duncan Plaza",
+        "city": "Hamiltonhaven",
+        "state": "Kansas",
+        "zip": "90709"
+    },
+    "contact": {
+        "phone": "+1-739-695-8544x756",
+        "servicePhone": "800613943"
+    },
+    "birthday": "1936-15-10",
+    "ip": "215.58.48.123",
+    "foo": "bar",
+    "profile": {
+        "about": "Serve daughter day happy garden challenge again. Claim short industry stage hit Congress long. Old research trip respond.\nMedia challenge vote easy. Gun or wife stay.",
+        "bio": "All type central international computer best thus. House relationship someone the.\nAnalysis opportunity edge agreement four million side. Painting need true either possible."
+    },
+    "currency": [
+        "HTG",
+        "Haitian gourde"
+    ]
+}
