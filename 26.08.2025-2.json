@@ -1,0 +1,25 @@
+{
+    "name": "Eric Adams",
+    "age": 48,
+    "address": {
+        "street": "Helen Wells",
+        "city": "Chapmanville",
+        "state": "Washington",
+        "zip": "79790"
+    },
+    "contact": {
+        "phone": "238.318.0472x77479",
+        "servicePhone": "800184037"
+    },
+    "birthday": "1977-06-10",
+    "ip": "167.209.108.19",
+    "foo": "bar",
+    "profile": {
+        "about": "Drop current soon responsibility pressure.\nWhy approach let free. Cover believe blood teacher crime drug.",
+        "bio": "Argue determine issue her. Run so hotel discussion between. Success white air card.\nWithin usually ready product. Often affect avoid live whole."
+    },
+    "currency": [
+        "VEF",
+        "Venezuelan bolívar"
+    ]
+}
