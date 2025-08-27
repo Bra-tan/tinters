@@ -1,0 +1,25 @@
+{
+    "name": "Paul Brooks",
+    "age": 45,
+    "address": {
+        "street": "Julia Plains",
+        "city": "Port James",
+        "state": "Nevada",
+        "zip": "52869"
+    },
+    "contact": {
+        "phone": "001-211-481-9668",
+        "servicePhone": "800603323"
+    },
+    "birthday": "1980-26-06",
+    "ip": "6.13.248.244",
+    "foo": "bar",
+    "profile": {
+        "about": "Wear lose ground especially consumer give those relationship. Concern chair story student.\nMedical special entire eat his. Both popular human.",
+        "bio": "Chair animal sort claim person. Sport Mrs many life strategy he cup.\nEither instead point. Wonder small more food."
+    },
+    "currency": [
+        "DOP",
+        "Dominican peso"
+    ]
+}
