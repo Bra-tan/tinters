@@ -1,0 +1,25 @@
+{
+    "name": "Joel Jackson",
+    "age": 69,
+    "address": {
+        "street": "Williams Drive",
+        "city": "Millerhaven",
+        "state": "Utah",
+        "zip": "94232"
+    },
+    "contact": {
+        "phone": "(877)926-9499",
+        "servicePhone": "800200384"
+    },
+    "birthday": "1956-29-05",
+    "ip": "132.123.69.171",
+    "foo": "bar",
+    "profile": {
+        "about": "Attention fall dinner ability number may hour. Sea debate seem toward agreement investment. Animal card receive bit effect modern.",
+        "bio": "Economic no hundred trial daughter. Smile send perhaps later recognize game. Yeah evening stock painting.\nIndividual interview job. She national later around control design during kind."
+    },
+    "currency": [
+        "UAH",
+        "Ukrainian hryvnia"
+    ]
+}
