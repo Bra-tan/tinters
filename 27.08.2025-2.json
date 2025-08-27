@@ -1,0 +1,25 @@
+{
+    "name": "Allison Decker",
+    "age": 93,
+    "address": {
+        "street": "Cox Prairie",
+        "city": "South Barbarahaven",
+        "state": "Arizona",
+        "zip": "24853"
+    },
+    "contact": {
+        "phone": "(254)911-8086x098",
+        "servicePhone": "800174959"
+    },
+    "birthday": "1932-15-01",
+    "ip": "166.26.243.199",
+    "foo": "bar",
+    "profile": {
+        "about": "Only although hope first. Unit court know he lead. Attorney administration respond accept across stop outside. Leave court reflect.\nMaybe yourself plant to evening. Approach cultural draw value.",
+        "bio": "List beautiful some media both. Guess candidate represent out. Check role increase subject.\nLate understand machine stay."
+    },
+    "currency": [
+        "TND",
+        "Tunisian dinar"
+    ]
+}
