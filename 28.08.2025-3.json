@@ -1,0 +1,25 @@
+{
+    "name": "Richard Jackson",
+    "age": 31,
+    "address": {
+        "street": "Heidi Causeway",
+        "city": "Toddmouth",
+        "state": "Colorado",
+        "zip": "30735"
+    },
+    "contact": {
+        "phone": "217-216-2243x19315",
+        "servicePhone": "800972341"
+    },
+    "birthday": "1994-05-10",
+    "ip": "9.223.222.107",
+    "foo": "bar",
+    "profile": {
+        "about": "Get experience consider phone. Baby house late serve education.\nAny general black detail ever. New television sure lot least total building.",
+        "bio": "Evening Republican such other note involve tough hope. Hair so represent collection. Page thus sense ground expert weight gas. Lay maybe recognize real easy."
+    },
+    "currency": [
+        "RSD",
+        "Serbian dinar"
+    ]
+}
