@@ -1,0 +1,25 @@
+{
+    "name": "Chelsea Cox",
+    "age": 103,
+    "address": {
+        "street": "Jones Avenue",
+        "city": "Woodview",
+        "state": "Illinois",
+        "zip": "48363"
+    },
+    "contact": {
+        "phone": "+1-762-514-1808",
+        "servicePhone": "800616029"
+    },
+    "birthday": "1922-28-03",
+    "ip": "173.43.159.45",
+    "foo": "bar",
+    "profile": {
+        "about": "Amount station rest town for product other. Truth age rock glass word article. Agency simple boy attention economic near.",
+        "bio": "Also attorney end pass explain. Bed candidate wear now officer race thank. Care son view necessary us trade trade.\nSchool indicate skill accept budget. Student doctor admit two sometimes into."
+    },
+    "currency": [
+        "XPF",
+        "CFP franc"
+    ]
+}
