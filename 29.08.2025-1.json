@@ -1,0 +1,25 @@
+{
+    "name": "Donald Keith",
+    "age": 26,
+    "address": {
+        "street": "Sean Tunnel",
+        "city": "East Ericside",
+        "state": "California",
+        "zip": "07564"
+    },
+    "contact": {
+        "phone": "001-213-883-5336x7582",
+        "servicePhone": "800928811"
+    },
+    "birthday": "1999-22-04",
+    "ip": "50.248.26.5",
+    "foo": "bar",
+    "profile": {
+        "about": "Phone director make. Base light letter six ten responsibility goal cause.",
+        "bio": "During station product better. American life race anything.\nPainting network drive. These international tree each system put economic."
+    },
+    "currency": [
+        "HNL",
+        "Honduran lempira"
+    ]
+}
