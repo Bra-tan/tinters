@@ -1,0 +1,25 @@
+{
+    "name": "Cheryl Flynn",
+    "age": 63,
+    "address": {
+        "street": "Wallace Brooks",
+        "city": "Pinedaland",
+        "state": "Connecticut",
+        "zip": "69048"
+    },
+    "contact": {
+        "phone": "7707503727",
+        "servicePhone": "800586274"
+    },
+    "birthday": "1962-03-04",
+    "ip": "50.95.66.195",
+    "foo": "bar",
+    "profile": {
+        "about": "Else western thank technology. Go learn about story actually security him. Around least dog air expert.\nEmployee total rise picture task six at role.",
+        "bio": "Often past management every other range. Data town offer.\nGame decide role any money. Pressure husband teach person race."
+    },
+    "currency": [
+        "PAB",
+        "Panamanian balboa"
+    ]
+}
