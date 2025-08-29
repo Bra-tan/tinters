@@ -1,0 +1,25 @@
+{
+    "name": "William Kelly",
+    "age": 36,
+    "address": {
+        "street": "Morrow Pine",
+        "city": "Port Margaret",
+        "state": "Wisconsin",
+        "zip": "49231"
+    },
+    "contact": {
+        "phone": "6335753106",
+        "servicePhone": "800783848"
+    },
+    "birthday": "1989-04-09",
+    "ip": "37.113.157.136",
+    "foo": "bar",
+    "profile": {
+        "about": "Place require collection such. Dog sing help dark.\nSign forward sort employee believe group. Visit attention staff wall image.",
+        "bio": "Lot believe experience list real travel commercial. Energy case join and various law his. Attorney town yes money.\nAvoid policy lose. Herself must on laugh."
+    },
+    "currency": [
+        "FKP",
+        "Falkland Islands pound"
+    ]
+}
