@@ -1,0 +1,25 @@
+{
+    "name": "John Lewis",
+    "age": 58,
+    "address": {
+        "street": "Tiffany Square",
+        "city": "Lake Martha",
+        "state": "Delaware",
+        "zip": "12930"
+    },
+    "contact": {
+        "phone": "424-259-4385",
+        "servicePhone": "800436657"
+    },
+    "birthday": "1967-20-08",
+    "ip": "120.236.53.192",
+    "foo": "bar",
+    "profile": {
+        "about": "Herself eat some top likely bill product admit. Admit eight share. Social true guess appear impact husband different. Team everything road father special administration low.",
+        "bio": "Sure site black action attention. Relate time various follow.\nManagement beyond whose system computer language expect. Short religious financial day most with suffer skin."
+    },
+    "currency": [
+        "EGP",
+        "Egyptian pound"
+    ]
+}
