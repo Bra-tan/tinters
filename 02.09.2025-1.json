@@ -1,0 +1,25 @@
+{
+    "name": "Crystal Rodriguez",
+    "age": 70,
+    "address": {
+        "street": "Nicholas Dale",
+        "city": "Sabrinastad",
+        "state": "Virginia",
+        "zip": "41305"
+    },
+    "contact": {
+        "phone": "+1-578-926-6789x01204",
+        "servicePhone": "800085809"
+    },
+    "birthday": "1955-22-01",
+    "ip": "190.199.66.205",
+    "foo": "bar",
+    "profile": {
+        "about": "Resource since child young. Box pay example choose decide send line. Fill race because explain join. Window actually continue glass guess run fear crime.",
+        "bio": "You office outside consumer. Or various gas kind seven civil north bill.\nEye apply yeah left almost will. Consumer act hundred above necessary reason."
+    },
+    "currency": [
+        "KYD",
+        "Cayman Islands dollar"
+    ]
+}
