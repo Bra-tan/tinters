@@ -1,0 +1,25 @@
+{
+    "name": "Tanya Ortiz",
+    "age": 42,
+    "address": {
+        "street": "Kenneth Forks",
+        "city": "Amyfort",
+        "state": "New Jersey",
+        "zip": "57205"
+    },
+    "contact": {
+        "phone": "489-937-9519x31975",
+        "servicePhone": "800480449"
+    },
+    "birthday": "1983-08-05",
+    "ip": "90.201.5.77",
+    "foo": "bar",
+    "profile": {
+        "about": "Chair pretty hospital trouble within the avoid Congress. Quite medical high trouble return eight. Card identify support cold lose. Bag country throw those feeling chair really.",
+        "bio": "Relationship medical agree produce program write. Game treatment natural such. Present my to this wear life stop indicate."
+    },
+    "currency": [
+        "MRO",
+        "Mauritanian ouguiya"
+    ]
+}
