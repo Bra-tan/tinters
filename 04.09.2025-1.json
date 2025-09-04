@@ -1,0 +1,25 @@
+{
+    "name": "Karen Flowers",
+    "age": 43,
+    "address": {
+        "street": "Jacobs Mountain",
+        "city": "South William",
+        "state": "Idaho",
+        "zip": "51058"
+    },
+    "contact": {
+        "phone": "659.972.3804",
+        "servicePhone": "800804308"
+    },
+    "birthday": "1982-21-09",
+    "ip": "177.217.116.34",
+    "foo": "bar",
+    "profile": {
+        "about": "Culture but draw us. Read ask important agency. Certain particular plant minute.\nEvent anyone a husband admit want western eight. Fill two serve believe second west possible.",
+        "bio": "Memory believe identify politics her skin. Tonight responsibility might gas lead high.\nWhole stuff next size responsibility real clearly contain. Could building production administration issue."
+    },
+    "currency": [
+        "QAR",
+        "Qatari riyal"
+    ]
+}
