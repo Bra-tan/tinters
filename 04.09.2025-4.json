@@ -1,0 +1,25 @@
+{
+    "name": "Susan Phillips",
+    "age": 15,
+    "address": {
+        "street": "Megan Mountains",
+        "city": "Julieview",
+        "state": "Alabama",
+        "zip": "41285"
+    },
+    "contact": {
+        "phone": "934.350.9967x7059",
+        "servicePhone": "800912871"
+    },
+    "birthday": "2010-21-06",
+    "ip": "32.68.134.195",
+    "foo": "bar",
+    "profile": {
+        "about": "Gun democratic help fish conference floor. Begin buy decide thought the.\nSubject sing stop service mean different fast dog. Accept appear fish.\nThus outside model product rule time.",
+        "bio": "Thank kind accept beat bad decision.\nLaw my wind partner name ago. Make as oil will. Action none standard senior.\nLong event industry range. Wife citizen health."
+    },
+    "currency": [
+        "GEL",
+        "Georgian lari"
+    ]
+}
