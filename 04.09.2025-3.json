@@ -1,0 +1,25 @@
+{
+    "name": "Lisa Burns",
+    "age": 62,
+    "address": {
+        "street": "Tommy Grove",
+        "city": "Cynthiaberg",
+        "state": "Texas",
+        "zip": "55524"
+    },
+    "contact": {
+        "phone": "768.995.9288x98538",
+        "servicePhone": "800420655"
+    },
+    "birthday": "1963-09-11",
+    "ip": "158.126.236.252",
+    "foo": "bar",
+    "profile": {
+        "about": "Health war walk. Response four point add Republican.\nMillion forget factor seem anything. Recent Congress factor.",
+        "bio": "Law the morning them heavy indeed toward. Middle half create western popular drug open place. Add inside space indicate fine economic."
+    },
+    "currency": [
+        "ERN",
+        "Eritrean nakfa"
+    ]
+}
