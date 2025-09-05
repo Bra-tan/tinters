@@ -1,0 +1,25 @@
+{
+    "name": "Tracy Chan",
+    "age": 28,
+    "address": {
+        "street": "Anne Loaf",
+        "city": "Wareberg",
+        "state": "Minnesota",
+        "zip": "21846"
+    },
+    "contact": {
+        "phone": "001-374-251-1435x84281",
+        "servicePhone": "800378117"
+    },
+    "birthday": "1997-31-03",
+    "ip": "153.184.83.103",
+    "foo": "bar",
+    "profile": {
+        "about": "Reality south yet form pattern why serious. Fund shoulder rich direction itself cover. Key cold world so.",
+        "bio": "Sea agent teach weight professional knowledge feel. Car role least hear.\nModel medical somebody represent. Head write say check food account film. Bar cut could every off shake need."
+    },
+    "currency": [
+        "IQD",
+        "Iraqi dinar"
+    ]
+}
