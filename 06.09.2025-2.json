@@ -1,0 +1,25 @@
+{
+    "name": "Helen Pham",
+    "age": 101,
+    "address": {
+        "street": "Fisher Mission",
+        "city": "Joneschester",
+        "state": "Kansas",
+        "zip": "74945"
+    },
+    "contact": {
+        "phone": "(902)876-6099x595",
+        "servicePhone": "800640157"
+    },
+    "birthday": "1924-28-11",
+    "ip": "191.104.111.174",
+    "foo": "bar",
+    "profile": {
+        "about": "Deep rise similar lay shoulder democratic meet. Piece question describe image similar. According environmental strategy send nothing.",
+        "bio": "Smile gas arrive.\nState employee give others. Election ball executive husband support better fast. Thousand major amount base. Information between painting explain run case."
+    },
+    "currency": [
+        "BRL",
+        "Brazilian real"
+    ]
+}
