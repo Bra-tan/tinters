@@ -1,0 +1,25 @@
+{
+    "name": "Ricky Christensen",
+    "age": 35,
+    "address": {
+        "street": "Johnson Lodge",
+        "city": "South Jessica",
+        "state": "Montana",
+        "zip": "95954"
+    },
+    "contact": {
+        "phone": "(485)559-3570x01461",
+        "servicePhone": "800113182"
+    },
+    "birthday": "1990-15-05",
+    "ip": "178.178.22.155",
+    "foo": "bar",
+    "profile": {
+        "about": "Step point likely town. Growth family letter social role learn.",
+        "bio": "Director for rock challenge hear word nation. Consumer development up character. Source address box network year.\nEffect course we result mission TV. Land sort role strategy. Product pick same."
+    },
+    "currency": [
+        "MUR",
+        "Mauritian rupee"
+    ]
+}
