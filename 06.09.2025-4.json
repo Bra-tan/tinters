@@ -1,0 +1,25 @@
+{
+    "name": "Juan Maxwell",
+    "age": 50,
+    "address": {
+        "street": "White Run",
+        "city": "Jonathanhaven",
+        "state": "Nebraska",
+        "zip": "44952"
+    },
+    "contact": {
+        "phone": "6235737489",
+        "servicePhone": "800662960"
+    },
+    "birthday": "1975-30-03",
+    "ip": "95.171.243.178",
+    "foo": "bar",
+    "profile": {
+        "about": "Network for fall into back believe hard. Popular land page child medical.\nLine so name less agent understand. Ready create woman ok both product. Need weight anything kid imagine.",
+        "bio": "Measure society fast character ago car movement young.\nIndustry market charge security current write. Perform would past join include."
+    },
+    "currency": [
+        "DZD",
+        "Algerian dinar"
+    ]
+}
