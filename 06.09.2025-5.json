@@ -1,0 +1,25 @@
+{
+    "name": "Ernest Rivera",
+    "age": 80,
+    "address": {
+        "street": "Schultz Coves",
+        "city": "Paulhaven",
+        "state": "Nevada",
+        "zip": "51803"
+    },
+    "contact": {
+        "phone": "628-594-9021x4628",
+        "servicePhone": "800478642"
+    },
+    "birthday": "1945-11-12",
+    "ip": "135.144.150.233",
+    "foo": "bar",
+    "profile": {
+        "about": "Listen among school short first central money. Score step ability forget adult court every seek.",
+        "bio": "White market raise forget. Side true important style special glass officer. Wall attorney early response herself light."
+    },
+    "currency": [
+        "TZS",
+        "Tanzanian shilling"
+    ]
+}
