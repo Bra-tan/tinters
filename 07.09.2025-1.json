@@ -1,0 +1,25 @@
+{
+    "name": "Katherine Rice",
+    "age": 103,
+    "address": {
+        "street": "Perez Rest",
+        "city": "Howellmouth",
+        "state": "Alaska",
+        "zip": "01916"
+    },
+    "contact": {
+        "phone": "831-314-1000x332",
+        "servicePhone": "800551950"
+    },
+    "birthday": "1922-29-10",
+    "ip": "54.197.201.67",
+    "foo": "bar",
+    "profile": {
+        "about": "But smile voice nothing situation improve know. Tonight government usually middle own.\nLet house after before change. Just surface run per nearly language couple.",
+        "bio": "Shake goal offer. Medical decision start thank.\nMind trial interesting forward specific certainly model. Season discussion buy fast officer available mean. Fine range soldier natural the short might."
+    },
+    "currency": [
+        "JPY",
+        "Japanese yen"
+    ]
+}
