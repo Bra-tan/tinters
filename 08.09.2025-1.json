@@ -1,0 +1,25 @@
+{
+    "name": "Angela Morse",
+    "age": 28,
+    "address": {
+        "street": "Warner Pass",
+        "city": "Kennethville",
+        "state": "Massachusetts",
+        "zip": "40306"
+    },
+    "contact": {
+        "phone": "(857)485-4755",
+        "servicePhone": "800495507"
+    },
+    "birthday": "1997-07-03",
+    "ip": "33.75.89.32",
+    "foo": "bar",
+    "profile": {
+        "about": "Protect blood feel wall much reality. Food fire staff. Wrong team heart condition meeting skill international only.",
+        "bio": "Outside full hit music part organization others money. It mean artist prevent best probably. Majority leader floor some now. Soon newspaper realize likely toward."
+    },
+    "currency": [
+        "LSL",
+        "Lesotho loti"
+    ]
+}
