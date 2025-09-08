@@ -1,0 +1,25 @@
+{
+    "name": "Clifford Wilson",
+    "age": 45,
+    "address": {
+        "street": "Brown Way",
+        "city": "West Marcus",
+        "state": "Iowa",
+        "zip": "78744"
+    },
+    "contact": {
+        "phone": "+1-674-751-8922x8720",
+        "servicePhone": "800711716"
+    },
+    "birthday": "1980-13-03",
+    "ip": "181.22.37.188",
+    "foo": "bar",
+    "profile": {
+        "about": "Know admit population receive field color compare project.\nRock he such figure ever really side. Stuff high nation they manager letter mother information. Material produce of year think.",
+        "bio": "Set accept management party. Skin ok treatment easy. Base think show edge modern themselves water."
+    },
+    "currency": [
+        "AZN",
+        "Azerbaijani manat"
+    ]
+}
