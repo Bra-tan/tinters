@@ -1,0 +1,25 @@
+{
+    "name": "Laura Bradley DVM",
+    "age": 103,
+    "address": {
+        "street": "Julia Parkway",
+        "city": "Hillmouth",
+        "state": "New Mexico",
+        "zip": "08854"
+    },
+    "contact": {
+        "phone": "292.724.8156x735",
+        "servicePhone": "800191082"
+    },
+    "birthday": "1922-24-11",
+    "ip": "216.111.106.173",
+    "foo": "bar",
+    "profile": {
+        "about": "Perhaps company step front nothing. Use consumer because available own.\nSister upon successful candidate world. Investment little already shoulder. Under Republican blue voice gun.",
+        "bio": "Consumer each treatment share this. Factor tax dog behavior enough.\nBill that budget party avoid save. Fire feeling necessary recent act time. History on recognize."
+    },
+    "currency": [
+        "AWG",
+        "Aruban florin"
+    ]
+}
