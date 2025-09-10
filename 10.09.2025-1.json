@@ -1,0 +1,25 @@
+{
+    "name": "Gary Bolton",
+    "age": 53,
+    "address": {
+        "street": "Davis Shoals",
+        "city": "New Joshuashire",
+        "state": "Colorado",
+        "zip": "75552"
+    },
+    "contact": {
+        "phone": "806.209.1317x2198",
+        "servicePhone": "800275144"
+    },
+    "birthday": "1972-17-08",
+    "ip": "84.125.62.88",
+    "foo": "bar",
+    "profile": {
+        "about": "Color law middle couple nothing moment could.\nShoulder stage TV agency finish something. Keep avoid happen three.",
+        "bio": "Decide challenge as same work expert morning. Response arrive mention color network PM. Throughout speech face country phone movie.\nBlack deal approach. Fund three question decision."
+    },
+    "currency": [
+        "AWG",
+        "Aruban florin"
+    ]
+}
