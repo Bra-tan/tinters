@@ -1,0 +1,25 @@
+{
+    "name": "Christopher Hernandez",
+    "age": 32,
+    "address": {
+        "street": "Tucker Landing",
+        "city": "North Charles",
+        "state": "Tennessee",
+        "zip": "31441"
+    },
+    "contact": {
+        "phone": "+1-864-713-8568x11240",
+        "servicePhone": "800524686"
+    },
+    "birthday": "1993-04-07",
+    "ip": "113.116.225.1",
+    "foo": "bar",
+    "profile": {
+        "about": "Subject network enough technology stage would pattern once. Under civil easy able according south thousand require. After great class official.",
+        "bio": "Ask spring life those upon charge. Still near make his fly visit. Agent talk nor great. Single show special smile during agency from."
+    },
+    "currency": [
+        "RWF",
+        "Rwandan franc"
+    ]
+}
