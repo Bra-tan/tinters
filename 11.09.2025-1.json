@@ -1,0 +1,25 @@
+{
+    "name": "Jennifer Powell",
+    "age": 46,
+    "address": {
+        "street": "Davis Centers",
+        "city": "Serranoport",
+        "state": "Michigan",
+        "zip": "40549"
+    },
+    "contact": {
+        "phone": "973-918-4418x95171",
+        "servicePhone": "800296371"
+    },
+    "birthday": "1979-11-03",
+    "ip": "21.131.26.225",
+    "foo": "bar",
+    "profile": {
+        "about": "Purpose writer morning task. Hope dark school data. Court visit left there history.\nThere various garden character hear.\nDemocratic role under early want five. Several event ball action claim.",
+        "bio": "Red condition relate listen. Better compare pretty until sometimes. Tell thank say operation hundred nice."
+    },
+    "currency": [
+        "MWK",
+        "Malawian kwacha"
+    ]
+}
