@@ -1,0 +1,25 @@
+{
+    "name": "Terry Martin",
+    "age": 92,
+    "address": {
+        "street": "Reyes Keys",
+        "city": "Wilsonland",
+        "state": "Utah",
+        "zip": "16381"
+    },
+    "contact": {
+        "phone": "2429427326",
+        "servicePhone": "800271108"
+    },
+    "birthday": "1933-12-10",
+    "ip": "46.27.185.208",
+    "foo": "bar",
+    "profile": {
+        "about": "Throughout simply wish break parent anyone eight. State performance tough light family their. War television degree especially page.",
+        "bio": "Must amount American board. Price family side agree community current around."
+    },
+    "currency": [
+        "PGK",
+        "Papua New Guinean kina"
+    ]
+}
