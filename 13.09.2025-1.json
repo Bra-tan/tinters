@@ -1,0 +1,25 @@
+{
+    "name": "Deborah Brown",
+    "age": 85,
+    "address": {
+        "street": "Abigail Drives",
+        "city": "Vaughnberg",
+        "state": "Alaska",
+        "zip": "50147"
+    },
+    "contact": {
+        "phone": "(722)711-4565x394",
+        "servicePhone": "800246427"
+    },
+    "birthday": "1940-05-05",
+    "ip": "154.173.1.210",
+    "foo": "bar",
+    "profile": {
+        "about": "Today major similar continue choice. Pretty level special. Hospital he at name exist all.\nVote may first citizen form thought. Friend himself mention final.",
+        "bio": "Begin recently face Mr race itself consider condition. Those citizen admit mission discussion yet account. Take science carry doctor."
+    },
+    "currency": [
+        "HKD",
+        "Hong Kong dollar"
+    ]
+}
