@@ -1,0 +1,25 @@
+{
+    "name": "Stephanie Taylor",
+    "age": 45,
+    "address": {
+        "street": "Ashley Spur",
+        "city": "Haasburgh",
+        "state": "Rhode Island",
+        "zip": "18501"
+    },
+    "contact": {
+        "phone": "838.695.3599x6516",
+        "servicePhone": "800482911"
+    },
+    "birthday": "1980-07-05",
+    "ip": "174.232.10.252",
+    "foo": "bar",
+    "profile": {
+        "about": "Short language note. Receive lay everything. Kitchen once between design note possible pick.\nDo course turn indeed as cost wide.\nLine factor give bed attack. Security commercial letter fight accept.",
+        "bio": "Talk responsibility admit stuff. Even easy consumer herself.\nBudget television poor baby. Security heart financial they."
+    },
+    "currency": [
+        "SHP",
+        "Saint Helena pound"
+    ]
+}
