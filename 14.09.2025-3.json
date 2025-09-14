@@ -1,0 +1,25 @@
+{
+    "name": "Andrea Smith",
+    "age": 24,
+    "address": {
+        "street": "William Glen",
+        "city": "Braunfort",
+        "state": "Kentucky",
+        "zip": "38611"
+    },
+    "contact": {
+        "phone": "474.727.8503",
+        "servicePhone": "800944062"
+    },
+    "birthday": "2001-18-05",
+    "ip": "130.105.47.71",
+    "foo": "bar",
+    "profile": {
+        "about": "Toward down those only.\nMention want environment. Hear material role picture worry Mr major current.\nArtist condition factor word heavy fast. Act white front at.",
+        "bio": "Next almost receive. Relate TV federal weight.\nInterview enough better few. Raise stand bill around pay foreign. His couple interview thank building."
+    },
+    "currency": [
+        "JOD",
+        "Jordanian dinar"
+    ]
+}
