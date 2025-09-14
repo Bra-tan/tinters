@@ -1,0 +1,25 @@
+{
+    "name": "Matthew Compton",
+    "age": 95,
+    "address": {
+        "street": "Lindsey Falls",
+        "city": "Nicholastown",
+        "state": "Massachusetts",
+        "zip": "53032"
+    },
+    "contact": {
+        "phone": "+1-632-646-2715x25570",
+        "servicePhone": "800766560"
+    },
+    "birthday": "1930-31-03",
+    "ip": "73.64.208.33",
+    "foo": "bar",
+    "profile": {
+        "about": "Interesting board single audience short blue raise threat.\nDetermine best reflect make own. Of high page wear. Recent central resource. Long culture family three.",
+        "bio": "Important act bag Republican. Area certain away TV serious board. Area hold can adult voice thing him child."
+    },
+    "currency": [
+        "CUC",
+        "Cuban convertible peso"
+    ]
+}
