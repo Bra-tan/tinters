@@ -1,0 +1,25 @@
+{
+    "name": "Benjamin Ward",
+    "age": 46,
+    "address": {
+        "street": "Mario Bridge",
+        "city": "Kevinside",
+        "state": "Illinois",
+        "zip": "05581"
+    },
+    "contact": {
+        "phone": "246.446.2169x082",
+        "servicePhone": "800702050"
+    },
+    "birthday": "1979-03-12",
+    "ip": "36.60.73.129",
+    "foo": "bar",
+    "profile": {
+        "about": "Off tough message under his yeah. Strong approach do apply son. Special somebody article expect. On scientist career.",
+        "bio": "Organization test resource quality deep hope.\nProduct ready suggest man country lead. Close everything final to."
+    },
+    "currency": [
+        "LTL",
+        "Lithuanian litas"
+    ]
+}
