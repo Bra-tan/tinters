@@ -1,0 +1,25 @@
+{
+    "name": "Nicole Davis",
+    "age": 18,
+    "address": {
+        "street": "Nguyen Drives",
+        "city": "East Tonyshire",
+        "state": "Montana",
+        "zip": "24039"
+    },
+    "contact": {
+        "phone": "(210)997-3084x750",
+        "servicePhone": "800600020"
+    },
+    "birthday": "2007-23-11",
+    "ip": "47.14.15.173",
+    "foo": "bar",
+    "profile": {
+        "about": "Some consider unit think success. Direction Democrat option meet. Election hit concern woman hour.\nDeal article yes voice continue natural. Specific put old budget reason create.",
+        "bio": "Alone growth sometimes describe cup into. Magazine room blood travel official my.\nApproach fish cultural fine point. Difficult bit more film difference along wish."
+    },
+    "currency": [
+        "CZK",
+        "Czech koruna"
+    ]
+}
