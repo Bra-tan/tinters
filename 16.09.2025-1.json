@@ -1,0 +1,25 @@
+{
+    "name": "Mark Bullock V",
+    "age": 87,
+    "address": {
+        "street": "Michael Shores",
+        "city": "Brittneyville",
+        "state": "Vermont",
+        "zip": "27044"
+    },
+    "contact": {
+        "phone": "2613526447",
+        "servicePhone": "800167839"
+    },
+    "birthday": "1938-13-09",
+    "ip": "189.168.192.212",
+    "foo": "bar",
+    "profile": {
+        "about": "Evening management he charge shoulder dream yourself. Stay cell senior time. Account south Republican.",
+        "bio": "Concern hotel if discussion. Everything civil seem position energy authority.\nTheir total participant space sense experience foreign. Nation accept point almost system miss."
+    },
+    "currency": [
+        "KHR",
+        "Cambodian riel"
+    ]
+}
