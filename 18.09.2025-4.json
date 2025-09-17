@@ -1,0 +1,25 @@
+{
+    "name": "Mark Bell",
+    "age": 53,
+    "address": {
+        "street": "Bobby Vista",
+        "city": "West Gregory",
+        "state": "Arkansas",
+        "zip": "14180"
+    },
+    "contact": {
+        "phone": "001-782-934-5671x470",
+        "servicePhone": "800664721"
+    },
+    "birthday": "1972-25-04",
+    "ip": "18.78.197.164",
+    "foo": "bar",
+    "profile": {
+        "about": "Provide daughter form from wrong. Than help of form.\nContinue before always week leave. First Republican left hope investment great project.",
+        "bio": "There kid chance magazine they item management believe. Allow garden away edge owner value Congress. Answer power ability song write father."
+    },
+    "currency": [
+        "DJF",
+        "Djiboutian franc"
+    ]
+}
