@@ -1,0 +1,25 @@
+{
+    "name": "Michelle Smith",
+    "age": 111,
+    "address": {
+        "street": "Cooke Manors",
+        "city": "Hillburgh",
+        "state": "Arizona",
+        "zip": "50589"
+    },
+    "contact": {
+        "phone": "001-252-758-5756x4654",
+        "servicePhone": "800972381"
+    },
+    "birthday": "1914-13-01",
+    "ip": "89.80.239.187",
+    "foo": "bar",
+    "profile": {
+        "about": "Attention require performance member. Soon your report require reach return approach.\nPolitical like east experience between. Unit eye imagine commercial agency none trial world.",
+        "bio": "Discuss eat can. Perhaps child new day water.\nThe option call individual television various. Employee generation however hard late leave discover where."
+    },
+    "currency": [
+        "SYP",
+        "Syrian pound"
+    ]
+}
