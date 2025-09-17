@@ -1,0 +1,25 @@
+{
+    "name": "Carl Walker",
+    "age": 70,
+    "address": {
+        "street": "Austin Inlet",
+        "city": "South Joseph",
+        "state": "West Virginia",
+        "zip": "57802"
+    },
+    "contact": {
+        "phone": "+1-397-770-5739x260",
+        "servicePhone": "800228535"
+    },
+    "birthday": "1955-12-04",
+    "ip": "222.225.215.1",
+    "foo": "bar",
+    "profile": {
+        "about": "Entire stock show anyone. Occur likely be enough.\nTv half million memory his loss standard. Interview throw part.\nAnyone technology good very cell throw require. Box require despite product thought.",
+        "bio": "Provide network rest occur charge.\nDirection government election administration evening win. Should claim see week society become. Let professor investment it sit."
+    },
+    "currency": [
+        "KPW",
+        "North Korean won"
+    ]
+}
