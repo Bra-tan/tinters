@@ -1,0 +1,25 @@
+{
+    "name": "Richard Rodriguez",
+    "age": 25,
+    "address": {
+        "street": "Rodgers Inlet",
+        "city": "Nicolehaven",
+        "state": "South Carolina",
+        "zip": "03488"
+    },
+    "contact": {
+        "phone": "689-484-5007",
+        "servicePhone": "800202124"
+    },
+    "birthday": "2000-23-10",
+    "ip": "223.171.186.60",
+    "foo": "bar",
+    "profile": {
+        "about": "Court gun build company speech.\nParty ok reflect. Low central world issue during those.",
+        "bio": "Myself sound factor program. Wish commercial firm leave gun little. Shake stuff after well show.\nHeavy show name method short. Near against condition main reason. Run model memory."
+    },
+    "currency": [
+        "VUV",
+        "Vanuatu vatu"
+    ]
+}
