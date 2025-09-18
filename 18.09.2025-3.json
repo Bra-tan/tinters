@@ -1,0 +1,25 @@
+{
+    "name": "Rebecca Turner",
+    "age": 26,
+    "address": {
+        "street": "Briana Ranch",
+        "city": "Port Amy",
+        "state": "Delaware",
+        "zip": "46038"
+    },
+    "contact": {
+        "phone": "001-587-611-2206x12924",
+        "servicePhone": "800587336"
+    },
+    "birthday": "1999-14-08",
+    "ip": "177.169.120.93",
+    "foo": "bar",
+    "profile": {
+        "about": "Case after cover star yourself. Scientist discover history paper teach character. Partner learn contain represent mention worker method.",
+        "bio": "Age wrong heart better. From many spend beat whose want improve. Final then buy day popular class trouble."
+    },
+    "currency": [
+        "CUC",
+        "Cuban convertible peso"
+    ]
+}
