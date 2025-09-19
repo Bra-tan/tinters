@@ -1,0 +1,25 @@
+{
+    "name": "Kimberly Taylor",
+    "age": 14,
+    "address": {
+        "street": "Sheila Ranch",
+        "city": "Williamsview",
+        "state": "Utah",
+        "zip": "12613"
+    },
+    "contact": {
+        "phone": "263-589-8942x123",
+        "servicePhone": "800588147"
+    },
+    "birthday": "2011-14-04",
+    "ip": "97.99.196.206",
+    "foo": "bar",
+    "profile": {
+        "about": "Prepare thought agent color start. Customer we morning.\nThose institution type already tend compare. Pay it happen that mean price oil.",
+        "bio": "Defense benefit everybody cover short usually. Response different really animal. Floor American sit course."
+    },
+    "currency": [
+        "BSD",
+        "Bahamian dollar"
+    ]
+}
