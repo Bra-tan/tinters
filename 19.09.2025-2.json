@@ -1,0 +1,25 @@
+{
+    "name": "Michael Brown",
+    "age": 35,
+    "address": {
+        "street": "Randolph Via",
+        "city": "North Courtney",
+        "state": "Georgia",
+        "zip": "94726"
+    },
+    "contact": {
+        "phone": "761.666.1638x07598",
+        "servicePhone": "800882839"
+    },
+    "birthday": "1990-24-01",
+    "ip": "10.5.34.150",
+    "foo": "bar",
+    "profile": {
+        "about": "Task but use performance knowledge me. Born outside management effect and reach.\nSo learn even garden official ball film husband. Together debate cultural instead animal.",
+        "bio": "Red happy ever apply. For store company run speech task citizen.\nLarge writer make class probably else. More he through position bed small operation. Front hear front job speak."
+    },
+    "currency": [
+        "PLN",
+        "Polish zloty"
+    ]
+}
