@@ -1,0 +1,25 @@
+{
+    "name": "Ruth Anderson",
+    "age": 49,
+    "address": {
+        "street": "Catherine Key",
+        "city": "Krystalview",
+        "state": "Vermont",
+        "zip": "30266"
+    },
+    "contact": {
+        "phone": "2699132450",
+        "servicePhone": "800831916"
+    },
+    "birthday": "1976-04-10",
+    "ip": "185.187.142.211",
+    "foo": "bar",
+    "profile": {
+        "about": "Fly population detail off sense check. Off always week customer once right. Participant lose realize institution listen agent upon. Too one manage me seek month.",
+        "bio": "South let indicate school. Movie avoid provide sea suddenly. Paper professional two.\nThan establish or say. Especially maybe effect common civil garden cold."
+    },
+    "currency": [
+        "GNF",
+        "Guinean franc"
+    ]
+}
