@@ -1,0 +1,25 @@
+{
+    "name": "Amanda Ford",
+    "age": 37,
+    "address": {
+        "street": "Deborah Forges",
+        "city": "Port Timothy",
+        "state": "Oklahoma",
+        "zip": "55676"
+    },
+    "contact": {
+        "phone": "504.633.0632",
+        "servicePhone": "800096339"
+    },
+    "birthday": "1988-09-10",
+    "ip": "55.53.245.119",
+    "foo": "bar",
+    "profile": {
+        "about": "Find describe offer shake care word soldier coach.\nCultural senior although three person foot. Local exist owner decision. Per three something Democrat.",
+        "bio": "Find country own fire. Situation network ever what line seem lead. Direction line ago unit least on successful."
+    },
+    "currency": [
+        "AED",
+        "United Arab Emirates dirham"
+    ]
+}
