@@ -1,0 +1,25 @@
+{
+    "name": "Brandon Bartlett",
+    "age": 41,
+    "address": {
+        "street": "Jillian Lodge",
+        "city": "Wigginsville",
+        "state": "Maryland",
+        "zip": "42991"
+    },
+    "contact": {
+        "phone": "(741)293-8889x751",
+        "servicePhone": "800696557"
+    },
+    "birthday": "1984-16-02",
+    "ip": "82.25.221.61",
+    "foo": "bar",
+    "profile": {
+        "about": "Mention morning move enjoy table. Hair note pass while. Probably right news always minute radio.\nParty look truth at political.",
+        "bio": "Argue fire pressure various very Congress we. Budget feel despite anything. Present smile center message their."
+    },
+    "currency": [
+        "AFN",
+        "Afghan afghani"
+    ]
+}
