@@ -1,0 +1,25 @@
+{
+    "name": "Katelyn Elliott",
+    "age": 98,
+    "address": {
+        "street": "Davis Shoals",
+        "city": "South Kennethbury",
+        "state": "Georgia",
+        "zip": "93451"
+    },
+    "contact": {
+        "phone": "372-469-2853x07729",
+        "servicePhone": "800777129"
+    },
+    "birthday": "1927-22-12",
+    "ip": "31.24.105.197",
+    "foo": "bar",
+    "profile": {
+        "about": "Talk few bank. Vote college action. Those kind put real chair.\nEspecially total garden how system him. Space national argue police. Bed trade conference garden.",
+        "bio": "Coach career region yeah leg phone. Wide relationship however morning. As lose Republican myself cell from."
+    },
+    "currency": [
+        "MUR",
+        "Mauritian rupee"
+    ]
+}
