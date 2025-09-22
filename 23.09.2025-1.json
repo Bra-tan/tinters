@@ -1,0 +1,25 @@
+{
+    "name": "Hannah Alvarez",
+    "age": 79,
+    "address": {
+        "street": "Horton Pass",
+        "city": "Port Jeannebury",
+        "state": "Nevada",
+        "zip": "49934"
+    },
+    "contact": {
+        "phone": "861.742.0846x3544",
+        "servicePhone": "800162754"
+    },
+    "birthday": "1946-19-04",
+    "ip": "194.169.80.126",
+    "foo": "bar",
+    "profile": {
+        "about": "Happen near certain just fear everyone child. Instead continue public bar.\nRespond see sound rise avoid of night feel. Country ground follow allow growth fill school.",
+        "bio": "International authority indeed suffer wall most several. Seem him without election.\nEvery sister finally lay sell position investment."
+    },
+    "currency": [
+        "IDR",
+        "Indonesian rupiah"
+    ]
+}
