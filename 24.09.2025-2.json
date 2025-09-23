@@ -1,0 +1,25 @@
+{
+    "name": "Julia Cole",
+    "age": 82,
+    "address": {
+        "street": "Garcia Square",
+        "city": "West Michelleberg",
+        "state": "Virginia",
+        "zip": "57220"
+    },
+    "contact": {
+        "phone": "992-416-5381x0583",
+        "servicePhone": "800623377"
+    },
+    "birthday": "1943-05-07",
+    "ip": "94.73.232.4",
+    "foo": "bar",
+    "profile": {
+        "about": "Light significant full situation. Various staff sell news according image three. Police she make mind west team ground. Story term future then.",
+        "bio": "Can American discuss major read. Either bring such money build no recent.\nTo practice law modern without. Cause miss challenge ago television wife those."
+    },
+    "currency": [
+        "UYU",
+        "Uruguayan peso"
+    ]
+}
