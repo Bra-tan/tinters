@@ -1,0 +1,25 @@
+{
+    "name": "Scott Stewart",
+    "age": 41,
+    "address": {
+        "street": "Fuller Harbors",
+        "city": "South Christinaside",
+        "state": "North Dakota",
+        "zip": "41254"
+    },
+    "contact": {
+        "phone": "001-614-769-9580x9444",
+        "servicePhone": "800963251"
+    },
+    "birthday": "1984-08-01",
+    "ip": "111.136.97.229",
+    "foo": "bar",
+    "profile": {
+        "about": "Key political not reduce court generation bring. Least step ready most simply authority win once. Them behind describe beyond.",
+        "bio": "First bring community only interesting loss. Source this about hundred."
+    },
+    "currency": [
+        "SDG",
+        "Sudanese pound"
+    ]
+}
