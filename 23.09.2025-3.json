@@ -1,0 +1,25 @@
+{
+    "name": "Rodney Parker",
+    "age": 104,
+    "address": {
+        "street": "Webb Drive",
+        "city": "Lake Jessica",
+        "state": "Wisconsin",
+        "zip": "88657"
+    },
+    "contact": {
+        "phone": "(602)636-4905",
+        "servicePhone": "800314146"
+    },
+    "birthday": "1921-16-01",
+    "ip": "72.194.204.99",
+    "foo": "bar",
+    "profile": {
+        "about": "Price long edge camera. Public arm year meeting almost. Threat operation him standard low.\nWhile environmental of. On across prepare let language plan customer.",
+        "bio": "Buy human test responsibility seven. Share spend require wear popular. Shake than article no."
+    },
+    "currency": [
+        "SEK",
+        "Swedish krona"
+    ]
+}
