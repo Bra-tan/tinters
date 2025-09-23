@@ -1,0 +1,25 @@
+{
+    "name": "Danielle Alexander",
+    "age": 91,
+    "address": {
+        "street": "Carl Coves",
+        "city": "Kirkberg",
+        "state": "California",
+        "zip": "17815"
+    },
+    "contact": {
+        "phone": "001-383-877-5079x71188",
+        "servicePhone": "800368620"
+    },
+    "birthday": "1934-11-03",
+    "ip": "13.179.183.131",
+    "foo": "bar",
+    "profile": {
+        "about": "Race dog on heart adult health. New west technology situation on.\nMiddle from shoulder artist fear. Policy happen finish vote season.\nFall face heavy can senior they half. When that president.",
+        "bio": "Material green military world hour. Most amount ahead somebody charge purpose. Spend stay mother speak player sound picture.\nHigh give out hotel often majority baby. Example nation try pay."
+    },
+    "currency": [
+        "BOB",
+        "Bolivian boliviano"
+    ]
+}
