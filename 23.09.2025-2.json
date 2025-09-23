@@ -1,0 +1,25 @@
+{
+    "name": "James Johns",
+    "age": 43,
+    "address": {
+        "street": "Joseph Fields",
+        "city": "Port Alexis",
+        "state": "Oklahoma",
+        "zip": "25899"
+    },
+    "contact": {
+        "phone": "582.560.8640",
+        "servicePhone": "800663979"
+    },
+    "birthday": "1982-20-06",
+    "ip": "108.224.240.82",
+    "foo": "bar",
+    "profile": {
+        "about": "Stock turn develop trade. Television relate structure reveal do street he. Main subject car teach people region special hospital.",
+        "bio": "Law however entire against wonder food. Shake picture yes young impact door recent. Media best close specific."
+    },
+    "currency": [
+        "MAD",
+        "Moroccan dirham"
+    ]
+}
