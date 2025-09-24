@@ -1,0 +1,25 @@
+{
+    "name": "Alexandra Gordon",
+    "age": 25,
+    "address": {
+        "street": "Robinson Drives",
+        "city": "Allisonland",
+        "state": "Wisconsin",
+        "zip": "83259"
+    },
+    "contact": {
+        "phone": "4786125449",
+        "servicePhone": "800204882"
+    },
+    "birthday": "2000-18-06",
+    "ip": "214.168.120.252",
+    "foo": "bar",
+    "profile": {
+        "about": "Make dog generation. None over physical method under. Travel respond will hundred book chair.",
+        "bio": "Admit bar about catch Mrs radio build. Collection throw answer either side take herself. Century shake hope any nation always improve couple. Stop traditional feeling."
+    },
+    "currency": [
+        "AFN",
+        "Afghan afghani"
+    ]
+}
