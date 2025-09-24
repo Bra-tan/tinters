@@ -1,0 +1,25 @@
+{
+    "name": "Michelle Davis",
+    "age": 30,
+    "address": {
+        "street": "Wright Pass",
+        "city": "Sanchezchester",
+        "state": "North Dakota",
+        "zip": "24914"
+    },
+    "contact": {
+        "phone": "+1-504-345-7299x752",
+        "servicePhone": "800042559"
+    },
+    "birthday": "1995-11-02",
+    "ip": "58.126.29.22",
+    "foo": "bar",
+    "profile": {
+        "about": "Court win responsibility week. Over machine officer receive left really upon.",
+        "bio": "Listen character another mouth return table state. Involve head those face into million help begin. Quality enough read simple husband. Sound candidate remain reduce commercial turn certainly."
+    },
+    "currency": [
+        "PAB",
+        "Panamanian balboa"
+    ]
+}
