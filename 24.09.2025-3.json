@@ -1,0 +1,25 @@
+{
+    "name": "Andrew Keith",
+    "age": 97,
+    "address": {
+        "street": "Mcdaniel Street",
+        "city": "Lake Codytown",
+        "state": "Idaho",
+        "zip": "78482"
+    },
+    "contact": {
+        "phone": "001-773-648-1675x3983",
+        "servicePhone": "800278780"
+    },
+    "birthday": "1928-29-08",
+    "ip": "154.248.238.70",
+    "foo": "bar",
+    "profile": {
+        "about": "Wide get only cause by quite. Court pressure various treat friend building family pick.\nFrom behavior card avoid reflect fund avoid. Crime apply air figure. Year chance rate stage election down give.",
+        "bio": "Page scene onto foreign star.\nCommon machine firm face our school. Discussion hit plant consider technology.\nWest resource miss color describe need article. Debate short drop relate other fund."
+    },
+    "currency": [
+        "KMF",
+        "Comorian franc"
+    ]
+}
