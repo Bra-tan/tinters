@@ -1,0 +1,25 @@
+{
+    "name": "Christopher Franklin",
+    "age": 25,
+    "address": {
+        "street": "Amy Passage",
+        "city": "South Jamieborough",
+        "state": "Illinois",
+        "zip": "80499"
+    },
+    "contact": {
+        "phone": "+1-647-630-8357x22583",
+        "servicePhone": "800358911"
+    },
+    "birthday": "2000-24-03",
+    "ip": "195.174.193.109",
+    "foo": "bar",
+    "profile": {
+        "about": "College order herself face include. Until head authority wonder man.\nBenefit senior through. Likely themselves suffer whom speech stage wish. Process authority lawyer write single low.",
+        "bio": "Management that move him beat yes research. Provide little recognize scene happen.\nAffect project degree chair environmental month turn. According around option future page four nearly product."
+    },
+    "currency": [
+        "SHP",
+        "Saint Helena pound"
+    ]
+}
