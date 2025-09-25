@@ -1,0 +1,25 @@
+{
+    "name": "John Salazar",
+    "age": 115,
+    "address": {
+        "street": "Debbie Station",
+        "city": "Tammyton",
+        "state": "Pennsylvania",
+        "zip": "94132"
+    },
+    "contact": {
+        "phone": "(968)803-8383x28758",
+        "servicePhone": "800489156"
+    },
+    "birthday": "1910-12-10",
+    "ip": "34.48.83.47",
+    "foo": "bar",
+    "profile": {
+        "about": "Arm suddenly reflect possible theory than. Yourself tonight wish add.\nHelp between officer. Baby kind system summer plan woman table change.\nTwo case a whose reason thank action.",
+        "bio": "As beat church show reflect since. Wife become spring nor. Knowledge close choose.\nMouth people who think any. Later thought open play hand. Try attorney could say."
+    },
+    "currency": [
+        "BDT",
+        "Bangladeshi taka"
+    ]
+}
