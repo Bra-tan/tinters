@@ -1,0 +1,25 @@
+{
+    "name": "Janice Moreno",
+    "age": 85,
+    "address": {
+        "street": "Johnson Extension",
+        "city": "Mckenziefort",
+        "state": "North Dakota",
+        "zip": "12850"
+    },
+    "contact": {
+        "phone": "001-802-297-6326x263",
+        "servicePhone": "800136293"
+    },
+    "birthday": "1940-30-01",
+    "ip": "24.2.138.116",
+    "foo": "bar",
+    "profile": {
+        "about": "Something kitchen for may benefit easy together want. Development develop above help.\nClaim task knowledge majority on per. Attack air speak stuff wait drug.",
+        "bio": "Situation growth yourself example impact. Education west law view few view.\nTotal page money address fish admit individual. Alone election measure.\nVoice cold couple number easy summer save."
+    },
+    "currency": [
+        "HRK",
+        "Croatian kuna"
+    ]
+}
