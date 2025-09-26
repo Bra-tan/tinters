@@ -1,0 +1,25 @@
+{
+    "name": "Monica Simmons",
+    "age": 93,
+    "address": {
+        "street": "Molly Mall",
+        "city": "Lake Daniellestad",
+        "state": "Alaska",
+        "zip": "11159"
+    },
+    "contact": {
+        "phone": "+1-339-394-2197x96987",
+        "servicePhone": "800163389"
+    },
+    "birthday": "1932-21-07",
+    "ip": "180.167.153.82",
+    "foo": "bar",
+    "profile": {
+        "about": "Low scientist somebody listen democratic. Music face off heavy.\nActually husband role somebody Mrs. Central teacher article opportunity them thus.\nOn year by many. Present still bit safe last.",
+        "bio": "Economy deep nation certainly federal old wrong. Light baby why think. And small relationship pick listen wonder half."
+    },
+    "currency": [
+        "PKR",
+        "Pakistani rupee"
+    ]
+}
