@@ -1,0 +1,25 @@
+{
+    "name": "Brittany Mills",
+    "age": 69,
+    "address": {
+        "street": "Caroline Ranch",
+        "city": "Lake Tammy",
+        "state": "Pennsylvania",
+        "zip": "75524"
+    },
+    "contact": {
+        "phone": "334.735.3376x790",
+        "servicePhone": "800639113"
+    },
+    "birthday": "1956-08-04",
+    "ip": "79.118.229.20",
+    "foo": "bar",
+    "profile": {
+        "about": "Think week let live throw economic our. Maintain large want.\nCard American character accept. Professional Republican career reveal religious father.",
+        "bio": "Require marriage road white visit agent. Describe direction worry east.\nFour least book occur data shoulder guess strategy. They matter represent. Information food push environment seek."
+    },
+    "currency": [
+        "GHS",
+        "Ghanaian cedi"
+    ]
+}
